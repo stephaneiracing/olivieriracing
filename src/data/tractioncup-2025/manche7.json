@@ -1,0 +1,12 @@
+{
+  "id": "manche7",
+  "circuit": "Road Atlanta",
+  "image": "manche7",
+  "raceNumber": 7,
+  "date": "2025-10-10",
+  "time": "21:00",
+  "duration": 75,
+  "status": "ended",
+  "location": "Braselton, Georgia, USA",
+  "winner": "Lucas Hermann"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "manche2",
+  "circuit": "Adelaide Street Circuit",
+  "image": "manche2",
+  "raceNumber": 2,
+  "date": "2024-05-29",
+  "time": "19:00",
+  "duration": 45,
+  "status": "ended",
+  "location": "Adelaide, Australia"
+}

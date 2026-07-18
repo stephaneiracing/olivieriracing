@@ -1,0 +1,31 @@
+{
+  "files": {
+    "main.css": "/static/css/main.897632c6.css",
+    "main.js": "/static/js/main.e50a33d9.js",
+    "static/js/453.d876a133.chunk.js": "/static/js/453.d876a133.chunk.js",
+    "static/media/manche10.png": "/static/media/manche10.3f7570180c3b8366e54d.png",
+    "static/media/manche6.png": "/static/media/manche6.a3f46ee9471c77379ba4.png",
+    "static/media/manche1.png": "/static/media/manche1.c3c9d3dd16f7477a95c4.png",
+    "static/media/manche2.png": "/static/media/manche2.7b24c70bd1832d062075.png",
+    "static/media/manche3.png": "/static/media/manche3.8a7eff62f7750c1d95e5.png",
+    "static/media/manche4.png": "/static/media/manche4.8a7eff62f7750c1d95e5.png",
+    "static/media/manche7.png": "/static/media/manche7.7161dce4ed223b998ab3.png",
+    "static/media/manche8.png": "/static/media/manche8.7fbafd6a942a0371cc37.png",
+    "static/media/manche9.png": "/static/media/manche9.15bcdab2232061217768.png",
+    "static/media/manche5.png": "/static/media/manche5.e3b6e43ff4afc3d1a010.png",
+    "static/media/manche11.png": "/static/media/manche11.862b7564ef56f5215dc9.png",
+    "static/media/supercars.jpg": "/static/media/supercars.7364fb974e830fd906da.jpg",
+    "static/media/tractioncup.jpg": "/static/media/tractioncup.8c3f75b77c6e0db6e8d8.jpg",
+    "static/media/braziliancup.jpg": "/static/media/braziliancup.0b6a9de4721edf3f08e1.jpg",
+    "static/media/racestarttv.png": "/static/media/racestarttv.ce3639eb23516b606857.png",
+    "static/media/olivieriracing_logo.jpg": "/static/media/olivieriracing_logo.a7fdaeda90f37892e338.jpg",
+    "index.html": "/index.html",
+    "main.897632c6.css.map": "/static/css/main.897632c6.css.map",
+    "main.e50a33d9.js.map": "/static/js/main.e50a33d9.js.map",
+    "453.d876a133.chunk.js.map": "/static/js/453.d876a133.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.897632c6.css",
+    "static/js/main.e50a33d9.js"
+  ]
+}

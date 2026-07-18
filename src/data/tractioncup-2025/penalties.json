@@ -1,0 +1,122 @@
+[
+  {
+    "cust_id": 924903,
+    "carton": "vert",
+    "remain": 1
+  },
+  {
+    "cust_id": 650803,
+    "carton": "vert",
+    "remain": 1
+  },
+  {
+    "cust_id": 1150583,
+    "carton": "jaune",
+    "remain": 2
+  },
+  {
+    "cust_id": 1175214,
+    "carton": "vert",
+    "remain": 2
+  },
+  {
+  "cust_id": 865533,
+  "carton": "vert",
+  "remain": 3
+},
+{
+  "cust_id": 1244660,
+  "carton": "rouge",
+  "remain": 0
+},
+{
+  "cust_id": 683097,
+  "carton": "vert",
+  "remain": 4
+},
+{
+  "cust_id": 291113,
+  "carton": "vert",
+  "remain": 4
+},
+{
+  "cust_id": 338871,
+  "carton": "jaune",
+  "remain": 4
+},
+{
+  "cust_id": 1009184,
+  "carton": "jaune",
+  "remain": 4
+},
+{
+  "cust_id": 299824,
+  "carton": "vert",
+  "remain": 4
+},
+{
+  "cust_id": 271856,
+  "carton": "vert",
+  "remain": 3
+},
+{
+  "cust_id": 978310,
+  "carton": "vert",
+  "remain": 1
+},
+{
+  "cust_id": 756708,
+  "carton": "jaune",
+  "remain": 1
+},
+{
+  "cust_id": 504055,
+  "carton": "vert",
+  "remain": 1
+},
+{
+  "cust_id": 865906,
+  "carton": "vert",
+  "remain": 1
+},
+{
+  "cust_id": 712218,
+  "carton": "vert",
+  "remain": 3
+},
+{
+  "cust_id": 712218,
+  "carton": "jaune",
+  "remain": 2
+},
+{
+  "cust_id": 332784,
+  "carton": "vert",
+  "remain": 3
+},
+{
+  "cust_id": 34676,
+  "carton": "vert",
+  "remain": 3
+},
+{
+  "cust_id": 1104677,
+  "carton": "vert",
+  "remain": 3
+},
+{
+  "cust_id": 473368,
+  "carton": "vert",
+  "remain": 3
+},
+{
+  "cust_id": 880025,
+  "carton": "vert",
+  "remain": 3
+},
+{
+  "cust_id": 1006499,
+  "carton": "vert",
+  "remain": 2
+}
+]

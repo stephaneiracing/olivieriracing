@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "nom_unique": "brazilianstockcarcup-2024",
+    "ordre_affichage": 1
+  },
+  {
+    "id": 2,
+    "nom_unique": "supercarscup-2024",
+    "ordre_affichage": 2
+  },
+  {
+    "id": 3,
+    "nom_unique": "tractioncup-2025",
+    "ordre_affichage": 3
+  }
+]

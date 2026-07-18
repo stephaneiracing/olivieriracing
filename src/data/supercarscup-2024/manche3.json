@@ -1,0 +1,11 @@
+{
+  "id": "manche3", 
+  "circuit": "Sydney Motorsport Park",
+  "image": "manche3",
+  "raceNumber": 3,
+  "date": "2024-06-12",
+  "time": "19:00",
+  "duration": 50,
+  "status": "ended",
+  "location": "Sydney, Australia"
+}

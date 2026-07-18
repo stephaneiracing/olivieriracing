@@ -1,0 +1,37 @@
+{
+  "cust_id": 328176,
+  "pilot_name": "Example Pilot",
+  "retrieved_at": "2025-11-14T10:00:00Z",
+  "last_updated_at": "2025-11-14T10:30:00Z",
+  "data_source": "manual",
+  "owned_cars": [
+    {
+      "car_id": 3,
+      "owned": true,
+      "rating": 4,
+      "favorite": true,
+      "notes": "Great starter car"
+    },
+    {
+      "car_id": 5,
+      "owned": true,
+      "rating": 5,
+      "favorite": true,
+      "notes": "Love this car!"
+    }
+  ],
+  "owned_tracks": [
+    {
+      "track_id": 1,
+      "owned": true,
+      "rating": 4,
+      "favorite": false,
+      "notes": ""
+    }
+  ],
+  "preferences": {
+    "favorite_disciplines": ["Road"],
+    "favorite_car_classes": ["GT3"],
+    "budget_monthly_usd": 20
+  }
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "cust_id": 1001,
+    "nom": "Bruno Senna",
+    "pays": "Brazil",
+    "pays_code": "BR",
+    "age": 32,
+    "licence_sports_car": {
+      "irating": 3450,
+      "safety_rating": 4.5,
+      "niveau": "A"
+    },
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
+    "derniere_mise_a_jour": "2025-08-22T05:32:48Z"
+  },
+  {
+    "cust_id": 1002,
+    "nom": "Felipe Massa",
+    "pays": "Brazil",
+    "pays_code": "BR",
+    "age": 35,
+    "licence_sports_car": {
+      "irating": 3890,
+      "safety_rating": 4.8,
+      "niveau": "A"
+    },
+    "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face",
+    "derniere_mise_a_jour": "2025-08-22T05:32:48Z"
+  },
+  {
+    "cust_id": 1003,
+    "nom": "Rubens Barrichello",
+    "pays": "Brazil",
+    "pays_code": "BR",
+    "age": 38,
+    "licence_sports_car": {
+      "irating": 1200,
+      "safety_rating": 2.9,
+      "niveau": "B"
+    },
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&h=150&fit=crop&crop=face",
+    "derniere_mise_a_jour": "2025-08-22T05:32:48Z"
+  },
+  {
+    "cust_id": 1004,
+    "nom": "Lucas di Grassi",
+    "pays": "Brazil",
+    "pays_code": "BR",
+    "age": 29,
+    "licence_sports_car": {
+      "irating": 2890,
+      "safety_rating": 3.8,
+      "niveau": "B"
+    },
+    "avatar": null,
+    "derniere_mise_a_jour": "2025-08-22T05:32:48Z"
+  }
+]

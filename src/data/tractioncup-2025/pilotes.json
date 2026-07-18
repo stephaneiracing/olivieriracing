@@ -1,0 +1,716 @@
+[
+  {
+    "cust_id": 865906,
+    "nom": "Anthony Bainville",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 2096,
+      "safety_rating": 2.85,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:12:12Z"
+  }
+,
+  {
+    "cust_id": 275431,
+    "nom": "Olivier Vignone",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 3321,
+      "safety_rating": 3.4,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:12:15Z"
+  }
+,
+  {
+    "cust_id": 865533,
+    "nom": "Allan Breteau",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 3992,
+      "safety_rating": 3.91,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:12:18Z"
+  }
+,
+  {
+    "cust_id": 746190,
+    "nom": "Mathis Bruneau",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 4184,
+      "safety_rating": 1.31,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:12:21Z"
+  }
+,
+  {
+    "cust_id": 684496,
+    "nom": "Loris Riollon",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 3092,
+      "safety_rating": 2.95,
+      "niveau": "Class B"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:12:24Z"
+  }
+,
+  {
+    "cust_id": 916532,
+    "nom": "Lucas Esposito2",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1526,
+      "safety_rating": 2.1,
+      "niveau": "Class C"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:12:27Z"
+  }
+,
+  {
+    "cust_id": 501700,
+    "nom": "Vincent Tablet",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1546,
+      "safety_rating": 3.19,
+      "niveau": "Class C"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:12:30Z"
+  }
+,
+  {
+    "cust_id": 924903,
+    "nom": "Alexis Charteur",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1306,
+      "safety_rating": 2.52,
+      "niveau": "Class B"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:12:33Z"
+  }
+,
+  {
+    "cust_id": 602071,
+    "nom": "Maxime Burtin4",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1856,
+      "safety_rating": 2.68,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:12:36Z"
+  }
+,
+  {
+    "cust_id": 880025,
+    "nom": "Frederic Bascoul",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1683,
+      "safety_rating": 3.02,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:12:38Z"
+  }
+,
+  {
+    "cust_id": 1006499,
+    "nom": "Anthony Lammer",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 6643,
+      "safety_rating": 2.35,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:12:42Z"
+  }
+,
+  {
+    "cust_id": 717775,
+    "nom": "Benoît Baumel",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 2938,
+      "safety_rating": 2.25,
+      "niveau": "Class B"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:12:44Z"
+  }
+,
+  {
+    "cust_id": 515013,
+    "nom": "Jean-Claude Boukobza",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1396,
+      "safety_rating": 3.26,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:12:48Z"
+  }
+,
+  {
+    "cust_id": 271856,
+    "nom": "Romain Bernard",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1231,
+      "safety_rating": 2.54,
+      "niveau": "Class B"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:12:51Z"
+  }
+,
+  {
+    "cust_id": 1169533,
+    "nom": "Stéphane Fleury",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1719,
+      "safety_rating": 2.61,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:12:54Z"
+  }
+,
+  {
+    "cust_id": 34676,
+    "nom": "Max Lesprillier",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 2579,
+      "safety_rating": 1.48,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:12:56Z"
+  }
+,
+  {
+    "cust_id": 915345,
+    "nom": "Julien Ragueneau",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1366,
+      "safety_rating": 3.75,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:12:59Z"
+  }
+,
+  {
+    "cust_id": 185825,
+    "nom": "Stéphane Lesly",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 2430,
+      "safety_rating": 2.25,
+      "niveau": "Class B"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:13:03Z"
+  }
+,
+  {
+    "cust_id": 657894,
+    "nom": "Anthony Quaranta",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1762,
+      "safety_rating": 4.99,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:13:05Z"
+  }
+,
+  {
+    "cust_id": 933853,
+    "nom": "Ludovic Barbin",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1793,
+      "safety_rating": 3.21,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:13:08Z"
+  }
+,
+  {
+    "cust_id": 64722,
+    "nom": "Anthony DIVERREZ",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 2367,
+      "safety_rating": 3.12,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:13:12Z"
+  }
+,
+  {
+    "cust_id": 683097,
+    "nom": "Barbye Fuyutsuki",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 2274,
+      "safety_rating": 2.48,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:13:14Z"
+  }
+,
+  {
+    "cust_id": 929526,
+    "nom": "Mickaël Le Sausse",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 2456,
+      "safety_rating": 3.42,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:13:17Z"
+  }
+,
+  {
+    "cust_id": 1123900,
+    "nom": "Marius Gendre",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 2548,
+      "safety_rating": 1.66,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:13:22Z"
+  }
+,
+  {
+    "cust_id": 1180305,
+    "nom": "Jerome Zaracki",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1686,
+      "safety_rating": 3.59,
+      "niveau": "Class B"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:13:25Z"
+  }
+,
+  {
+    "cust_id": 712218,
+    "nom": "Frederic Reymond",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 3281,
+      "safety_rating": 2.56,
+      "niveau": "Class C"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:13:28Z"
+  }
+,
+  {
+    "cust_id": 881639,
+    "nom": "Romuald Banos",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1109,
+      "safety_rating": 2.43,
+      "niveau": "Class B"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:13:30Z"
+  }
+,
+  {
+    "cust_id": 978310,
+    "nom": "Alexandre Amort",
+    "pays": "Switzerland",
+    "pays_code": "CH",
+    "licence_sports_car": {
+      "irating": 1809,
+      "safety_rating": 3.47,
+      "niveau": "Class B"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:13:33Z"
+  }
+,
+  {
+    "cust_id": 1172417,
+    "nom": "Julien Rhuin",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1797,
+      "safety_rating": 2.14,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:13:36Z"
+  }
+,
+  {
+    "cust_id": 756708,
+    "nom": "Cyril Bornand",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1872,
+      "safety_rating": 3.57,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:13:39Z"
+  }
+,
+  {
+    "cust_id": 1106243,
+    "nom": "Roland Bernaux",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1199,
+      "safety_rating": 4.09,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:13:42Z"
+  }
+,
+  {
+    "cust_id": 650803,
+    "nom": "Julien Cez",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1807,
+      "safety_rating": 2.81,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:13:44Z"
+  }
+,
+  {
+    "cust_id": 1146614,
+    "nom": "Stephane Marchand2",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1513,
+      "safety_rating": 3.24,
+      "niveau": "Class C"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:13:47Z"
+  }
+,
+  {
+    "cust_id": 299824,
+    "nom": "Stéphane Reynaud",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 3266,
+      "safety_rating": 3.75,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:13:50Z"
+  }
+,
+  {
+    "cust_id": 402398,
+    "nom": "Guillaume Peton",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1802,
+      "safety_rating": 2.49,
+      "niveau": "Class C"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:13:54Z"
+  }
+,
+  {
+    "cust_id": 338871,
+    "nom": "Sullivan Schlachter",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1031,
+      "safety_rating": 2.49,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:13:56Z"
+  }
+,
+  {
+    "cust_id": 1099123,
+    "nom": "Maxime Becker",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1526,
+      "safety_rating": 4.2,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:13:59Z"
+  }
+,
+  {
+    "cust_id": 328176,
+    "nom": "Lucas Hermann",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 10124,
+      "safety_rating": 4.99,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:14:03Z"
+  }
+,
+  {
+    "cust_id": 570537,
+    "nom": "Stéphane LLEDO",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1419,
+      "safety_rating": 4.99,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:14:06Z"
+  }
+,
+  {
+    "cust_id": 961795,
+    "nom": "Jimmy Weimann",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 3108,
+      "safety_rating": 3.31,
+      "niveau": "Class B"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:14:09Z"
+  }
+,
+  {
+    "cust_id": 293434,
+    "nom": "Michael M Meier",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 5352,
+      "safety_rating": 4.9,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:14:12Z"
+  }
+,
+  {
+    "cust_id": 1104677,
+    "nom": "Joffrey Aires",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1439,
+      "safety_rating": 3.54,
+      "niveau": "Class B"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:14:14Z"
+  }
+,
+  {
+    "cust_id": 1284570,
+    "nom": "Quentin Robert4",
+    "pays": "Belgium",
+    "pays_code": "BE",
+    "licence_sports_car": {
+      "irating": 1442,
+      "safety_rating": 3.03,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:14:17Z"
+  }
+,
+  {
+    "cust_id": 1150583,
+    "nom": "Adrien Cortorreal",
+    "pays": "Switzerland",
+    "pays_code": "CH",
+    "licence_sports_car": {
+      "irating": 1183,
+      "safety_rating": 2.46,
+      "niveau": "Class C"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:14:20Z"
+  }
+,
+  {
+    "cust_id": 504055,
+    "nom": "Philippe RICHARD",
+    "pays": "Canada",
+    "pays_code": "CA",
+    "licence_sports_car": {
+      "irating": 2027,
+      "safety_rating": 2.6,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:14:23Z"
+  }
+,
+  {
+    "cust_id": 291113,
+    "nom": "Serge Montembaut",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 3043,
+      "safety_rating": 3.87,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:14:26Z"
+  }
+,
+  {
+    "cust_id": 935254,
+    "nom": "Kevin Pesenti-Rossi",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 2817,
+      "safety_rating": 2.28,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:14:29Z"
+  }
+,
+  {
+    "cust_id": 111170,
+    "nom": "Loic Zabé",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 3209,
+      "safety_rating": 4.1,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:14:32Z"
+  }
+,
+  {
+    "cust_id": 1009184,
+    "nom": "Benjamin Desbois",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1151,
+      "safety_rating": 2.62,
+      "niveau": "Class C"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:14:35Z"
+  }
+,
+  {
+    "cust_id": 1175214,
+    "nom": "Vincent Bouthinon",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 930,
+      "safety_rating": 3.55,
+      "niveau": "Class C"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:14:38Z"
+  }
+,
+  {
+    "cust_id": 1244660,
+    "nom": "Joël Duchêne",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 1631,
+      "safety_rating": 3.57,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:14:41Z"
+  }
+,
+  {
+    "cust_id": 626834,
+    "nom": "Loic Dubois",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 3185,
+      "safety_rating": 2.31,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:14:44Z"
+  }
+,
+  {
+    "cust_id": 1075860,
+    "nom": "Pierre Bourezg",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 3194,
+      "safety_rating": 2.39,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:14:47Z"
+  }
+,
+  {
+    "cust_id": 473368,
+    "nom": "Jeremy Bouton",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 4401,
+      "safety_rating": 3.79,
+      "niveau": "Class A"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:14:51Z"
+  }
+,
+  {
+    "cust_id": 332784,
+    "nom": "Marciano Rudy",
+    "pays": "France",
+    "pays_code": "FR",
+    "licence_sports_car": {
+      "irating": 3959,
+      "safety_rating": 3.12,
+      "niveau": "Class B"
+    },
+    "derniere_mise_a_jour": "2025-10-26T07:14:56Z"
+  }
+]

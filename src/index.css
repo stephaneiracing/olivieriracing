@@ -1,0 +1,480 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cal+Sans:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Modern, sober global styles */
+@layer base {
+  * {
+    @apply border-neutral-200 dark:border-neutral-700;
+  }
+  
+  html {
+    @apply antialiased;
+    /* Prevent horizontal scroll on mobile */
+    overflow-x: hidden;
+  }
+  
+  body {
+    @apply bg-neutral-900 text-neutral-100 font-sans transition-colors duration-300;
+    /* Prevent horizontal scroll on mobile */
+    overflow-x: hidden;
+    width: 100%;
+  }
+}
+
+/* Custom component styles */
+@layer components {
+  .carousel-container {
+    @apply relative w-full max-w-7xl mx-auto px-4 py-12;
+  }
+  
+  .carousel-track {
+    @apply flex items-center gap-6 overflow-hidden;
+    transform: translateX(0);
+    transition: transform 0.5s ease-out;
+    /* Ensure proper mobile containment */
+    width: 100%;
+    max-width: 100vw;
+  }
+  
+  .carousel-item {
+    @apply flex-shrink-0 relative;
+    width: 400px;
+  }
+  
+  /* Mobile carousel adjustments */
+  @media (max-width: 768px) {
+    .carousel-item {
+      width: 280px;
+    }
+    
+    .carousel-container {
+      @apply px-2 py-8 pt-16;
+    }
+    
+    .league-card-content {
+      @apply p-4;
+    }
+    
+    .league-title {
+      @apply text-lg;
+    }
+    
+    .league-description {
+      @apply text-xs;
+    }
+    
+    .league-meta {
+      @apply text-xs;
+    }
+    
+    /* Carousel navigation mobile adjustments */
+    .carousel-nav {
+      @apply w-8 h-8;
+    }
+    
+    .carousel-nav.prev {
+      @apply left-2;
+    }
+    
+    .carousel-nav.next {
+      @apply right-2;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .carousel-item {
+      width: 240px;
+    }
+    
+    .carousel-container {
+      @apply px-1 py-6;
+    }
+    
+    .league-card-image {
+      @apply h-48;
+    }
+    
+    /* Homepage title section mobile adjustments */
+    .carousel-container h1 {
+      @apply text-2xl;
+    }
+    
+    .carousel-container p {
+      @apply text-sm px-4;
+    }
+    
+    /* Mobile table adjustments */
+    .race-results-container table {
+      font-size: 0.75rem;
+    }
+    
+    .race-results-container td {
+      padding-left: 0.5rem;
+      padding-right: 0.5rem;
+    }
+    
+    .race-results-container th {
+      padding-left: 0.5rem;
+      padding-right: 0.5rem;
+    }
+    
+    /* Mobile tab navigation */
+    .race-results-container button {
+      padding: 0.5rem 1rem;
+      font-size: 0.875rem;
+    }
+    
+    /* Mobile race cards adjustments */
+    .race-card .race-info {
+      padding: 0.75rem;
+    }
+    
+    .race-card .race-details {
+      font-size: 0.75rem;
+    }
+    
+    .race-card .race-details svg {
+      width: 0.75rem;
+      height: 0.75rem;
+    }
+    
+    /* Mobile general classification */
+    .general-classification-container table {
+      font-size: 0.75rem;
+    }
+    
+    .general-classification-container td {
+      padding-left: 0.5rem;
+      padding-right: 0.5rem;
+    }
+    
+    .general-classification-container th {
+      padding-left: 0.5rem;
+      padding-right: 0.5rem;
+    }
+    
+    /* Mobile pilot name visibility fixes */
+    .race-results-container table td:nth-child(2) {
+      max-width: none;
+      white-space: normal;
+      word-break: break-word;
+    }
+    
+    .race-results-container table th:nth-child(2) {
+      min-width: 120px;
+    }
+    
+    .general-classification-container table td:nth-child(2) {
+      max-width: none;
+      white-space: normal;
+      word-break: break-word;
+    }
+  }
+  
+  .carousel-item.center {
+    @apply scale-100 opacity-100;
+    z-index: 10;
+  }
+  
+  .carousel-item.side {
+    @apply scale-90 opacity-70;
+    z-index: 5;
+  }
+  
+  .league-card {
+    @apply bg-white dark:bg-neutral-800 rounded-2xl shadow-lg border border-neutral-200 dark:border-neutral-700 overflow-hidden transition-all duration-300;
+  }
+  
+  .league-card:hover {
+    @apply shadow-xl border-neutral-300 dark:border-neutral-600;
+  }
+  
+  .league-card.cursor-pointer:hover {
+    @apply transform scale-[1.02];
+  }
+  
+  .league-card-image {
+    @apply w-full h-64 object-cover;
+  }
+  
+  .league-card-content {
+    @apply p-6;
+  }
+  
+  .league-title {
+    @apply text-xl font-display font-semibold text-neutral-900 dark:text-neutral-100 mb-0;
+  }
+  
+  .league-description {
+    @apply text-neutral-600 dark:text-neutral-300 text-sm mb-4;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  
+  .league-meta {
+    @apply flex items-center justify-between text-xs text-neutral-500 dark:text-neutral-400;
+  }
+  
+  .status-badge {
+    @apply px-2 py-1 rounded-full text-xs font-medium;
+  }
+  
+  .status-badge.active {
+    @apply bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400;
+  }
+  
+  .status-badge.upcoming {
+    @apply bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-400;
+  }
+  
+  .status-badge.completed {
+    @apply bg-neutral-100 dark:bg-neutral-800 text-neutral-600 dark:text-neutral-400;
+  }
+  
+  .carousel-nav {
+    @apply absolute top-1/2 transform -translate-y-1/2 w-10 h-10 rounded-full bg-white dark:bg-neutral-800 shadow-lg border border-neutral-200 dark:border-neutral-700 flex items-center justify-center transition-all duration-200 hover:shadow-xl hover:scale-110 cursor-pointer;
+  }
+  
+  .carousel-nav.prev {
+    @apply left-4;
+  }
+  
+  .carousel-nav.next {
+    @apply right-4;
+  }
+
+  /* Banner styles */
+  .banner-container {
+    @apply w-full bg-gradient-to-r from-neutral-800 to-neutral-700 shadow-lg;
+  }
+
+  .banner-overlay {
+    @apply w-full;
+  }
+
+  .banner-content {
+    @apply max-w-7xl mx-auto px-4 py-4 flex items-center justify-between;
+  }
+
+  .banner-left {
+    @apply flex items-center space-x-4;
+  }
+
+  .banner-logo-img {
+    @apply w-12 h-12 rounded-lg object-cover;
+  }
+
+  .banner-logo {
+    @apply flex flex-col;
+  }
+
+  .banner-title {
+    @apply text-2xl font-bold text-white;
+  }
+
+  .banner-subtitle {
+    @apply text-sm text-neutral-300;
+  }
+
+  .banner-right {
+    @apply flex items-center space-x-6;
+  }
+
+  .banner-links {
+    @apply flex items-center space-x-4;
+  }
+
+  .banner-logo-link {
+    @apply transition-transform duration-200 hover:scale-105;
+  }
+
+  .banner-logo-right {
+    @apply w-10 h-10 rounded object-contain;
+  }
+  
+  .carousel-indicators {
+    @apply flex justify-center mt-8 space-x-2;
+  }
+  
+  .carousel-indicator {
+    @apply w-2 h-2 rounded-full bg-neutral-300 dark:bg-neutral-600 transition-colors duration-200 cursor-pointer;
+  }
+  
+  .carousel-indicator.active {
+    @apply bg-accent-500 dark:bg-accent-400;
+  }
+
+  /* Banner Component */
+  .banner-container {
+    @apply relative w-full overflow-hidden;
+    height: 15vh;
+    min-height: 120px;
+    background-image: url('https://yt3.googleusercontent.com/wCBK7N4gQ1t8GGQ7p85Ltu-QJ5C8L8oK9Wp7A6vU8RTvyMGcHqjBDbHjR2Bg-QPyQ9WQnPjv=w1060-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+  
+  .banner-overlay {
+    @apply absolute inset-0 bg-black/60 backdrop-blur-sm;
+  }
+  
+  .banner-content {
+    @apply relative h-full flex items-center justify-between px-8 max-w-7xl mx-auto;
+  }
+  
+  .banner-left {
+    @apply flex items-center gap-4;
+  }
+  
+  .banner-right {
+    @apply flex items-center gap-4;
+  }
+  
+  .banner-logo {
+    @apply flex flex-col justify-center;
+  }
+  
+  .banner-logo-img {
+    @apply h-12 w-auto object-contain rounded-lg shadow-lg;
+  }
+  
+  .banner-logo-right {
+    @apply h-10 w-auto;
+  }
+  
+  .banner-logo-link {
+    @apply transition-transform duration-200 hover:scale-110 focus:scale-110 rounded-lg;
+  }
+  
+  .banner-logo-link:focus {
+    @apply outline-none ring-2 ring-purple-500 ring-opacity-50;
+  }
+  
+  .banner-title {
+    @apply text-2xl md:text-3xl lg:text-4xl font-display font-bold text-white mb-1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  }
+  
+  .banner-subtitle {
+    @apply text-sm md:text-base text-neutral-200;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+  }
+  
+  .banner-links {
+    @apply flex items-center gap-4;
+  }
+  
+  .banner-link {
+    @apply flex items-center gap-2 px-4 py-2 rounded-lg text-white font-medium transition-all duration-200 hover:scale-105;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+  }
+  
+  .banner-link.youtube {
+    @apply bg-red-600 hover:bg-red-500 shadow-lg hover:shadow-xl;
+  }
+  
+  .banner-link.discord {
+    @apply bg-indigo-600 hover:bg-indigo-500 shadow-lg hover:shadow-xl;
+  }
+  
+  /* Responsive banner adjustments */
+  @media (max-width: 768px) {
+    .banner-content {
+      @apply px-4 flex-col items-center justify-center gap-4;
+    }
+    
+    .banner-left {
+      @apply flex-col items-center gap-2;
+    }
+    
+    .banner-right {
+      @apply flex-col items-center gap-2;
+    }
+    
+    .banner-logo-img {
+      @apply h-8;
+    }
+    
+    .banner-logo-right {
+      @apply h-6;
+    }
+    
+    .banner-links {
+      @apply flex-row gap-2;
+    }
+    
+    .banner-link {
+      @apply text-sm px-3 py-1;
+    }
+  }
+
+  /* Main content adjustments */
+  .main-content {
+    min-height: 85vh;
+    @apply bg-neutral-900;
+  }
+
+  .homepage-content {
+    @apply bg-neutral-900 min-h-full;
+  }
+
+  /* Adjust carousel for banner layout */
+  .carousel-container {
+    @apply relative w-full max-w-7xl mx-auto px-4 py-8;
+  }
+
+  /* League Page Styles */
+  .league-page {
+    @apply bg-neutral-900 min-h-screen;
+  }
+
+  .league-header {
+    @apply px-4 md:px-6 py-6 md:py-8 border-b border-neutral-700;
+  }
+
+  .league-page-title {
+    @apply text-2xl md:text-3xl font-bold text-neutral-100 mb-2;
+  }
+
+  .league-page-subtitle {
+    @apply text-base md:text-lg text-neutral-300 max-w-3xl;
+  }
+
+  .league-content {
+    @apply flex flex-col md:flex-row min-h-screen;
+  }
+
+  .league-sidebar {
+    @apply w-full md:w-64 bg-neutral-800 border-b md:border-b-0 md:border-r border-neutral-700 p-4 md:p-6;
+  }
+
+  .league-menu {
+    @apply flex md:flex-col space-x-2 md:space-x-0 md:space-y-2 overflow-x-auto md:overflow-x-visible;
+  }
+
+  .menu-item {
+    @apply flex-shrink-0 md:w-full flex items-center gap-3 px-3 md:px-4 py-2 md:py-3 rounded-lg text-neutral-300 hover:text-neutral-100 hover:bg-neutral-700 transition-all duration-200;
+  }
+
+  .menu-item.active {
+    @apply bg-blue-600 text-white hover:bg-blue-500;
+  }
+
+  .menu-icon {
+    @apply text-lg md:text-xl;
+  }
+
+  .menu-label {
+    @apply font-medium text-sm md:text-base whitespace-nowrap;
+  }
+
+  .league-main {
+    @apply flex-1 bg-neutral-900;
+  }
+}

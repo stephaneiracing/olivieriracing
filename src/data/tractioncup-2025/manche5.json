@@ -1,0 +1,12 @@
+{
+  "id": "manche5",
+  "circuit": "Detroit",
+  "image": "manche5",
+  "raceNumber": 5,
+  "date": "2025-09-26",
+  "time": "21:00",
+  "duration": 45,
+  "status": "ended",
+  "location": "Detroit, Michigan, USA",
+  "winner": "Lucas Hermann"
+}

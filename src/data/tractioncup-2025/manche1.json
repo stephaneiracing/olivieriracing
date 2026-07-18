@@ -1,0 +1,12 @@
+{
+  "id": "manche1",
+  "circuit": "Virginia",
+  "image": "manche1",
+  "raceNumber": 1,
+  "date": "2025-09-05",
+  "time": "21:00",
+  "duration": 45,
+  "status": "ended",
+  "location": "Alton, Virginia, USA",
+  "winner": "Lucas Hermann"
+}

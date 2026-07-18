@@ -1,0 +1,10 @@
+{
+  "pilote_du_jour": {
+    "cust_id":501700,
+    "motif" : "A fait une remontada extraordinaire!"
+  },
+  "pilote_prometteur": {
+    "cust_id":924903,
+    "motif":"Un pilote en devenir"
+  }
+}

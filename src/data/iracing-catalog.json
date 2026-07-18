@@ -1,0 +1,6447 @@
+{
+  "version": "2025.4",
+  "generated_at": "2025-11-14T11:06:46Z",
+  "last_updated": "2025-11-14T11:06:46Z",
+  "cars": [
+    {
+      "car_id": 1,
+      "car_name": "Skip Barber Formula 2000",
+      "car_name_abbreviated": "SBRS",
+      "category": "formula_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 132,
+      "weight_kg": 1250,
+      "sku": "rt2000",
+      "logo_url": "https://images-static.iracing.com/img/cars/skipbarberformula2000/skipbarberformula2000-small.jpg"
+    },
+    {
+      "car_id": 2,
+      "car_name": "Modified - SK",
+      "car_name_abbreviated": "SK",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 370,
+      "weight_kg": 2600,
+      "sku": "skmodified",
+      "logo_url": "https://images-static.iracing.com/img/cars/skmodified/skmodified-small.jpg"
+    },
+    {
+      "car_id": 3,
+      "car_name": "Pontiac Solstice",
+      "car_name_abbreviated": "SOL",
+      "category": "sports_car",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 177,
+      "weight_kg": 2948,
+      "sku": "solstice",
+      "logo_url": "https://images-static.iracing.com/img/cars/solstice/solstice-small.jpg"
+    },
+    {
+      "car_id": 4,
+      "car_name": "[Legacy] Pro Mazda",
+      "car_name_abbreviated": "PM",
+      "category": "formula_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 248,
+      "weight_kg": 1320,
+      "sku": "formulamazda",
+      "logo_url": "https://images-static.iracing.com/img/cars/promazda/promazda-small.jpg"
+    },
+    {
+      "car_id": 5,
+      "car_name": "Legends Ford '34 Coupe",
+      "car_name_abbreviated": "LEG",
+      "category": "oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 135,
+      "weight_kg": 1230,
+      "sku": "legends/ford34c",
+      "logo_url": "https://images-static.iracing.com/img/cars/legends/ford34c/legends/ford34c-small.jpg"
+    },
+    {
+      "car_id": 10,
+      "car_name": "Pontiac Solstice - Rookie",
+      "car_name_abbreviated": "SOL-R",
+      "category": "sports_car",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 177,
+      "weight_kg": 2948,
+      "sku": "solstice/rookie",
+      "logo_url": "https://images-static.iracing.com/img/cars/solstice/rookie/solstice/rookie-small.jpg"
+    },
+    {
+      "car_id": 11,
+      "car_name": "[Retired] Legends Ford '34 Coupe - Rookie",
+      "car_name_abbreviated": "LEG-R",
+      "category": "oval",
+      "free_with_subscription": true,
+      "retired": true,
+      "price_usd": 0,
+      "hp": 125,
+      "weight_kg": 1300,
+      "sku": "legends/ford34c/rookie",
+      "logo_url": "https://images-static.iracing.com/img/cars/legends/ford34c/rookie/legends/ford34c/rookie-small.jpg"
+    },
+    {
+      "car_id": 12,
+      "car_name": "[Retired] Chevrolet Monte Carlo SS",
+      "car_name_abbreviated": "LM",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": true,
+      "price_usd": 0,
+      "hp": 370,
+      "weight_kg": 3100,
+      "sku": "latemodel",
+      "logo_url": "https://images-static.iracing.com/img/cars/latemodel/latemodel-small.jpg"
+    },
+    {
+      "car_id": 13,
+      "car_name": "Radical SR8",
+      "car_name_abbreviated": "SR8",
+      "category": "sports_car",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 360,
+      "weight_kg": 1750,
+      "sku": "radical/sr8",
+      "logo_url": "https://images-static.iracing.com/img/cars/radical/sr8/radical/sr8-small.jpg"
+    },
+    {
+      "car_id": 18,
+      "car_name": "Silver Crown",
+      "car_name_abbreviated": "SC",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 819,
+      "weight_kg": 1600,
+      "sku": "silvercrown",
+      "logo_url": "https://images-static.iracing.com/img/cars/silvercrown/silvercrown-small.jpg"
+    },
+    {
+      "car_id": 20,
+      "car_name": "[Legacy] NASCAR Truck Chevrolet Silverado - 2008",
+      "car_name_abbreviated": "TRUCK",
+      "category": "oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 625,
+      "weight_kg": 3450,
+      "sku": "trucks/silverado",
+      "logo_url": "https://images-static.iracing.com/img/cars/trucks/silverado/trucks/silverado-small.jpg"
+    },
+    {
+      "car_id": 21,
+      "car_name": "[Legacy] Riley MkXX Daytona Prototype - 2008",
+      "car_name_abbreviated": "DP",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 500,
+      "weight_kg": 2275,
+      "sku": "rileydp",
+      "logo_url": "https://images-static.iracing.com/img/cars/rileydp/rileydp-small.jpg"
+    },
+    {
+      "car_id": 22,
+      "car_name": "[Legacy] NASCAR Cup Chevrolet Impala COT - 2009",
+      "car_name_abbreviated": "CUP",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 750,
+      "weight_kg": 3450,
+      "sku": "stockcars/impala",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars/impala/stockcars/impala-small.jpg"
+    },
+    {
+      "car_id": 23,
+      "car_name": "SCCA Spec Racer Ford",
+      "car_name_abbreviated": "SRF",
+      "category": "sports_car",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 135,
+      "weight_kg": 1560,
+      "sku": "specracer",
+      "logo_url": "https://images-static.iracing.com/img/cars/specracer/specracer-small.jpg"
+    },
+    {
+      "car_id": 24,
+      "car_name": "[Legacy] ARCA Menards Chevrolet Impala",
+      "car_name_abbreviated": "NW09",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 650,
+      "weight_kg": 3300,
+      "sku": "stockcars2/chevy",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars2/chevy/stockcars2/chevy-small.jpg"
+    },
+    {
+      "car_id": 25,
+      "car_name": "Lotus 79",
+      "car_name_abbreviated": "L79",
+      "category": "formula_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 475,
+      "weight_kg": 1268,
+      "sku": "lotus79",
+      "logo_url": "https://images-static.iracing.com/img/cars/lotus79/lotus79-small.jpg"
+    },
+    {
+      "car_id": 26,
+      "car_name": "Chevrolet Corvette C6.R GT1",
+      "car_name_abbreviated": "C6R GT1",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 500,
+      "weight_kg": 2275,
+      "sku": "c6r",
+      "logo_url": "https://images-static.iracing.com/img/cars/c6r/c6r-small.jpg"
+    },
+    {
+      "car_id": 27,
+      "car_name": "VW Jetta TDI Cup",
+      "car_name_abbreviated": "VWTDI",
+      "category": "sports_car",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 170,
+      "weight_kg": 3041,
+      "sku": "jettatdi",
+      "logo_url": "https://images-static.iracing.com/img/cars/jettatdi/jettatdi-small.jpg"
+    },
+    {
+      "car_id": 28,
+      "car_name": "[Legacy] V8 Supercar Ford Falcon - 2009",
+      "car_name_abbreviated": "V8SC",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 635,
+      "weight_kg": 2987,
+      "sku": "fordv8sc",
+      "logo_url": "https://images-static.iracing.com/img/cars/fordv8sc/fordv8sc-small.jpg"
+    },
+    {
+      "car_id": 29,
+      "car_name": "[Legacy] Dallara IR-05",
+      "car_name_abbreviated": "INDY",
+      "category": "formula_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 650,
+      "weight_kg": 1600,
+      "sku": "dallara",
+      "logo_url": "https://images-static.iracing.com/img/cars/dallaraindycar/dallaraindycar-small.jpg"
+    },
+    {
+      "car_id": 30,
+      "car_name": "Ford Mustang FR500S",
+      "car_name_abbreviated": "FR500",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 325,
+      "weight_kg": 3600,
+      "sku": "fr500s",
+      "logo_url": "https://images-static.iracing.com/img/cars/fr500s/fr500s-small.jpg"
+    },
+    {
+      "car_id": 31,
+      "car_name": "Modified - NASCAR Whelen Tour",
+      "car_name_abbreviated": "TMOD",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 612,
+      "weight_kg": 2645,
+      "sku": "skmodified/tour",
+      "logo_url": "https://images-static.iracing.com/img/cars/skmodified/tour/skmodified/tour-small.jpg"
+    },
+    {
+      "car_id": 33,
+      "car_name": "Williams-Toyota FW31",
+      "car_name_abbreviated": "FW31",
+      "category": "formula_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 750,
+      "weight_kg": 1331,
+      "sku": "williamsfw31",
+      "logo_url": "https://images-static.iracing.com/img/cars/williamsfw31/williamsfw31-small.jpg"
+    },
+    {
+      "car_id": 34,
+      "car_name": "[Legacy] Mazda MX-5 Cup - 2010",
+      "car_name_abbreviated": "MX5-C",
+      "category": "sports_car",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 170,
+      "weight_kg": 2600,
+      "sku": "mx5/cup",
+      "logo_url": "https://images-static.iracing.com/img/cars/mx5/cup/mx5/cup-small.jpg"
+    },
+    {
+      "car_id": 35,
+      "car_name": "[Legacy] Mazda MX-5 Roadster - 2010",
+      "car_name_abbreviated": "MX5-R",
+      "category": "sports_car",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 170,
+      "weight_kg": 2600,
+      "sku": "mx5/roadster",
+      "logo_url": "https://images-static.iracing.com/img/cars/mx5/roadster/mx5/roadster-small.jpg"
+    },
+    {
+      "car_id": 36,
+      "car_name": "Street Stock - Panther C1",
+      "car_name_abbreviated": "SS",
+      "category": "oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 375,
+      "weight_kg": 3400,
+      "sku": "streetstock",
+      "logo_url": "https://images-static.iracing.com/img/cars/streetstock/streetstock-small.jpg"
+    },
+    {
+      "car_id": 37,
+      "car_name": "Sprint Car",
+      "car_name_abbreviated": "SPRT",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 820,
+      "weight_kg": 1475,
+      "sku": "sprint",
+      "logo_url": "https://images-static.iracing.com/img/cars/sprint/sprint-small.jpg"
+    },
+    {
+      "car_id": 38,
+      "car_name": "[Legacy] NASCAR Nationwide Chevrolet Impala - 2012",
+      "car_name_abbreviated": "IMPB",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 650,
+      "weight_kg": 3450,
+      "sku": "stockcars2/chevy/cot",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars2/chevy/cot/stockcars2/chevy/cot-small.jpg"
+    },
+    {
+      "car_id": 39,
+      "car_name": "HPD ARX-01c",
+      "car_name_abbreviated": "ARX",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 480,
+      "weight_kg": 1819,
+      "sku": "hpdarx01c",
+      "logo_url": "https://images-static.iracing.com/img/cars/hpdarx01c/hpdarx01c-small.jpg"
+    },
+    {
+      "car_id": 40,
+      "car_name": "Ford GT GT2",
+      "car_name_abbreviated": "FGT",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 500,
+      "weight_kg": 2727,
+      "sku": "fordgt",
+      "logo_url": "https://images-static.iracing.com/img/cars/fordgt/fordgt-small.jpg"
+    },
+    {
+      "car_id": 41,
+      "car_name": "Cadillac CTS-V Racecar",
+      "car_name_abbreviated": "CTSVR",
+      "category": "sports_car",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 460,
+      "weight_kg": 3200,
+      "sku": "cadillacctsvr",
+      "logo_url": "https://images-static.iracing.com/img/cars/cadillacctsvr/cadillacctsvr-small.jpg"
+    },
+    {
+      "car_id": 42,
+      "car_name": "Lotus 49",
+      "car_name_abbreviated": "L49",
+      "category": "formula_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 400,
+      "weight_kg": 1200,
+      "sku": "lotus49",
+      "logo_url": "https://images-static.iracing.com/img/cars/lotus49/lotus49-small.jpg"
+    },
+    {
+      "car_id": 43,
+      "car_name": "[Legacy] McLaren MP4-12C GT3",
+      "car_name_abbreviated": "MP4",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 550,
+      "weight_kg": 2725,
+      "sku": "mclarenmp4",
+      "logo_url": "https://images-static.iracing.com/img/cars/mclarenmp4/mclarenmp4-small.jpg"
+    },
+    {
+      "car_id": 44,
+      "car_name": "Kia Optima",
+      "car_name_abbreviated": "KIAOPT",
+      "category": "sports_car",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 375,
+      "weight_kg": 3000,
+      "sku": "kiaoptima",
+      "logo_url": "https://images-static.iracing.com/img/cars/kiaoptima/kiaoptima-small.jpg"
+    },
+    {
+      "car_id": 45,
+      "car_name": "[Legacy] NASCAR Cup Chevrolet SS - 2013",
+      "car_name_abbreviated": "CSS",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 875,
+      "weight_kg": 3300,
+      "sku": "stockcars/chevyss",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars/chevyss/stockcars/chevyss-small.jpg"
+    },
+    {
+      "car_id": 46,
+      "car_name": "[Legacy] NASCAR Cup Ford Fusion - 2016",
+      "car_name_abbreviated": "FF",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 750,
+      "weight_kg": 3300,
+      "sku": "stockcars/fordfusion",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars/fordfusion/stockcars/fordfusion-small.jpg"
+    },
+    {
+      "car_id": 48,
+      "car_name": "Ruf RT 12R AWD",
+      "car_name_abbreviated": "R12A",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 675,
+      "weight_kg": 3100,
+      "sku": "rufrt12r/awd",
+      "logo_url": "https://images-static.iracing.com/img/cars/rufrt12r/awd/rufrt12r/awd-small.jpg"
+    },
+    {
+      "car_id": 49,
+      "car_name": "Ruf RT 12R RWD",
+      "car_name_abbreviated": "R12R",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 675,
+      "weight_kg": 3100,
+      "sku": "rufrt12r/rwd",
+      "logo_url": "https://images-static.iracing.com/img/cars/rufrt12r/rwd/rufrt12r/rwd-small.jpg"
+    },
+    {
+      "car_id": 50,
+      "car_name": "Ruf RT 12R Track",
+      "car_name_abbreviated": "R12T",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 493,
+      "weight_kg": 2645,
+      "sku": "rufrt12r/track",
+      "logo_url": "https://images-static.iracing.com/img/cars/rufrt12r/track/rufrt12r/track-small.jpg"
+    },
+    {
+      "car_id": 51,
+      "car_name": "[Legacy] NASCAR Xfinity Ford Mustang - 2016",
+      "car_name_abbreviated": "FM",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 650,
+      "weight_kg": 3450,
+      "sku": "stockcars2/nwford2013",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars2/nwford2013/stockcars2/nwford2013-small.jpg"
+    },
+    {
+      "car_id": 52,
+      "car_name": "Ruf RT 12R C-Spec",
+      "car_name_abbreviated": "R12C",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 435,
+      "weight_kg": 2645,
+      "sku": "rufrt12r/track/cspec",
+      "logo_url": "https://images-static.iracing.com/img/cars/rufrt12r/track/cspec/rufrt12r/track/cspec-small.jpg"
+    },
+    {
+      "car_id": 54,
+      "car_name": "Super Late Model",
+      "car_name_abbreviated": "SLM",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 550,
+      "weight_kg": 2800,
+      "sku": "superlatemodel",
+      "logo_url": "https://images-static.iracing.com/img/cars/superlatemodel/superlatemodel-small.jpg"
+    },
+    {
+      "car_id": 55,
+      "car_name": "[Legacy] BMW Z4 GT3",
+      "car_name_abbreviated": "BMWZ",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 515,
+      "weight_kg": 2646,
+      "sku": "bmwz4gt3",
+      "logo_url": "https://images-static.iracing.com/img/cars/bmwz4gt3/bmwz4gt3-small.jpg"
+    },
+    {
+      "car_id": 56,
+      "car_name": "NASCAR Cup Series Toyota Camry",
+      "car_name_abbreviated": "TC",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 750,
+      "weight_kg": 3300,
+      "sku": "stockcars/toyotacamry",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars/toyotacamry/stockcars/toyotacamry-small.jpg"
+    },
+    {
+      "car_id": 57,
+      "car_name": "[Legacy] Dallara DW12",
+      "car_name_abbreviated": "DW12",
+      "category": "formula_car",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 700,
+      "weight_kg": 1570,
+      "sku": "dallaradw12",
+      "logo_url": "https://images-static.iracing.com/img/cars/dallaradw12/dallaradw12-small.jpg"
+    },
+    {
+      "car_id": 58,
+      "car_name": "[Legacy] NASCAR Xfinity Chevrolet Camaro - 2014",
+      "car_name_abbreviated": "CCB",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 650,
+      "weight_kg": 3450,
+      "sku": "stockcars2/nwcamaro2014",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars2/nwcamaro2014/stockcars2/nwcamaro2014-small.jpg"
+    },
+    {
+      "car_id": 59,
+      "car_name": "Ford GT GT3",
+      "car_name_abbreviated": "FGT3",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 475,
+      "weight_kg": 2624,
+      "sku": "fordgt/gt3",
+      "logo_url": "https://images-static.iracing.com/img/cars/fordgt/gt3/fordgt/gt3-small.jpg"
+    },
+    {
+      "car_id": 60,
+      "car_name": "[Legacy] V8 Supercar Holden VF Commodore - 2014",
+      "car_name_abbreviated": "HCV8",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 635,
+      "weight_kg": 3109,
+      "sku": "v8supercars/holden2014",
+      "logo_url": "https://images-static.iracing.com/img/cars/v8supercars/holden2014/v8supercars/holden2014-small.jpg"
+    },
+    {
+      "car_id": 61,
+      "car_name": "[Legacy] V8 Supercar Ford FG Falcon - 2014",
+      "car_name_abbreviated": "FFV8",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 635,
+      "weight_kg": 3109,
+      "sku": "v8supercars/ford2014",
+      "logo_url": "https://images-static.iracing.com/img/cars/v8supercars/ford2014/v8supercars/ford2014-small.jpg"
+    },
+    {
+      "car_id": 62,
+      "car_name": "[Retired] NASCAR Gander Outdoors Toyota Tundra",
+      "car_name_abbreviated": "TT",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": true,
+      "price_usd": 0,
+      "hp": 650,
+      "weight_kg": 3400,
+      "sku": "trucks/tundra2015",
+      "logo_url": "https://images-static.iracing.com/img/cars/trucks/tundra2015/trucks/tundra2015-small.jpg"
+    },
+    {
+      "car_id": 63,
+      "car_name": "[Retired] NASCAR Trucks Series Chevrolet Silverado - 2018",
+      "car_name_abbreviated": "CS",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": true,
+      "price_usd": 0,
+      "hp": 625,
+      "weight_kg": 3400,
+      "sku": "trucks/silverado2015",
+      "logo_url": "https://images-static.iracing.com/img/cars/trucks/silverado2015/trucks/silverado2015-small.jpg"
+    },
+    {
+      "car_id": 64,
+      "car_name": "Aston Martin DBR9 GT1",
+      "car_name_abbreviated": "AM1",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 600,
+      "weight_kg": 2579,
+      "sku": "astonmartin/dbr9",
+      "logo_url": "https://images-static.iracing.com/img/cars/astonmartin/dbr9/astonmartin/dbr9-small.jpg"
+    },
+    {
+      "car_id": 67,
+      "car_name": "Global Mazda MX-5 Cup",
+      "car_name_abbreviated": "MX16",
+      "category": "sports_car",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 181,
+      "weight_kg": 1967,
+      "sku": "mx5/mx52016",
+      "logo_url": "https://images-static.iracing.com/img/cars/mx5/mx52016/mx5/mx52016-small.jpg"
+    },
+    {
+      "car_id": 69,
+      "car_name": "[Legacy] NASCAR Xfinity Toyota Camry - 2015",
+      "car_name_abbreviated": "NXTC",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 650,
+      "weight_kg": 3450,
+      "sku": "stockcars2/camry2015",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars2/camry2015/stockcars2/camry2015-small.jpg"
+    },
+    {
+      "car_id": 70,
+      "car_name": "Chevrolet Corvette C7 Daytona Prototype",
+      "car_name_abbreviated": "C7DP",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 600,
+      "weight_kg": 2290,
+      "sku": "c7vettedp",
+      "logo_url": "https://images-static.iracing.com/img/cars/c7vettedp/c7vettedp-small.jpg"
+    },
+    {
+      "car_id": 71,
+      "car_name": "McLaren MP4-30",
+      "car_name_abbreviated": "MP430",
+      "category": "formula_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 700,
+      "weight_kg": 1548,
+      "sku": "mclarenmp430",
+      "logo_url": "https://images-static.iracing.com/img/cars/mclarenmp430/mclarenmp430-small.jpg"
+    },
+    {
+      "car_id": 72,
+      "car_name": "[Legacy] Mercedes-AMG GT3",
+      "car_name_abbreviated": "MGT3",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 500,
+      "weight_kg": 2932,
+      "sku": "mercedesamggt3",
+      "logo_url": "https://images-static.iracing.com/img/cars/mercedesamggt3/mercedesamggt3-small.jpg"
+    },
+    {
+      "car_id": 73,
+      "car_name": "[Legacy] Audi R8 LMS GT3",
+      "car_name_abbreviated": "AR8",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 576,
+      "weight_kg": 2799,
+      "sku": "audir8gt3",
+      "logo_url": "https://images-static.iracing.com/img/cars/audir8gt3/audir8gt3-small.jpg"
+    },
+    {
+      "car_id": 74,
+      "car_name": "Formula Renault 2.0",
+      "car_name_abbreviated": "F20",
+      "category": "formula_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 210,
+      "weight_kg": 1115,
+      "sku": "formularenault20",
+      "logo_url": "https://images-static.iracing.com/img/cars/formularenault20/formularenault20-small.jpg"
+    },
+    {
+      "car_id": 76,
+      "car_name": "Audi 90 GTO",
+      "car_name_abbreviated": "A90",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 710,
+      "weight_kg": 2659,
+      "sku": "audi90gto",
+      "logo_url": "https://images-static.iracing.com/img/cars/audi90gto/audi90gto-small.jpg"
+    },
+    {
+      "car_id": 77,
+      "car_name": "Nissan GTP ZX-T",
+      "car_name_abbreviated": "ZXT",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 795,
+      "weight_kg": 2097,
+      "sku": "nissangtpzxt",
+      "logo_url": "https://images-static.iracing.com/img/cars/nissangtpzxt/nissangtpzxt-small.jpg"
+    },
+    {
+      "car_id": 78,
+      "car_name": "Dirt Late Model - Limited",
+      "car_name_abbreviated": "DLM350",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 400,
+      "weight_kg": 2250,
+      "sku": "dirtlatemodel/350",
+      "logo_url": "https://images-static.iracing.com/img/cars/dirtlatemodel/350/dirtlatemodel/350-small.jpg"
+    },
+    {
+      "car_id": 79,
+      "car_name": "Dirt Street Stock",
+      "car_name_abbreviated": "SSD",
+      "category": "dirt_oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 425,
+      "weight_kg": 3075,
+      "sku": "dirtstreetstock",
+      "logo_url": "https://images-static.iracing.com/img/cars/dirtstreetstock/dirtstreetstock-small.jpg"
+    },
+    {
+      "car_id": 80,
+      "car_name": "Dirt Sprint Car - 305",
+      "car_name_abbreviated": "DSC305",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 458,
+      "weight_kg": 1550,
+      "sku": "dirtsprint/winged/305",
+      "logo_url": "https://images-static.iracing.com/img/cars/dirtsprint/winged/305/dirtsprint/winged/305-small.jpg"
+    },
+    {
+      "car_id": 81,
+      "car_name": "Ford Fiesta RS WRC",
+      "car_name_abbreviated": "FF-WSC",
+      "category": "dirt_road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 600,
+      "weight_kg": 3000,
+      "sku": "fordfiestarswrc",
+      "logo_url": "https://images-static.iracing.com/img/cars/fordfiestarswrc/fordfiestarswrc-small.jpg"
+    },
+    {
+      "car_id": 82,
+      "car_name": "Dirt Legends Ford '34 Coupe",
+      "car_name_abbreviated": "LEG-D",
+      "category": "dirt_oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 125,
+      "weight_kg": 1300,
+      "sku": "legends/dirtford34c",
+      "logo_url": "https://images-static.iracing.com/img/cars/legends/dirtford34c/legends/dirtford34c-small.jpg"
+    },
+    {
+      "car_id": 83,
+      "car_name": "Dirt Late Model - Pro",
+      "car_name_abbreviated": "DLM358",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 700,
+      "weight_kg": 2250,
+      "sku": "dirtlatemodel/358",
+      "logo_url": "https://images-static.iracing.com/img/cars/dirtlatemodel/358/dirtlatemodel/358-small.jpg"
+    },
+    {
+      "car_id": 84,
+      "car_name": "Dirt Late Model - Super",
+      "car_name_abbreviated": "DLM438",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 850,
+      "weight_kg": 2250,
+      "sku": "dirtlatemodel/438",
+      "logo_url": "https://images-static.iracing.com/img/cars/dirtlatemodel/438/dirtlatemodel/438-small.jpg"
+    },
+    {
+      "car_id": 85,
+      "car_name": "Dirt Sprint Car - 360",
+      "car_name_abbreviated": "DSC360",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 720,
+      "weight_kg": 1500,
+      "sku": "dirtsprint/winged/360",
+      "logo_url": "https://images-static.iracing.com/img/cars/dirtsprint/winged/360/dirtsprint/winged/360-small.jpg"
+    },
+    {
+      "car_id": 86,
+      "car_name": "Dirt Sprint Car - 410",
+      "car_name_abbreviated": "DSC410",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 892,
+      "weight_kg": 1400,
+      "sku": "dirtsprint/winged/410",
+      "logo_url": "https://images-static.iracing.com/img/cars/dirtsprint/winged/410/dirtsprint/winged/410-small.jpg"
+    },
+    {
+      "car_id": 87,
+      "car_name": "Dirt Sprint Car - 360 Non-Winged",
+      "car_name_abbreviated": "DS360NW",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 720,
+      "weight_kg": 1375,
+      "sku": "dirtsprint/nonwinged/360",
+      "logo_url": "https://images-static.iracing.com/img/cars/dirtsprint/nonwinged/360/dirtsprint/nonwinged/360-small.jpg"
+    },
+    {
+      "car_id": 88,
+      "car_name": "[Legacy] Porsche 911 GT3 Cup (991)",
+      "car_name_abbreviated": "P911",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 485,
+      "weight_kg": 2878,
+      "sku": "porsche911cup",
+      "logo_url": "https://images-static.iracing.com/img/cars/porsche911cup/porsche911cup-small.jpg"
+    },
+    {
+      "car_id": 89,
+      "car_name": "Dirt Sprint Car - 410 Non-Winged",
+      "car_name_abbreviated": "DS410NW",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 821,
+      "weight_kg": 1475,
+      "sku": "dirtsprint/nonwinged/410",
+      "logo_url": "https://images-static.iracing.com/img/cars/dirtsprint/nonwinged/410/dirtsprint/nonwinged/410-small.jpg"
+    },
+    {
+      "car_id": 91,
+      "car_name": "VW Beetle",
+      "car_name_abbreviated": "VWB",
+      "category": "dirt_road",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 600,
+      "weight_kg": 3000,
+      "sku": "vwbeetlegrc",
+      "logo_url": "https://images-static.iracing.com/img/cars/vwbeetlegrc/vwbeetlegrc-small.jpg"
+    },
+    {
+      "car_id": 92,
+      "car_name": "Ford GTE",
+      "car_name_abbreviated": "FGT7",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 530,
+      "weight_kg": 2745,
+      "sku": "fordgt2017",
+      "logo_url": "https://images-static.iracing.com/img/cars/fordgt2017/fordgt2017-small.jpg"
+    },
+    {
+      "car_id": 93,
+      "car_name": "Ferrari 488 GTE",
+      "car_name_abbreviated": "488E",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 490,
+      "weight_kg": 2778,
+      "sku": "ferrari488gte",
+      "logo_url": "https://images-static.iracing.com/img/cars/ferrari488gte/ferrari488gte-small.jpg"
+    },
+    {
+      "car_id": 94,
+      "car_name": "[Legacy] Ferrari 488 GT3",
+      "car_name_abbreviated": "488T3",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 560,
+      "weight_kg": 2803,
+      "sku": "ferrari488gt3",
+      "logo_url": "https://images-static.iracing.com/img/cars/ferrari488gt3/ferrari488gt3-small.jpg"
+    },
+    {
+      "car_id": 95,
+      "car_name": "Dirt UMP Modified",
+      "car_name_abbreviated": "UMP",
+      "category": "dirt_oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 750,
+      "weight_kg": 2400,
+      "sku": "dirtumpmod",
+      "logo_url": "https://images-static.iracing.com/img/cars/dirtumpmod/dirtumpmod-small.jpg"
+    },
+    {
+      "car_id": 96,
+      "car_name": "Dirt Midget",
+      "car_name_abbreviated": "DM",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 400,
+      "weight_kg": 1035,
+      "sku": "dirtmidget",
+      "logo_url": "https://images-static.iracing.com/img/cars/dirtmidget/dirtmidget-small.jpg"
+    },
+    {
+      "car_id": 98,
+      "car_name": "Audi R18",
+      "car_name_abbreviated": "AR18",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 503,
+      "weight_kg": 1929,
+      "sku": "audir18",
+      "logo_url": "https://images-static.iracing.com/img/cars/audir18/audir18-small.jpg"
+    },
+    {
+      "car_id": 99,
+      "car_name": "Dallara IR18",
+      "car_name_abbreviated": "IR18",
+      "category": "formula_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 700,
+      "weight_kg": 1590,
+      "sku": "dallarair18",
+      "logo_url": "https://images-static.iracing.com/img/cars/dallarair18/dallarair18-small.jpg"
+    },
+    {
+      "car_id": 100,
+      "car_name": "Porsche 919",
+      "car_name_abbreviated": "919",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 900,
+      "weight_kg": 1929,
+      "sku": "porsche919",
+      "logo_url": "https://images-static.iracing.com/img/cars/porsche919/porsche919-small.jpg"
+    },
+    {
+      "car_id": 101,
+      "car_name": "Subaru WRX STI",
+      "car_name_abbreviated": "WRX",
+      "category": "dirt_road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 585,
+      "weight_kg": 2860,
+      "sku": "subaruwrxsti",
+      "logo_url": "https://images-static.iracing.com/img/cars/subaruwrxsti/subaruwrxsti-small.jpg"
+    },
+    {
+      "car_id": 102,
+      "car_name": "Porsche 911 RSR",
+      "car_name_abbreviated": "RSR",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 510,
+      "weight_kg": 2740,
+      "sku": "porsche991rsr",
+      "logo_url": "https://images-static.iracing.com/img/cars/porsche991rsr/porsche991rsr-small.jpg"
+    },
+    {
+      "car_id": 103,
+      "car_name": "NASCAR Cup Series Chevrolet Camaro ZL1",
+      "car_name_abbreviated": "ZL1",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 750,
+      "weight_kg": 3200,
+      "sku": "stockcars/camarozl12018",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars/camarozl12018/stockcars/camarozl12018-small.jpg"
+    },
+    {
+      "car_id": 104,
+      "car_name": "Lucas Oil Off Road Pro 2 Truck",
+      "car_name_abbreviated": "PRO2",
+      "category": "dirt_road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 800,
+      "weight_kg": 4000,
+      "sku": "protrucks/pro2truck",
+      "logo_url": "https://images-static.iracing.com/img/cars/protrucks/pro2truck/protrucks/pro2truck-small.jpg"
+    },
+    {
+      "car_id": 105,
+      "car_name": "Formula Renault 3.5",
+      "car_name_abbreviated": "F35",
+      "category": "formula_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 530,
+      "weight_kg": 1567,
+      "sku": "formularenault35",
+      "logo_url": "https://images-static.iracing.com/img/cars/formularenault35/formularenault35-small.jpg"
+    },
+    {
+      "car_id": 106,
+      "car_name": "Dallara F3",
+      "car_name_abbreviated": "F317",
+      "category": "formula_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 220,
+      "weight_kg": 1213,
+      "sku": "dallaraf3",
+      "logo_url": "https://images-static.iracing.com/img/cars/dallaraf3/dallaraf3-small.jpg"
+    },
+    {
+      "car_id": 107,
+      "car_name": "Lucas Oil Off Road Pro 4 Truck",
+      "car_name_abbreviated": "PRO4",
+      "category": "dirt_road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 800,
+      "weight_kg": 4000,
+      "sku": "protrucks/pro4truck",
+      "logo_url": "https://images-static.iracing.com/img/cars/protrucks/pro4truck/protrucks/pro4truck-small.jpg"
+    },
+    {
+      "car_id": 109,
+      "car_name": "BMW M8 GTE",
+      "car_name_abbreviated": "BMWM8",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 560,
+      "weight_kg": 2640,
+      "sku": "bmwm8gte",
+      "logo_url": "https://images-static.iracing.com/img/cars/bmwm8gte/bmwm8gte-small.jpg"
+    },
+    {
+      "car_id": 110,
+      "car_name": "NASCAR Cup Series Ford Mustang",
+      "car_name_abbreviated": "FM2019",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 750,
+      "weight_kg": 3300,
+      "sku": "stockcars/fordmustang2019",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars/fordmustang2019/stockcars/fordmustang2019-small.jpg"
+    },
+    {
+      "car_id": 111,
+      "car_name": "NASCAR Truck Chevrolet Silverado",
+      "car_name_abbreviated": "CS2019",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 650,
+      "weight_kg": 3450,
+      "sku": "trucks/silverado2019",
+      "logo_url": "https://images-static.iracing.com/img/cars/trucks/silverado2019/trucks/silverado2019-small.jpg"
+    },
+    {
+      "car_id": 112,
+      "car_name": "Audi RS 3 LMS TCR",
+      "car_name_abbreviated": "RS3",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 350,
+      "weight_kg": 2673,
+      "sku": "audirs3lms",
+      "logo_url": "https://images-static.iracing.com/img/cars/audirs3lms/audirs3lms-small.jpg"
+    },
+    {
+      "car_id": 113,
+      "car_name": "Lucas Oil Off Road Pro 2 Lite",
+      "car_name_abbreviated": "PRO2L",
+      "category": "dirt_road",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 400,
+      "weight_kg": 4000,
+      "sku": "protrucks/pro2lite",
+      "logo_url": "https://images-static.iracing.com/img/cars/protrucks/pro2lite/protrucks/pro2lite-small.jpg"
+    },
+    {
+      "car_id": 114,
+      "car_name": "NASCAR XFINITY Chevrolet Camaro",
+      "car_name_abbreviated": "XCC",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 650,
+      "weight_kg": 3450,
+      "sku": "stockcars2/camaro2019",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars2/camaro2019/stockcars2/camaro2019-small.jpg"
+    },
+    {
+      "car_id": 115,
+      "car_name": "NASCAR XFINITY Ford Mustang",
+      "car_name_abbreviated": "XFM",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 650,
+      "weight_kg": 3450,
+      "sku": "stockcars2/mustang2019",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars2/mustang2019/stockcars2/mustang2019-small.jpg"
+    },
+    {
+      "car_id": 116,
+      "car_name": "NASCAR XFINITY Toyota Supra",
+      "car_name_abbreviated": "XTS",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 650,
+      "weight_kg": 3450,
+      "sku": "stockcars2/supra2019",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars2/supra2019/stockcars2/supra2019-small.jpg"
+    },
+    {
+      "car_id": 117,
+      "car_name": "[Legacy] Supercars Holden ZB Commodore",
+      "car_name_abbreviated": "HZBC",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 635,
+      "weight_kg": 3076,
+      "sku": "v8supercars/holden2019",
+      "logo_url": "https://images-static.iracing.com/img/cars/v8supercars/holden2019/v8supercars/holden2019-small.jpg"
+    },
+    {
+      "car_id": 118,
+      "car_name": "[Legacy] Supercars Ford Mustang GT",
+      "car_name_abbreviated": "FMGT",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 635,
+      "weight_kg": 3076,
+      "sku": "v8supercars/fordmustanggt",
+      "logo_url": "https://images-static.iracing.com/img/cars/v8supercars/fordmustanggt/v8supercars/fordmustanggt-small.jpg"
+    },
+    {
+      "car_id": 119,
+      "car_name": "Porsche 718 Cayman GT4 Clubsport MR",
+      "car_name_abbreviated": "P718",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 425,
+      "weight_kg": 2910,
+      "sku": "porsche718gt4",
+      "logo_url": "https://images-static.iracing.com/img/cars/porsche718gt4/porsche718gt4-small.jpg"
+    },
+    {
+      "car_id": 120,
+      "car_name": "Indy Pro 2000 PM-18",
+      "car_name_abbreviated": "PM18",
+      "category": "formula_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 275,
+      "weight_kg": 1100,
+      "sku": "indypropm18",
+      "logo_url": "https://images-static.iracing.com/img/cars/indypropm18/indypropm18-small.jpg"
+    },
+    {
+      "car_id": 121,
+      "car_name": "USF 2000",
+      "car_name_abbreviated": "PM17",
+      "category": "formula_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 175,
+      "weight_kg": 1100,
+      "sku": "usf2000usf17",
+      "logo_url": "https://images-static.iracing.com/img/cars/usf2000usf17/usf2000usf17-small.jpg"
+    },
+    {
+      "car_id": 122,
+      "car_name": "BMW M4 F82 GT4 - 2018",
+      "car_name_abbreviated": "BMWM4",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 431,
+      "weight_kg": 3153,
+      "sku": "bmwm4gt4",
+      "logo_url": "https://images-static.iracing.com/img/cars/bmwm4gt4/bmwm4gt4-small.jpg"
+    },
+    {
+      "car_id": 123,
+      "car_name": "NASCAR Truck Ford F150",
+      "car_name_abbreviated": "F150",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 650,
+      "weight_kg": 3450,
+      "sku": "trucks/fordf150",
+      "logo_url": "https://images-static.iracing.com/img/cars/trucks/fordf150/trucks/fordf150-small.jpg"
+    },
+    {
+      "car_id": 124,
+      "car_name": "NASCAR Legends Chevrolet Monte Carlo - 1987",
+      "car_name_abbreviated": "C87",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 650,
+      "weight_kg": 3700,
+      "sku": "stockcars/chevymontecarlo87",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars/chevymontecarlo87/stockcars/chevymontecarlo87-small.jpg"
+    },
+    {
+      "car_id": 125,
+      "car_name": "NASCAR Legends Ford Thunderbird - 1987",
+      "car_name_abbreviated": "F87",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 650,
+      "weight_kg": 3700,
+      "sku": "stockcars/fordthunderbird87",
+      "logo_url": "https://images-static.iracing.com/img/cars/nascarfordthunderbird1987/nascarfordthunderbird1987-small.jpg"
+    },
+    {
+      "car_id": 127,
+      "car_name": "Chevrolet Corvette C8.R GTE",
+      "car_name_abbreviated": "C8R",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 550,
+      "weight_kg": 2750,
+      "sku": "c8rvettegte",
+      "logo_url": "https://images-static.iracing.com/img/cars/c8rvettegte/c8rvettegte-small.jpg"
+    },
+    {
+      "car_id": 128,
+      "car_name": "Dallara P217",
+      "car_name_abbreviated": "P217",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 600,
+      "weight_kg": 2050,
+      "sku": "dallarap217",
+      "logo_url": "https://images-static.iracing.com/img/cars/dallarap217/dallarap217-small.jpg"
+    },
+    {
+      "car_id": 129,
+      "car_name": "Dallara iR-01",
+      "car_name_abbreviated": "IR01",
+      "category": "formula_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 900,
+      "weight_kg": 1575,
+      "sku": "dallarair01",
+      "logo_url": "https://images-static.iracing.com/img/cars/dallarair01/dallarair01-small.jpg"
+    },
+    {
+      "car_id": 131,
+      "car_name": "Dirt Big Block Modified",
+      "car_name_abbreviated": "BBM",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 757,
+      "weight_kg": 2646,
+      "sku": "dirtmodified/bigblock",
+      "logo_url": "https://images-static.iracing.com/img/cars/dirtmodified/bigblock/dirtmodified/bigblock-small.jpg"
+    },
+    {
+      "car_id": 132,
+      "car_name": "BMW M4 GT3 EVO",
+      "car_name_abbreviated": "M4GT3",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 500,
+      "weight_kg": 3013,
+      "sku": "bmwm4gt3",
+      "logo_url": "https://images-static.iracing.com/img/cars/bmwm4gt3/bmwm4gt3-small.jpg"
+    },
+    {
+      "car_id": 133,
+      "car_name": "Lamborghini Huracán GT3 EVO",
+      "car_name_abbreviated": "LGT3",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 500,
+      "weight_kg": 3013,
+      "sku": "lamborghinievogt3",
+      "logo_url": "https://images-static.iracing.com/img/cars/lamborghinievogt3/lamborghinievogt3-small.jpg"
+    },
+    {
+      "car_id": 134,
+      "car_name": "Dirt 358 Modified",
+      "car_name_abbreviated": "358MOD",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 510,
+      "weight_kg": 2551,
+      "sku": "dirtmodified/358",
+      "logo_url": "https://images-static.iracing.com/img/cars/dirtmodified/358/dirtmodified/358-small.jpg"
+    },
+    {
+      "car_id": 135,
+      "car_name": "McLaren 570S GT4",
+      "car_name_abbreviated": "M570S",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 461,
+      "weight_kg": 3086,
+      "sku": "mclaren570sgt4",
+      "logo_url": "https://images-static.iracing.com/img/cars/mclaren570sgt4/mclaren570sgt4-small.jpg"
+    },
+    {
+      "car_id": 137,
+      "car_name": "[Legacy] Porsche 911 GT3 R",
+      "car_name_abbreviated": "PGTR",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 500,
+      "weight_kg": 2822,
+      "sku": "porsche911rgt3",
+      "logo_url": "https://images-static.iracing.com/img/cars/porsche911rgt3/porsche911rgt3-small.jpg"
+    },
+    {
+      "car_id": 138,
+      "car_name": "VW Beetle - Lite",
+      "car_name_abbreviated": "VWBL",
+      "category": "dirt_road",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 262,
+      "weight_kg": 1371,
+      "sku": "vwbeetlegrc/lite",
+      "logo_url": "https://images-static.iracing.com/img/cars/vwbeetlegrc/lite/vwbeetlegrc/lite-small.jpg"
+    },
+    {
+      "car_id": 139,
+      "car_name": "NASCAR Cup Series Next Gen Chevrolet Camaro ZL1",
+      "car_name_abbreviated": "NGC",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 670,
+      "weight_kg": 3500,
+      "sku": "stockcars/chevycamarozl12022",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars/chevycamarozl12022/stockcars/chevycamarozl12022-small.jpg"
+    },
+    {
+      "car_id": 140,
+      "car_name": "NASCAR Cup Series Next Gen Ford Mustang",
+      "car_name_abbreviated": "NGF",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 670,
+      "weight_kg": 3500,
+      "sku": "stockcars/fordmustang2022",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars/fordmustang2022/stockcars/fordmustang2022-small.jpg"
+    },
+    {
+      "car_id": 141,
+      "car_name": "NASCAR Cup Series Next Gen Toyota Camry",
+      "car_name_abbreviated": "NGT",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 670,
+      "weight_kg": 3500,
+      "sku": "stockcars/toyotacamry2022",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars/toyotacamry2022/stockcars/toyotacamry2022-small.jpg"
+    },
+    {
+      "car_id": 142,
+      "car_name": "Formula Vee",
+      "car_name_abbreviated": "FVEE",
+      "category": "formula_car",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 69,
+      "weight_kg": 825,
+      "sku": "formulavee",
+      "logo_url": "https://images-static.iracing.com/img/cars/formulavee/formulavee-small.jpg"
+    },
+    {
+      "car_id": 143,
+      "car_name": "Porsche 911 GT3 Cup (992)",
+      "car_name_abbreviated": "P992",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 510,
+      "weight_kg": 2778,
+      "sku": "porsche992cup",
+      "logo_url": "https://images-static.iracing.com/img/cars/porsche992cup/porsche992cup-small.jpg"
+    },
+    {
+      "car_id": 144,
+      "car_name": "Ferrari 488 GT3 Evo 2020",
+      "car_name_abbreviated": "FEVO",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 600,
+      "weight_kg": 2772,
+      "sku": "ferrarievogt3",
+      "logo_url": "https://images-static.iracing.com/img/cars/ferrarievogt3/ferrarievogt3-small.jpg"
+    },
+    {
+      "car_id": 145,
+      "car_name": "Mercedes-AMG W12 E Performance",
+      "car_name_abbreviated": "MW12",
+      "category": "formula_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 1000,
+      "weight_kg": 1655,
+      "sku": "mercedesw12",
+      "logo_url": "https://images-static.iracing.com/img/cars/mercedesw12/mercedesw12-small.jpg"
+    },
+    {
+      "car_id": 146,
+      "car_name": "Hyundai Elantra N TCR",
+      "car_name_abbreviated": "HECN7",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 350,
+      "weight_kg": 2673,
+      "sku": "hyundaielantracn7",
+      "logo_url": "https://images-static.iracing.com/img/cars/hyundaielantracn7/hyundaielantracn7-small.jpg"
+    },
+    {
+      "car_id": 147,
+      "car_name": "Honda Civic Type R TCR",
+      "car_name_abbreviated": "HCTR",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 350,
+      "weight_kg": 2673,
+      "sku": "hondacivictyper",
+      "logo_url": "https://images-static.iracing.com/img/cars/hondacivictyper/hondacivictyper-small.jpg"
+    },
+    {
+      "car_id": 148,
+      "car_name": "FIA F4",
+      "car_name_abbreviated": "F4",
+      "category": "formula_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 160,
+      "weight_kg": 1257,
+      "sku": "formulair04",
+      "logo_url": "https://images-static.iracing.com/img/cars/formulair04/formulair04-small.jpg"
+    },
+    {
+      "car_id": 149,
+      "car_name": "Radical SR10",
+      "car_name_abbreviated": "SR10",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 425,
+      "weight_kg": 1598,
+      "sku": "radicalsr10",
+      "logo_url": "https://images-static.iracing.com/img/cars/radicalsr10/radicalsr10-small.jpg"
+    },
+    {
+      "car_id": 150,
+      "car_name": "Aston Martin Vantage GT4",
+      "car_name_abbreviated": "AMV4",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 450,
+      "weight_kg": 3230,
+      "sku": "amvantagegt4",
+      "logo_url": "https://images-static.iracing.com/img/cars/amvantagegt4/amvantagegt4-small.jpg"
+    },
+    {
+      "car_id": 151,
+      "car_name": "Stock Car Brasil Chevrolet Cruze",
+      "car_name_abbreviated": "SCCC",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 415,
+      "weight_kg": 3053,
+      "sku": "stockcarbrasil/cruze",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcarbrasil/cruze/stockcarbrasil/cruze-small.jpg"
+    },
+    {
+      "car_id": 152,
+      "car_name": "Stock Car Brasil Toyota Corolla",
+      "car_name_abbreviated": "SCTC",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 415,
+      "weight_kg": 3053,
+      "sku": "stockcarbrasil/corolla",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcarbrasil/corolla/stockcarbrasil/corolla-small.jpg"
+    },
+    {
+      "car_id": 153,
+      "car_name": "Hyundai Veloster N TCR",
+      "car_name_abbreviated": "HVTC",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 350,
+      "weight_kg": 2789,
+      "sku": "hyundaivelostern",
+      "logo_url": "https://images-static.iracing.com/img/cars/hyundaivelostern/hyundaivelostern-small.jpg"
+    },
+    {
+      "car_id": 154,
+      "car_name": "NASCAR Legends Buick LeSabre - 1987",
+      "car_name_abbreviated": "B87",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 650,
+      "weight_kg": 3700,
+      "sku": "stockcars/buicklesabre87",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars/buicklesabre87/stockcars/buicklesabre87-small.jpg"
+    },
+    {
+      "car_id": 155,
+      "car_name": "NASCAR Truck Toyota Tundra TRD Pro",
+      "car_name_abbreviated": "TTP",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 650,
+      "weight_kg": 3450,
+      "sku": "trucks/toyotatundra2022",
+      "logo_url": "https://images-static.iracing.com/img/cars/trucks/toyotatundra2022/trucks/toyotatundra2022-small.jpg"
+    },
+    {
+      "car_id": 156,
+      "car_name": "Mercedes-AMG GT3 2020",
+      "car_name_abbreviated": "MGT3E",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 515,
+      "weight_kg": 2833,
+      "sku": "mercedesamgevogt3",
+      "logo_url": "https://images-static.iracing.com/img/cars/mercedesamgevogt3/mercedesamgevogt3-small.jpg"
+    },
+    {
+      "car_id": 157,
+      "car_name": "Mercedes-AMG GT4",
+      "car_name_abbreviated": "MGT4",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 515,
+      "weight_kg": 3064,
+      "sku": "mercedesamggt4",
+      "logo_url": "https://images-static.iracing.com/img/cars/mercedesamggt4/mercedesamggt4-small.jpg"
+    },
+    {
+      "car_id": 158,
+      "car_name": "Porsche Mission R",
+      "car_name_abbreviated": "PMR",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 1073,
+      "weight_kg": 3307,
+      "sku": "porschemissionr",
+      "logo_url": "https://images-static.iracing.com/img/cars/porschemissionr/porschemissionr-small.jpg"
+    },
+    {
+      "car_id": 159,
+      "car_name": "BMW M Hybrid V8",
+      "car_name_abbreviated": "BMWGTP",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 665,
+      "weight_kg": 2447,
+      "sku": "bmwlmdh",
+      "logo_url": "https://images-static.iracing.com/img/cars/bmwlmdh/bmwlmdh-small.jpg"
+    },
+    {
+      "car_id": 160,
+      "car_name": "Toyota GR86",
+      "car_name_abbreviated": "GR86",
+      "category": "sports_car",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 228,
+      "weight_kg": 2868,
+      "sku": "toyotagr86",
+      "logo_url": "https://images-static.iracing.com/img/cars/toyotagr86/toyotagr86-small.jpg"
+    },
+    {
+      "car_id": 161,
+      "car_name": "Mercedes-AMG W13 E Performance",
+      "car_name_abbreviated": "MW13",
+      "category": "formula_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 1070,
+      "weight_kg": 1753,
+      "sku": "mercedesw13",
+      "logo_url": "https://images-static.iracing.com/img/cars/mercedesw13/mercedesw13-small.jpg"
+    },
+    {
+      "car_id": 162,
+      "car_name": "Renault Clio",
+      "car_name_abbreviated": "RENC",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 200,
+      "weight_kg": 2271,
+      "sku": "renaultcliocup",
+      "logo_url": "https://images-static.iracing.com/img/cars/renaultcliocup/renaultcliocup-small.jpg"
+    },
+    {
+      "car_id": 163,
+      "car_name": "Ray FF1600",
+      "car_name_abbreviated": "GR22",
+      "category": "formula_car",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 116,
+      "weight_kg": 1108,
+      "sku": "raygr22",
+      "logo_url": "https://images-static.iracing.com/img/cars/raygr22/raygr22-small.jpg"
+    },
+    {
+      "car_id": 164,
+      "car_name": "Late Model Stock",
+      "car_name_abbreviated": "LM23",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 500,
+      "weight_kg": 3100,
+      "sku": "latemodel2023",
+      "logo_url": "https://images-static.iracing.com/img/cars/latemodel2023/latemodel2023-small.jpg"
+    },
+    {
+      "car_id": 165,
+      "car_name": "Ligier JS P320",
+      "car_name_abbreviated": "LJSP",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 455,
+      "weight_kg": 2094,
+      "sku": "ligierjsp320",
+      "logo_url": "https://images-static.iracing.com/img/cars/ligierjsp320/ligierjsp320-small.jpg"
+    },
+    {
+      "car_id": 167,
+      "car_name": "[Legacy] Gen 4 Cup",
+      "car_name_abbreviated": "G4CUP",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 3.25,
+      "hp": 725,
+      "weight_kg": 3400,
+      "sku": "stockcars2/chevy/gen4cup",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars2/chevy/gen4cup/stockcars2/chevy/gen4cup-small.jpg"
+    },
+    {
+      "car_id": 168,
+      "car_name": "Cadillac V-Series.R GTP",
+      "car_name_abbreviated": "CGTP",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 670,
+      "weight_kg": 2380,
+      "sku": "cadillacvseriesrgtp",
+      "logo_url": "https://images-static.iracing.com/img/cars/cadillacvseriesrgtp/cadillacvseriesrgtp-small.jpg"
+    },
+    {
+      "car_id": 169,
+      "car_name": "Porsche 911 GT3 R (992)",
+      "car_name_abbreviated": "992R",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 565,
+      "weight_kg": 2756,
+      "sku": "porsche992rgt3",
+      "logo_url": "https://images-static.iracing.com/img/cars/porsche992rgt3/porsche992rgt3-small.jpg"
+    },
+    {
+      "car_id": 170,
+      "car_name": "Acura ARX-06 GTP",
+      "car_name_abbreviated": "AGTP",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 665,
+      "weight_kg": 2447,
+      "sku": "acuraarx06gtp",
+      "logo_url": "https://images-static.iracing.com/img/cars/acuraarx06gtp/acuraarx06gtp-small.jpg"
+    },
+    {
+      "car_id": 171,
+      "car_name": "Super Formula SF23 - Toyota",
+      "car_name_abbreviated": "SF23T",
+      "category": "formula_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 550,
+      "weight_kg": 1477,
+      "sku": "superformulasf23/toyota",
+      "logo_url": "https://images-static.iracing.com/img/cars/superformulasf23/toyota/superformulasf23/toyota-small.jpg"
+    },
+    {
+      "car_id": 172,
+      "car_name": "Super Formula SF23 - Honda",
+      "car_name_abbreviated": "SF23H",
+      "category": "formula_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 550,
+      "weight_kg": 1477,
+      "sku": "superformulasf23/honda",
+      "logo_url": "https://images-static.iracing.com/img/cars/superformulasf23/honda/superformulasf23/honda-small.jpg"
+    },
+    {
+      "car_id": 173,
+      "car_name": "Ferrari 296 GT3",
+      "car_name_abbreviated": "F296",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 524,
+      "weight_kg": 2978,
+      "sku": "ferrari296gt3",
+      "logo_url": "https://images-static.iracing.com/img/cars/ferrari296gt3/ferrari296gt3-small.jpg"
+    },
+    {
+      "car_id": 174,
+      "car_name": "Porsche 963 GTP",
+      "car_name_abbreviated": "PGTP",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 665,
+      "weight_kg": 2469,
+      "sku": "porsche963gtp",
+      "logo_url": "https://images-static.iracing.com/img/cars/porsche963gtp/porsche963gtp-small.jpg"
+    },
+    {
+      "car_id": 175,
+      "car_name": "NASCAR Legends Pontiac Grand Prix - 1987",
+      "car_name_abbreviated": "P87",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 650,
+      "weight_kg": 3700,
+      "sku": "stockcars/pontiacgrandprix87",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars/pontiacgrandprix87/stockcars/pontiacgrandprix87-small.jpg"
+    },
+    {
+      "car_id": 176,
+      "car_name": "Audi R8 LMS EVO II GT3",
+      "car_name_abbreviated": "AEVO2",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 518,
+      "weight_kg": 2910,
+      "sku": "audir8lmsevo2gt3",
+      "logo_url": "https://images-static.iracing.com/img/cars/audir8lmsevo2gt3/audir8lmsevo2gt3-small.jpg"
+    },
+    {
+      "car_id": 178,
+      "car_name": "Super Formula Lights",
+      "car_name_abbreviated": "SFL324",
+      "category": "formula_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 276,
+      "weight_kg": 1290,
+      "sku": "superformulalights324",
+      "logo_url": "https://images-static.iracing.com/img/cars/superformulalights324/superformulalights324-small.jpg"
+    },
+    {
+      "car_id": 179,
+      "car_name": "SRX",
+      "car_name_abbreviated": "SRX",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 700,
+      "weight_kg": 3250,
+      "sku": "srx",
+      "logo_url": "https://images-static.iracing.com/img/cars/srx/srx-small.jpg"
+    },
+    {
+      "car_id": 180,
+      "car_name": "Dirt Micro Sprint Car - Winged",
+      "car_name_abbreviated": "MSCW",
+      "category": "dirt_oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 120,
+      "weight_kg": 780,
+      "sku": "dirtmicrosprint/winged",
+      "logo_url": "https://images-static.iracing.com/img/cars/dirtmicrosprint/winged/dirtmicrosprint/winged-small.jpg"
+    },
+    {
+      "car_id": 181,
+      "car_name": "Dirt Micro Sprint Car - Non-Winged",
+      "car_name_abbreviated": "MSCNW",
+      "category": "dirt_oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 120,
+      "weight_kg": 755,
+      "sku": "dirtmicrosprint/nonwinged",
+      "logo_url": "https://images-static.iracing.com/img/cars/dirtmicrosprint/nonwinged/dirtmicrosprint/nonwinged-small.jpg"
+    },
+    {
+      "car_id": 182,
+      "car_name": "Dirt Outlaw Micro Sprint Car - Winged",
+      "car_name_abbreviated": "MSCOW",
+      "category": "dirt_oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 167,
+      "weight_kg": 780,
+      "sku": "dirtmicrosprint/winged/outlaw",
+      "logo_url": "https://images-static.iracing.com/img/cars/dirtmicrosprint/winged/outlaw/dirtmicrosprint/winged/outlaw-small.jpg"
+    },
+    {
+      "car_id": 183,
+      "car_name": "Dirt Outlaw Micro Sprint Car - Non-Winged",
+      "car_name_abbreviated": "MSCONW",
+      "category": "dirt_oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 167,
+      "weight_kg": 755,
+      "sku": "dirtmicrosprint/nonwinged/outlaw",
+      "logo_url": "https://images-static.iracing.com/img/cars/dirtmicrosprint/nonwinged/outlaw/dirtmicrosprint/nonwinged/outlaw-small.jpg"
+    },
+    {
+      "car_id": 184,
+      "car_name": "Chevrolet Corvette Z06 GT3.R",
+      "car_name_abbreviated": "CZ06",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 522,
+      "weight_kg": 2943,
+      "sku": "chevyvettez06rgt3",
+      "logo_url": "https://images-static.iracing.com/img/cars/chevyvettez06rgt3/chevyvettez06rgt3-small.jpg"
+    },
+    {
+      "car_id": 185,
+      "car_name": "Ford Mustang GT3",
+      "car_name_abbreviated": "FMGT3",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 516,
+      "weight_kg": 2900,
+      "sku": "fordmustanggt3",
+      "logo_url": "https://images-static.iracing.com/img/cars/fordmustanggt3/fordmustanggt3-small.jpg"
+    },
+    {
+      "car_id": 186,
+      "car_name": "Street Stock - Casino M2",
+      "car_name_abbreviated": "SSC",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 375,
+      "weight_kg": 3400,
+      "sku": "streetstock/streetstock2",
+      "logo_url": "https://images-static.iracing.com/img/cars/streetstock/streetstock2/streetstock/streetstock2-small.jpg"
+    },
+    {
+      "car_id": 187,
+      "car_name": "Street Stock - Eagle T3",
+      "car_name_abbreviated": "SSE",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 375,
+      "weight_kg": 3400,
+      "sku": "streetstock/streetstock3",
+      "logo_url": "https://images-static.iracing.com/img/cars/streetstock/streetstock3/streetstock/streetstock3-small.jpg"
+    },
+    {
+      "car_id": 188,
+      "car_name": "McLaren 720S GT3 EVO",
+      "car_name_abbreviated": "720GT3",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 740,
+      "weight_kg": 2932,
+      "sku": "mclaren720sgt3",
+      "logo_url": "https://images-static.iracing.com/img/cars/mclaren720sgt3/mclaren720sgt3-small.jpg"
+    },
+    {
+      "car_id": 189,
+      "car_name": "BMW M4 G82 GT4 Evo",
+      "car_name_abbreviated": "BMWGT4",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 520,
+      "weight_kg": 3377,
+      "sku": "bmwm4evogt4",
+      "logo_url": "https://images-static.iracing.com/img/cars/bmwm4evogt4/bmwm4evogt4-small.jpg"
+    },
+    {
+      "car_id": 190,
+      "car_name": "Supercars Ford Mustang Gen 3",
+      "car_name_abbreviated": "SFMG3",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 600,
+      "weight_kg": 2955,
+      "sku": "supercars/fordmustanggen3",
+      "logo_url": "https://images-static.iracing.com/img/cars/supercars/fordmustanggen3/supercars/fordmustanggen3-small.jpg"
+    },
+    {
+      "car_id": 191,
+      "car_name": "Mini Stock",
+      "car_name_abbreviated": "MNSTK",
+      "category": "oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 200,
+      "weight_kg": 2350,
+      "sku": "ministock",
+      "logo_url": "https://images-static.iracing.com/img/cars/ministock/ministock-small.jpg"
+    },
+    {
+      "car_id": 192,
+      "car_name": "Supercars Chevrolet Camaro Gen 3",
+      "car_name_abbreviated": "SCCG3",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 600,
+      "weight_kg": 2955,
+      "sku": "supercars/chevycamarogen3",
+      "logo_url": "https://images-static.iracing.com/img/cars/supercars/chevycamarogen3/supercars/chevycamarogen3-small.jpg"
+    },
+    {
+      "car_id": 193,
+      "car_name": "Dirt Mini Stock",
+      "car_name_abbreviated": "DMNST",
+      "category": "oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 200,
+      "weight_kg": 2350,
+      "sku": "dirtministock",
+      "logo_url": "https://images-static.iracing.com/img/cars/dirtministock/dirtministock-small.jpg"
+    },
+    {
+      "car_id": 194,
+      "car_name": "Acura NSX GT3 EVO 22",
+      "car_name_abbreviated": "NSXE22",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 520,
+      "weight_kg": 2910,
+      "sku": "acuransxevo22gt3",
+      "logo_url": "https://images-static.iracing.com/img/cars/acuransxevo22gt3/acuransxevo22gt3-small.jpg"
+    },
+    {
+      "car_id": 195,
+      "car_name": "BMW M2 CS Racing",
+      "car_name_abbreviated": "BMWM2",
+      "category": "sports_car",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "hp": 365,
+      "weight_kg": 3405,
+      "sku": "bmwm2csr",
+      "logo_url": "https://images-static.iracing.com/img/cars/bmwm2csr/bmwm2csr-small.jpg"
+    },
+    {
+      "car_id": 196,
+      "car_name": "Ferrari 499P",
+      "car_name_abbreviated": "F499P",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 665,
+      "weight_kg": 2469,
+      "sku": "ferrari499p",
+      "logo_url": "https://images-static.iracing.com/img/cars/ferrari499p/ferrari499p-small.jpg"
+    },
+    {
+      "car_id": 198,
+      "car_name": "ARCA Chevrolet SS",
+      "car_name_abbreviated": "ACSS25",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 700,
+      "weight_kg": 3450,
+      "sku": "stockcars2/arcachevy25",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars2/arcachevy25/stockcars2/arcachevy25-small.jpg"
+    },
+    {
+      "car_id": 199,
+      "car_name": "ARCA Ford Mustang",
+      "car_name_abbreviated": "ARCAFM",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 700,
+      "weight_kg": 3450,
+      "sku": "stockcars2/arcaford25",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars2/arcaford25/stockcars2/arcaford25-small.jpg"
+    },
+    {
+      "car_id": 200,
+      "car_name": "ARCA Toyota Camry",
+      "car_name_abbreviated": "ARCATC",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 700,
+      "weight_kg": 3450,
+      "sku": "stockcars2/arcatoyota25",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars2/arcatoyota25/stockcars2/arcatoyota25-small.jpg"
+    },
+    {
+      "car_id": 201,
+      "car_name": "Gen 4 Chevrolet Monte Carlo - 2003",
+      "car_name_abbreviated": "G4CMC",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 700,
+      "weight_kg": 3400,
+      "sku": "stockcars/chevymontecarlo03",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars/chevymontecarlo03/stockcars/chevymontecarlo03-small.jpg"
+    },
+    {
+      "car_id": 202,
+      "car_name": "Gen 4 Ford Taurus - 2003",
+      "car_name_abbreviated": "G4FT",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 700,
+      "weight_kg": 3400,
+      "sku": "stockcars/fordtaurus03",
+      "logo_url": "https://images-static.iracing.com/img/cars/stockcars/fordtaurus03/stockcars/fordtaurus03-small.jpg"
+    },
+    {
+      "car_id": 203,
+      "car_name": "Ferrari 296 Challenge",
+      "car_name_abbreviated": "F296C",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 690,
+      "weight_kg": 3075,
+      "sku": "ferrari296challenge",
+      "logo_url": "https://images-static.iracing.com/img/cars/ferrari296challenge/ferrari296challenge-small.jpg"
+    },
+    {
+      "car_id": 204,
+      "car_name": "Ford Mustang GT4",
+      "car_name_abbreviated": "FMGT4",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 500,
+      "weight_kg": 3241,
+      "sku": "fordmustanggt4",
+      "logo_url": "https://images-static.iracing.com/img/cars/fordmustanggt4/fordmustanggt4-small.jpg"
+    },
+    {
+      "car_id": 205,
+      "car_name": "Dallara IL-15",
+      "car_name_abbreviated": "DIL15",
+      "category": "formula_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 450,
+      "weight_kg": 1420,
+      "sku": "dallarail15",
+      "logo_url": "https://images-static.iracing.com/img/cars/dallarail15/dallarail15-small.jpg"
+    },
+    {
+      "car_id": 206,
+      "car_name": "Aston Martin Vantage GT3 EVO",
+      "car_name_abbreviated": "AMGT3",
+      "category": "sports_car",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "hp": 535,
+      "weight_kg": 2910,
+      "sku": "amvantageevogt3",
+      "logo_url": "https://images-static.iracing.com/img/cars/amvantageevogt3/amvantageevogt3-small.jpg"
+    }
+  ],
+  "tracks": [
+    {
+      "track_id": 509,
+      "track_name": "Algarve International Circuit",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "algarve",
+      "logo_url": "https://images-static.iracing.com/img/tracks/algarve/algarve-small.jpg",
+      "configs": [
+        {
+          "track_id": 509,
+          "config_name": "Grand Prix",
+          "length_km": 0.002853
+        },
+        {
+          "track_id": 510,
+          "config_name": "Grand Prix - Chicanes",
+          "length_km": 0.002911
+        },
+        {
+          "track_id": 511,
+          "config_name": "Moto",
+          "length_km": 0.002853
+        },
+        {
+          "track_id": 512,
+          "config_name": "Moto - Chicanes",
+          "length_km": 0.002853
+        }
+      ]
+    },
+    {
+      "track_id": 225,
+      "track_name": "Auto Club Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "autoclubspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/autoclubspeedway/autoclubspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 225,
+          "config_name": "Oval",
+          "length_km": 0.002
+        },
+        {
+          "track_id": 226,
+          "config_name": "Competition",
+          "length_km": 0.0028
+        },
+        {
+          "track_id": 227,
+          "config_name": "Moto",
+          "length_km": 0.0023599999999999997
+        },
+        {
+          "track_id": 228,
+          "config_name": "Interior",
+          "length_km": 0.0015
+        }
+      ]
+    },
+    {
+      "track_id": 572,
+      "track_name": "Autódromo Hermanos Rodríguez",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "mexicocity",
+      "logo_url": "https://images-static.iracing.com/img/tracks/mexicocity/mexicocity-small.jpg",
+      "configs": [
+        {
+          "track_id": 572,
+          "config_name": "Grand Prix",
+          "length_km": 0.0026739999999999997
+        },
+        {
+          "track_id": 573,
+          "config_name": "Grand Prix Historic",
+          "length_km": 0.002645
+        },
+        {
+          "track_id": 574,
+          "config_name": "National",
+          "length_km": 0.0024289999999999997
+        },
+        {
+          "track_id": 575,
+          "config_name": "National Historic",
+          "length_km": 0.0024
+        },
+        {
+          "track_id": 576,
+          "config_name": "EV Circuit",
+          "length_km": 0.0016339999999999998
+        },
+        {
+          "track_id": 577,
+          "config_name": "Oval",
+          "length_km": 0.001
+        },
+        {
+          "track_id": 578,
+          "config_name": "Oval Stadium",
+          "length_km": 0.001034
+        }
+      ]
+    },
+    {
+      "track_id": 266,
+      "track_name": "Autodromo Internazionale Enzo e Dino Ferrari",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "autodromointernazionaleenzoedinoferrari",
+      "logo_url": "https://images-static.iracing.com/img/tracks/autodromointernazionaleenzoedinoferrari/autodromointernazionaleenzoedinoferrari-small.jpg",
+      "configs": [
+        {
+          "track_id": 266,
+          "config_name": "Grand Prix",
+          "length_km": 0.0030499999999999998
+        },
+        {
+          "track_id": 267,
+          "config_name": "Moto",
+          "length_km": 0.0030670000000000003
+        }
+      ]
+    },
+    {
+      "track_id": 498,
+      "track_name": "Autodromo Internazionale del Mugello",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "mugello",
+      "logo_url": "https://images-static.iracing.com/img/tracks/mugello/mugello-small.jpg",
+      "configs": [
+        {
+          "track_id": 498,
+          "config_name": "Grand Prix",
+          "length_km": 0.0032589999999999997
+        },
+        {
+          "track_id": 499,
+          "config_name": "Short",
+          "length_km": 0.001416
+        }
+      ]
+    },
+    {
+      "track_id": 212,
+      "track_name": "Autódromo José Carlos Pace",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "autodromojosecarlospace",
+      "logo_url": "https://images-static.iracing.com/img/tracks/autodromojosecarlospace/autodromojosecarlospace-small.jpg",
+      "configs": [
+        {
+          "track_id": 212,
+          "config_name": "Grand Prix",
+          "length_km": 0.002676
+        },
+        {
+          "track_id": 213,
+          "config_name": "Moto",
+          "length_km": 0.002676
+        }
+      ]
+    },
+    {
+      "track_id": 239,
+      "track_name": "Autodromo Nazionale Monza",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "autodromonazionalemonza",
+      "logo_url": "https://images-static.iracing.com/img/tracks/autodromonazionalemonza/autodromonazionalemonza-small.jpg",
+      "configs": [
+        {
+          "track_id": 239,
+          "config_name": "Grand Prix",
+          "length_km": 0.0036
+        },
+        {
+          "track_id": 240,
+          "config_name": "Combined without chicanes",
+          "length_km": 0.006213
+        },
+        {
+          "track_id": 241,
+          "config_name": "Junior",
+          "length_km": 0.001494
+        },
+        {
+          "track_id": 242,
+          "config_name": "GP without chicanes",
+          "length_km": 0.0035
+        },
+        {
+          "track_id": 243,
+          "config_name": "Oval - Right turning",
+          "length_km": 0.002641
+        },
+        {
+          "track_id": 244,
+          "config_name": "GP without first chicane",
+          "length_km": 0.0035
+        },
+        {
+          "track_id": 245,
+          "config_name": "Oval - Left turning",
+          "length_km": 0.002641
+        },
+        {
+          "track_id": 246,
+          "config_name": "Combined without first chicane",
+          "length_km": 0.006213
+        },
+        {
+          "track_id": 247,
+          "config_name": "Combined",
+          "length_km": 0.006213
+        }
+      ]
+    },
+    {
+      "track_id": 46,
+      "track_name": "Barber Motorsports Park",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "barbermotorsportspark",
+      "logo_url": "https://images-static.iracing.com/img/tracks/barbermotorsportspark/barbermotorsportspark-small.jpg",
+      "configs": [
+        {
+          "track_id": 46,
+          "config_name": "Full Course",
+          "length_km": 0.0023799999999999997
+        },
+        {
+          "track_id": 99,
+          "config_name": "Short A",
+          "length_km": 0.00145
+        },
+        {
+          "track_id": 100,
+          "config_name": "Short B",
+          "length_km": 0.00075
+        }
+      ]
+    },
+    {
+      "track_id": 396,
+      "track_name": "Bark River International Raceway",
+      "category": "dirt_road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "barkriverinternationalraceway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/barkriverinternationalraceway/barkriverinternationalraceway-small.jpg",
+      "configs": [
+        {
+          "track_id": 396,
+          "config_name": null,
+          "length_km": 0.0015
+        }
+      ]
+    },
+    {
+      "track_id": 145,
+      "track_name": "Brands Hatch Circuit",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "brandshatchcircuit",
+      "logo_url": "https://images-static.iracing.com/img/tracks/brandshatchcircuit/brandshatchcircuit-small.jpg",
+      "configs": [
+        {
+          "track_id": 145,
+          "config_name": "Grand Prix",
+          "length_km": 0.002301
+        },
+        {
+          "track_id": 146,
+          "config_name": "Indy",
+          "length_km": 0.0011979999999999998
+        },
+        {
+          "track_id": 290,
+          "config_name": "Rallycross",
+          "length_km": 0.00121
+        }
+      ]
+    },
+    {
+      "track_id": 101,
+      "track_name": "Bristol Motor Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "bristolmotorspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/bristolmotorspeedway/bristolmotorspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 101,
+          "config_name": "Dual Pit Roads",
+          "length_km": 0.000533
+        },
+        {
+          "track_id": 287,
+          "config_name": "Dirt - 2021",
+          "length_km": 0.000533
+        },
+        {
+          "track_id": 365,
+          "config_name": "Single Pit Roads",
+          "length_km": 0.000533
+        },
+        {
+          "track_id": 442,
+          "config_name": "Dirt",
+          "length_km": 0.000533
+        }
+      ]
+    },
+    {
+      "track_id": 527,
+      "track_name": "Cadwell Park Circuit",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "cadwell",
+      "logo_url": "https://images-static.iracing.com/img/tracks/cadwell/cadwell-small.jpg",
+      "configs": [
+        {
+          "track_id": 527,
+          "config_name": "Full",
+          "length_km": 0.00217
+        },
+        {
+          "track_id": 528,
+          "config_name": "Club",
+          "length_km": 0.00147
+        },
+        {
+          "track_id": 529,
+          "config_name": "Moto",
+          "length_km": 0.00218
+        },
+        {
+          "track_id": 530,
+          "config_name": "Woodlands",
+          "length_km": 0.00085
+        }
+      ]
+    },
+    {
+      "track_id": 144,
+      "track_name": "Canadian Tire Motorsports Park",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "canadiantiremotorsportspark",
+      "logo_url": "https://images-static.iracing.com/img/tracks/canadiantiremotorsportspark/canadiantiremotorsportspark-small.jpg",
+      "configs": [
+        {
+          "track_id": 144,
+          "config_name": null,
+          "length_km": 0.0024590000000000002
+        }
+      ]
+    },
+    {
+      "track_id": 387,
+      "track_name": "Cedar Lake Speedway",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "cedarlakespeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/cedarlakespeedway/cedarlakespeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 387,
+          "config_name": null,
+          "length_km": 0.000375
+        }
+      ]
+    },
+    {
+      "track_id": 143,
+      "track_name": "Centripetal Circuit",
+      "category": "oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "centripetalcircuit",
+      "logo_url": "https://images-static.iracing.com/img/tracks/centripetalcircuit/centripetalcircuit-small.jpg",
+      "configs": [
+        {
+          "track_id": 143,
+          "config_name": null,
+          "length_km": 0.000123
+        }
+      ]
+    },
+    {
+      "track_id": 557,
+      "track_name": "Charlotte Motor Speedway",
+      "category": "oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "charlottemotorspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/charlottemotorspeedway/charlottemotorspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 557,
+          "config_name": "Legends Oval",
+          "length_km": 0.00025
+        }
+      ]
+    },
+    {
+      "track_id": 557,
+      "track_name": "Charlotte Motor Speedway",
+      "category": "oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "charlottemotorspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/charlottemotorspeedway/charlottemotorspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 557,
+          "config_name": "Legends Oval",
+          "length_km": 0.00025
+        }
+      ]
+    },
+    {
+      "track_id": 405,
+      "track_name": "Chicago Street Course",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "chicagostreetcourse",
+      "logo_url": "https://images-static.iracing.com/img/tracks/chicagostreetcourse/chicagostreetcourse-small.jpg",
+      "configs": [
+        {
+          "track_id": 405,
+          "config_name": "Prototype",
+          "length_km": 0.00214
+        },
+        {
+          "track_id": 483,
+          "config_name": "2023 Cup",
+          "length_km": 0.00214
+        }
+      ]
+    },
+    {
+      "track_id": 123,
+      "track_name": "Chicagoland Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "chicagolandspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/chicagolandspeedway/chicagolandspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 123,
+          "config_name": null,
+          "length_km": 0.0015
+        }
+      ]
+    },
+    {
+      "track_id": 331,
+      "track_name": "Chili Bowl",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "chilibowl",
+      "logo_url": "https://images-static.iracing.com/img/tracks/chilibowl/chilibowl-small.jpg",
+      "configs": [
+        {
+          "track_id": 331,
+          "config_name": null,
+          "length_km": 0.00025
+        }
+      ]
+    },
+    {
+      "track_id": 218,
+      "track_name": "Circuit Gilles Villeneuve",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "circuitgillesvilleneuve",
+      "logo_url": "https://images-static.iracing.com/img/tracks/circuitgillesvilleneuve/circuitgillesvilleneuve-small.jpg",
+      "configs": [
+        {
+          "track_id": 218,
+          "config_name": null,
+          "length_km": 0.00271
+        }
+      ]
+    },
+    {
+      "track_id": 147,
+      "track_name": "Circuit Park Zandvoort",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "circuitparkzandvoort",
+      "logo_url": "https://images-static.iracing.com/img/tracks/circuitparkzandvoort/circuitparkzandvoort-small.jpg",
+      "configs": [
+        {
+          "track_id": 147,
+          "config_name": "Chicane - 2009",
+          "length_km": 0.00268
+        },
+        {
+          "track_id": 148,
+          "config_name": "Club - 2009",
+          "length_km": 0.0016
+        },
+        {
+          "track_id": 149,
+          "config_name": "Grand Prix - 2009",
+          "length_km": 0.0026709999999999998
+        },
+        {
+          "track_id": 150,
+          "config_name": "Nationaal - 2009",
+          "length_km": 0.0018
+        },
+        {
+          "track_id": 151,
+          "config_name": "Oostelijk - 2009",
+          "length_km": 0.0009
+        }
+      ]
+    },
+    {
+      "track_id": 485,
+      "track_name": "Circuit Zandvoort",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "circuitparkzandvoort",
+      "logo_url": "https://images-static.iracing.com/img/tracks/circuitparkzandvoort/circuitparkzandvoort-small.jpg",
+      "configs": [
+        {
+          "track_id": 485,
+          "config_name": "Grand Prix",
+          "length_km": 0.002646
+        },
+        {
+          "track_id": 486,
+          "config_name": "Grand Prix w/chicane",
+          "length_km": 0.002684
+        },
+        {
+          "track_id": 487,
+          "config_name": "Nationaal",
+          "length_km": 0.0018
+        },
+        {
+          "track_id": 488,
+          "config_name": "Oostelijk",
+          "length_km": 0.0009
+        }
+      ]
+    },
+    {
+      "track_id": 199,
+      "track_name": "Circuit Zolder",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "circuitzolder",
+      "logo_url": "https://images-static.iracing.com/img/tracks/circuitzolder/circuitzolder-small.jpg",
+      "configs": [
+        {
+          "track_id": 199,
+          "config_name": "Grand Prix",
+          "length_km": 0.002492
+        },
+        {
+          "track_id": 200,
+          "config_name": "Alternate",
+          "length_km": 0.002492
+        }
+      ]
+    },
+    {
+      "track_id": 345,
+      "track_name": "Circuit de Barcelona Catalunya",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "barcelona",
+      "logo_url": "https://images-static.iracing.com/img/tracks/barcelona/barcelona-small.jpg",
+      "configs": [
+        {
+          "track_id": 345,
+          "config_name": "Grand Prix",
+          "length_km": 0.002892
+        },
+        {
+          "track_id": 346,
+          "config_name": "National",
+          "length_km": 0.00185
+        },
+        {
+          "track_id": 347,
+          "config_name": "Club",
+          "length_km": 0.0010580000000000001
+        },
+        {
+          "track_id": 348,
+          "config_name": "Moto",
+          "length_km": 0.002891
+        },
+        {
+          "track_id": 349,
+          "config_name": "Historic",
+          "length_km": 0.002937
+        },
+        {
+          "track_id": 386,
+          "config_name": "Rallycross",
+          "length_km": 0.00069
+        }
+      ]
+    },
+    {
+      "track_id": 489,
+      "track_name": "Circuit de Lédenon",
+      "category": "road",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "circuitdeledenon",
+      "logo_url": "https://images-static.iracing.com/img/tracks/circuitdeledenon/circuitdeledenon-small.jpg",
+      "configs": [
+        {
+          "track_id": 489,
+          "config_name": null,
+          "length_km": 0.001958
+        }
+      ]
+    },
+    {
+      "track_id": 463,
+      "track_name": "Circuit de Nevers Magny-Cours",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "circuitdeneversmagnycours",
+      "logo_url": "https://images-static.iracing.com/img/tracks/circuitdeneversmagnycours/circuitdeneversmagnycours-small.jpg",
+      "configs": [
+        {
+          "track_id": 463,
+          "config_name": "Grand Prix",
+          "length_km": 0.002741
+        }
+      ]
+    },
+    {
+      "track_id": 163,
+      "track_name": "Circuit de Spa-Francorchamps",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "circuitdespafrancorchamps",
+      "logo_url": "https://images-static.iracing.com/img/tracks/circuitdespafrancorchamps/circuitdespafrancorchamps-small.jpg",
+      "configs": [
+        {
+          "track_id": 163,
+          "config_name": "Grand Prix Pits - 2010",
+          "length_km": 0.00435
+        },
+        {
+          "track_id": 164,
+          "config_name": "Classic Pits - 2010",
+          "length_km": 0.00435
+        },
+        {
+          "track_id": 165,
+          "config_name": "Endurance - 2010",
+          "length_km": 0.00435
+        },
+        {
+          "track_id": 523,
+          "config_name": "Grand Prix Pits",
+          "length_km": 0.00435
+        },
+        {
+          "track_id": 524,
+          "config_name": "Classic Pits",
+          "length_km": 0.00435
+        },
+        {
+          "track_id": 525,
+          "config_name": "Endurance",
+          "length_km": 0.00435
+        },
+        {
+          "track_id": 526,
+          "config_name": "Bike",
+          "length_km": 0.00435
+        }
+      ]
+    },
+    {
+      "track_id": 268,
+      "track_name": "Circuit des 24 Heures du Mans",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "circuitdes24heuresdumans",
+      "logo_url": "https://images-static.iracing.com/img/tracks/circuitdes24heuresdumans/circuitdes24heuresdumans-small.jpg",
+      "configs": [
+        {
+          "track_id": 268,
+          "config_name": "24 Heures du Mans",
+          "length_km": 0.008468999999999999
+        },
+        {
+          "track_id": 269,
+          "config_name": "Historic",
+          "length_km": 0.008428000000000001
+        }
+      ]
+    },
+    {
+      "track_id": 229,
+      "track_name": "Circuit of the Americas",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "circuitoftheamericas",
+      "logo_url": "https://images-static.iracing.com/img/tracks/circuitoftheamericas/circuitoftheamericas-small.jpg",
+      "configs": [
+        {
+          "track_id": 229,
+          "config_name": "Grand Prix",
+          "length_km": 0.003427
+        },
+        {
+          "track_id": 230,
+          "config_name": "East",
+          "length_km": 0.0015
+        },
+        {
+          "track_id": 231,
+          "config_name": "West",
+          "length_km": 0.0026
+        },
+        {
+          "track_id": 579,
+          "config_name": "NASCAR West",
+          "length_km": 0.0024
+        }
+      ]
+    },
+    {
+      "track_id": 473,
+      "track_name": "Circuito de Jerez - Ángel Nieto",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "circuitodejerezangelnieto",
+      "logo_url": "https://images-static.iracing.com/img/tracks/circuitodejerezangelnieto/circuitodejerezangelnieto-small.jpg",
+      "configs": [
+        {
+          "track_id": 473,
+          "config_name": "Grand Prix",
+          "length_km": 0.002751
+        },
+        {
+          "track_id": 474,
+          "config_name": "Moto",
+          "length_km": 0.002748
+        }
+      ]
+    },
+    {
+      "track_id": 515,
+      "track_name": "Circuito de Navarra",
+      "category": "road",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "navarra",
+      "logo_url": "https://images-static.iracing.com/img/tracks/navarra/navarra-small.jpg",
+      "configs": [
+        {
+          "track_id": 515,
+          "config_name": "Speed Circuit",
+          "length_km": 0.00244
+        },
+        {
+          "track_id": 516,
+          "config_name": "Speed Circuit - Medium",
+          "length_km": 0.00166
+        },
+        {
+          "track_id": 517,
+          "config_name": "Speed Circuit - Short",
+          "length_km": 0.000828
+        }
+      ]
+    },
+    {
+      "track_id": 15,
+      "track_name": "Concord Speedway",
+      "category": "oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "concordspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/concordspeedway/concordspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 15,
+          "config_name": null,
+          "length_km": 0.0005
+        }
+      ]
+    },
+    {
+      "track_id": 382,
+      "track_name": "Crandon International Raceway",
+      "category": "dirt_road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "crandoninternationalraceway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/crandoninternationalraceway/crandoninternationalraceway-small.jpg",
+      "configs": [
+        {
+          "track_id": 382,
+          "config_name": "Full",
+          "length_km": 0.001
+        },
+        {
+          "track_id": 383,
+          "config_name": "Short",
+          "length_km": 0.001
+        }
+      ]
+    },
+    {
+      "track_id": 115,
+      "track_name": "Darlington Raceway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "darlingtonraceway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/darlingtonraceway/darlingtonraceway-small.jpg",
+      "configs": [
+        {
+          "track_id": 115,
+          "config_name": null,
+          "length_km": 0.001366
+        }
+      ]
+    },
+    {
+      "track_id": 26,
+      "track_name": "Daytona International Speedway",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "daytonainternationalspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/daytonainternationalspeedway/daytonainternationalspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 26,
+          "config_name": "Road Course - 2008",
+          "length_km": 0.0035600000000000002
+        },
+        {
+          "track_id": 27,
+          "config_name": "Oval - 2008",
+          "length_km": 0.0025
+        },
+        {
+          "track_id": 28,
+          "config_name": "Moto - 2008",
+          "length_km": 0.0029500000000000004
+        },
+        {
+          "track_id": 29,
+          "config_name": "Short - 2008",
+          "length_km": 0.0010400000000000001
+        },
+        {
+          "track_id": 191,
+          "config_name": "Oval",
+          "length_km": 0.0025
+        },
+        {
+          "track_id": 192,
+          "config_name": "Road Course",
+          "length_km": 0.0035600000000000002
+        },
+        {
+          "track_id": 193,
+          "config_name": "Moto",
+          "length_km": 0.0029500000000000004
+        },
+        {
+          "track_id": 194,
+          "config_name": "Short",
+          "length_km": 0.0010400000000000001
+        },
+        {
+          "track_id": 381,
+          "config_name": "NASCAR Road",
+          "length_km": 0.0035600000000000002
+        }
+      ]
+    },
+    {
+      "track_id": 293,
+      "track_name": "Daytona Rallycross and Dirt Road",
+      "category": "dirt_road",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "daytonainternationalspeedway2007",
+      "logo_url": "https://images-static.iracing.com/img/tracks/daytonainternationalspeedway2007/daytonainternationalspeedway2007-small.jpg",
+      "configs": [
+        {
+          "track_id": 293,
+          "config_name": "Rallycross Long",
+          "length_km": 0.00086
+        },
+        {
+          "track_id": 296,
+          "config_name": "Rallycross Short",
+          "length_km": 0.0007099999999999999
+        },
+        {
+          "track_id": 470,
+          "config_name": "Dirt Road Long",
+          "length_km": 0.00086
+        },
+        {
+          "track_id": 471,
+          "config_name": "Dirt Road Short",
+          "length_km": 0.0007099999999999999
+        }
+      ]
+    },
+    {
+      "track_id": 319,
+      "track_name": "Detroit Grand Prix at Belle Isle",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "belleisle",
+      "logo_url": "https://images-static.iracing.com/img/tracks/belleisle/belleisle-small.jpg",
+      "configs": [
+        {
+          "track_id": 319,
+          "config_name": "Belle Isle",
+          "length_km": 0.00235
+        }
+      ]
+    },
+    {
+      "track_id": 233,
+      "track_name": "Donington Park Racing Circuit",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "doningtonparkracingcircuit",
+      "logo_url": "https://images-static.iracing.com/img/tracks/doningtonparkracingcircuit/doningtonparkracingcircuit-small.jpg",
+      "configs": [
+        {
+          "track_id": 233,
+          "config_name": "Grand Prix",
+          "length_km": 0.0024980000000000002
+        },
+        {
+          "track_id": 234,
+          "config_name": "National",
+          "length_km": 0.001957
+        }
+      ]
+    },
+    {
+      "track_id": 162,
+      "track_name": "Dover Motor Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "doverinternationalspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/doverinternationalspeedway/doverinternationalspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 162,
+          "config_name": null,
+          "length_km": 0.001
+        }
+      ]
+    },
+    {
+      "track_id": 51,
+      "track_name": "EchoPark Speedway (Atlanta)",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "atlantamotorspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/atlantamotorspeedway/atlantamotorspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 51,
+          "config_name": "Road - 2008",
+          "length_km": 0.0025499999999999997
+        },
+        {
+          "track_id": 52,
+          "config_name": "Legends Oval - 2008",
+          "length_km": 0.00025
+        },
+        {
+          "track_id": 53,
+          "config_name": "Oval - 2008",
+          "length_km": 0.0015400000000000001
+        },
+        {
+          "track_id": 322,
+          "config_name": "Rallycross Short",
+          "length_km": 0.00068
+        },
+        {
+          "track_id": 323,
+          "config_name": "Rallycross Long",
+          "length_km": 0.0009699999999999999
+        },
+        {
+          "track_id": 447,
+          "config_name": "Oval",
+          "length_km": 0.0015400000000000001
+        }
+      ]
+    },
+    {
+      "track_id": 273,
+      "track_name": "Eldora Speedway",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "eldoraspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/eldoraspeedway/eldoraspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 273,
+          "config_name": null,
+          "length_km": 0.0005
+        }
+      ]
+    },
+    {
+      "track_id": 344,
+      "track_name": "Fairbury Speedway",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "fairburyspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/fairburyspeedway/fairburyspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 344,
+          "config_name": null,
+          "length_km": 0.00025
+        }
+      ]
+    },
+    {
+      "track_id": 438,
+      "track_name": "Federated Auto Parts Raceway at I-55",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "federatedautopartsracewayati55",
+      "logo_url": "https://images-static.iracing.com/img/tracks/federatedautopartsracewayati55/federatedautopartsracewayati55-small.jpg",
+      "configs": [
+        {
+          "track_id": 438,
+          "config_name": null,
+          "length_km": 0.00033
+        }
+      ]
+    },
+    {
+      "track_id": 334,
+      "track_name": "Firebird Motorsports Park",
+      "category": "dirt_road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "wildhorse",
+      "logo_url": "https://images-static.iracing.com/img/tracks/wildhorse/wildhorse-small.jpg",
+      "configs": [
+        {
+          "track_id": 334,
+          "config_name": null,
+          "length_km": 0.0015
+        }
+      ]
+    },
+    {
+      "track_id": 248,
+      "track_name": "Five Flags Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "fiveflagsspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/fiveflagsspeedway/fiveflagsspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 248,
+          "config_name": null,
+          "length_km": 0.0005
+        }
+      ]
+    },
+    {
+      "track_id": 444,
+      "track_name": "Fuji International Speedway",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "fujiinternationalspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/fujiinternationalspeedway/fujiinternationalspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 444,
+          "config_name": "Grand Prix",
+          "length_km": 0.002833453
+        },
+        {
+          "track_id": 445,
+          "config_name": "No Chicane",
+          "length_km": 0.0027899569999999996
+        }
+      ]
+    },
+    {
+      "track_id": 414,
+      "track_name": "Hickory Motor Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "hickorymotorspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/hickorymotorspeedway/hickorymotorspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 414,
+          "config_name": null,
+          "length_km": 0.000363
+        }
+      ]
+    },
+    {
+      "track_id": 390,
+      "track_name": "Hockenheimring Baden-Württemberg",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "hockenheimringbadenwurttemberg",
+      "logo_url": "https://images-static.iracing.com/img/tracks/hockenheimringbadenwurttemberg/hockenheimringbadenwurttemberg-small.jpg",
+      "configs": [
+        {
+          "track_id": 390,
+          "config_name": "Grand Prix",
+          "length_km": 0.0028399999999999996
+        },
+        {
+          "track_id": 391,
+          "config_name": "National A",
+          "length_km": 0.00229
+        },
+        {
+          "track_id": 392,
+          "config_name": "National B",
+          "length_km": 0.00229
+        },
+        {
+          "track_id": 393,
+          "config_name": "Short A",
+          "length_km": 0.00164
+        },
+        {
+          "track_id": 394,
+          "config_name": "Short B",
+          "length_km": 0.0016200000000000001
+        },
+        {
+          "track_id": 395,
+          "config_name": "Outer",
+          "length_km": 0.00272
+        },
+        {
+          "track_id": 428,
+          "config_name": "Porsche Experience Center - East",
+          "length_km": 0.0010500000000000002
+        },
+        {
+          "track_id": 429,
+          "config_name": "Porsche Experience Center - Outer",
+          "length_km": 0.00091
+        },
+        {
+          "track_id": 430,
+          "config_name": "Porsche Experience Center - West",
+          "length_km": 0.00061
+        },
+        {
+          "track_id": 431,
+          "config_name": "Porsche Experience Center - Handling",
+          "length_km": 0.00163
+        }
+      ]
+    },
+    {
+      "track_id": 20,
+      "track_name": "Homestead Miami Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "homesteadmiamispeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/homesteadmiamispeedway/homesteadmiamispeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 20,
+          "config_name": "Oval",
+          "length_km": 0.0015
+        },
+        {
+          "track_id": 21,
+          "config_name": "Road Course A",
+          "length_km": 0.00221
+        },
+        {
+          "track_id": 22,
+          "config_name": "Road Course B",
+          "length_km": 0.0023
+        },
+        {
+          "track_id": 362,
+          "config_name": "Open Wheel Oval",
+          "length_km": 0.0015
+        }
+      ]
+    },
+    {
+      "track_id": 413,
+      "track_name": "Hungaroring",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "hungaroring",
+      "logo_url": "https://images-static.iracing.com/img/tracks/hungaroring/hungaroring-small.jpg",
+      "configs": [
+        {
+          "track_id": 413,
+          "config_name": null,
+          "length_km": 0.002722
+        }
+      ]
+    },
+    {
+      "track_id": 531,
+      "track_name": "Huset's Speedway",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "husetsspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/husetsspeedway/husetsspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 531,
+          "config_name": null,
+          "length_km": 0.000375
+        }
+      ]
+    },
+    {
+      "track_id": 133,
+      "track_name": "Indianapolis Motor Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "indianapolismotorspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/indianapolismotorspeedway/indianapolismotorspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 133,
+          "config_name": "NASCAR Oval - 2009",
+          "length_km": 0.0025
+        },
+        {
+          "track_id": 134,
+          "config_name": "Road Course - 2009",
+          "length_km": 0.002605
+        },
+        {
+          "track_id": 135,
+          "config_name": "Bike - 2009",
+          "length_km": 0.002621
+        },
+        {
+          "track_id": 178,
+          "config_name": "Open Wheel Oval - 2009",
+          "length_km": 0.0025
+        },
+        {
+          "track_id": 448,
+          "config_name": "Road Course",
+          "length_km": 0.002439
+        },
+        {
+          "track_id": 453,
+          "config_name": "Open Wheel Oval",
+          "length_km": 0.0025
+        },
+        {
+          "track_id": 522,
+          "config_name": "NASCAR Oval",
+          "length_km": 0.0025
+        }
+      ]
+    },
+    {
+      "track_id": 170,
+      "track_name": "Iowa Speedway",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "iowaspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/iowaspeedway/iowaspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 170,
+          "config_name": "Road Course - 2011",
+          "length_km": 0.0013
+        },
+        {
+          "track_id": 171,
+          "config_name": "Legends - 2011",
+          "length_km": 0.0002
+        },
+        {
+          "track_id": 172,
+          "config_name": "Infield Legends - 2011",
+          "length_km": 0.00025
+        },
+        {
+          "track_id": 295,
+          "config_name": "Rallycross - 2017",
+          "length_km": 0.00066
+        },
+        {
+          "track_id": 559,
+          "config_name": "Oval",
+          "length_km": 0.000857
+        }
+      ]
+    },
+    {
+      "track_id": 169,
+      "track_name": "Iowa Speedway - Oval - 2011",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "iowaspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/iowaspeedway/iowaspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 169,
+          "config_name": "Oval - 2011",
+          "length_km": 0.000857
+        }
+      ]
+    },
+    {
+      "track_id": 19,
+      "track_name": "Irwindale Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "irwindalespeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/irwindalespeedway/irwindalespeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 19,
+          "config_name": "Inner",
+          "length_km": 0.00033
+        },
+        {
+          "track_id": 23,
+          "config_name": "Outer",
+          "length_km": 0.0005
+        },
+        {
+          "track_id": 30,
+          "config_name": "Outer - Inner",
+          "length_km": 0.0004
+        },
+        {
+          "track_id": 217,
+          "config_name": "Figure Eight",
+          "length_km": 0.00033
+        },
+        {
+          "track_id": 388,
+          "config_name": "Figure Eight Jump",
+          "length_km": 0.00033
+        }
+      ]
+    },
+    {
+      "track_id": 214,
+      "track_name": "Kansas Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "kansasspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/kansasspeedway/kansasspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 214,
+          "config_name": "Oval",
+          "length_km": 0.0015
+        },
+        {
+          "track_id": 215,
+          "config_name": "Road Course",
+          "length_km": 0.00237
+        },
+        {
+          "track_id": 216,
+          "config_name": "Infield Road Course",
+          "length_km": 0.00086
+        }
+      ]
+    },
+    {
+      "track_id": 371,
+      "track_name": "Kentucky Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "kentuckyspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/kentuckyspeedway/kentuckyspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 371,
+          "config_name": "Oval",
+          "length_km": 0.0015
+        }
+      ]
+    },
+    {
+      "track_id": 493,
+      "track_name": "Kevin Harvick's Kern Raceway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "kerncountyracewaypark",
+      "logo_url": "https://images-static.iracing.com/img/tracks/kerncountyracewaypark/kerncountyracewaypark-small.jpg",
+      "configs": [
+        {
+          "track_id": 493,
+          "config_name": "Asphalt Track",
+          "length_km": 0.0005
+        },
+        {
+          "track_id": 494,
+          "config_name": "Dirt Track",
+          "length_km": 0.00033
+        },
+        {
+          "track_id": 496,
+          "config_name": "Legends",
+          "length_km": 0.00022
+        },
+        {
+          "track_id": 497,
+          "config_name": "Dirt Mini Oval",
+          "length_km": 0.00014000000000000001
+        }
+      ]
+    },
+    {
+      "track_id": 423,
+      "track_name": "Knockhill Racing Circuit",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "knockhillracingcircuit",
+      "logo_url": "https://images-static.iracing.com/img/tracks/knockhillracingcircuit/knockhillracingcircuit-small.jpg",
+      "configs": [
+        {
+          "track_id": 423,
+          "config_name": "International",
+          "length_km": 0.00126
+        },
+        {
+          "track_id": 424,
+          "config_name": "International Reverse",
+          "length_km": 0.00126
+        },
+        {
+          "track_id": 425,
+          "config_name": "National",
+          "length_km": 0.0011200000000000001
+        },
+        {
+          "track_id": 426,
+          "config_name": "National Reverse",
+          "length_km": 0.0011200000000000001
+        },
+        {
+          "track_id": 427,
+          "config_name": "Rallycross",
+          "length_km": 0.00086
+        },
+        {
+          "track_id": 436,
+          "config_name": "Tri-Oval",
+          "length_km": 0.00023
+        }
+      ]
+    },
+    {
+      "track_id": 305,
+      "track_name": "Knoxville Raceway",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "knoxvilleraceway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/knoxvilleraceway/knoxvilleraceway-small.jpg",
+      "configs": [
+        {
+          "track_id": 305,
+          "config_name": null,
+          "length_km": 0.0005
+        }
+      ]
+    },
+    {
+      "track_id": 320,
+      "track_name": "Kokomo Speedway",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "kokomospeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/kokomospeedway/kokomospeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 320,
+          "config_name": "Tires in",
+          "length_km": 0.00025
+        },
+        {
+          "track_id": 514,
+          "config_name": "Tires out",
+          "length_km": 0.00025
+        }
+      ]
+    },
+    {
+      "track_id": 437,
+      "track_name": "LA Coliseum Raceway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "lacoliseumraceway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/lacoliseumraceway/lacoliseumraceway-small.jpg",
+      "configs": [
+        {
+          "track_id": 437,
+          "config_name": null,
+          "length_km": 0.00025
+        }
+      ]
+    },
+    {
+      "track_id": 201,
+      "track_name": "Langley Speedway",
+      "category": "oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "langleyspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/langleyspeedway/langleyspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 201,
+          "config_name": null,
+          "length_km": 0.000395
+        }
+      ]
+    },
+    {
+      "track_id": 17,
+      "track_name": "Lanier National Speedway",
+      "category": "oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "laniernationalspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/laniernationalspeedway/laniernationalspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 17,
+          "config_name": "Asphalt",
+          "length_km": 0.000375
+        },
+        {
+          "track_id": 288,
+          "config_name": "Dirt",
+          "length_km": 0.000375
+        }
+      ]
+    },
+    {
+      "track_id": 358,
+      "track_name": "Lånkebanen (Hell RX)",
+      "category": "dirt_road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "lankebanen",
+      "logo_url": "https://images-static.iracing.com/img/tracks/lankebanen/lankebanen-small.jpg",
+      "configs": [
+        {
+          "track_id": 358,
+          "config_name": "Hell Rallycross",
+          "length_km": 0.000633
+        },
+        {
+          "track_id": 359,
+          "config_name": "Club",
+          "length_km": 0.000641
+        },
+        {
+          "track_id": 360,
+          "config_name": "Rallycross Short",
+          "length_km": 0.0006720000000000001
+        },
+        {
+          "track_id": 361,
+          "config_name": "Road Short",
+          "length_km": 0.000458
+        },
+        {
+          "track_id": 363,
+          "config_name": "Road Long",
+          "length_km": 0.000633
+        }
+      ]
+    },
+    {
+      "track_id": 103,
+      "track_name": "Las Vegas Motor Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "lasvegasmotorspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/lasvegasmotorspeedway/lasvegasmotorspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 103,
+          "config_name": "Oval",
+          "length_km": 0.0015
+        },
+        {
+          "track_id": 110,
+          "config_name": "Legends Oval",
+          "length_km": 0.00025
+        },
+        {
+          "track_id": 111,
+          "config_name": "Road Course Long",
+          "length_km": 0.00107
+        },
+        {
+          "track_id": 112,
+          "config_name": "Road Course Short",
+          "length_km": 0.00075
+        },
+        {
+          "track_id": 113,
+          "config_name": "Infield Legends Oval",
+          "length_km": 0.00034
+        },
+        {
+          "track_id": 114,
+          "config_name": "Road Course Combined",
+          "length_km": 0.0022
+        }
+      ]
+    },
+    {
+      "track_id": 351,
+      "track_name": "Lernerville Speedway",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "lernerville",
+      "logo_url": "https://images-static.iracing.com/img/tracks/lernerville/lernerville-small.jpg",
+      "configs": [
+        {
+          "track_id": 351,
+          "config_name": null,
+          "length_km": 0.0004
+        }
+      ]
+    },
+    {
+      "track_id": 303,
+      "track_name": "Limaland Motorsports Park",
+      "category": "dirt_oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "limaland",
+      "logo_url": "https://images-static.iracing.com/img/tracks/limaland/limaland-small.jpg",
+      "configs": [
+        {
+          "track_id": 303,
+          "config_name": null,
+          "length_km": 0.00025
+        }
+      ]
+    },
+    {
+      "track_id": 352,
+      "track_name": "Lime Rock Park",
+      "category": "road",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "limerockpark",
+      "logo_url": "https://images-static.iracing.com/img/tracks/limerockpark/limerockpark-small.jpg",
+      "configs": [
+        {
+          "track_id": 352,
+          "config_name": "Classic",
+          "length_km": 0.0015300000000000001
+        },
+        {
+          "track_id": 353,
+          "config_name": "Grand Prix",
+          "length_km": 0.0015300000000000001
+        },
+        {
+          "track_id": 354,
+          "config_name": "Chicanes",
+          "length_km": 0.0015300000000000001
+        },
+        {
+          "track_id": 355,
+          "config_name": "West Bend Chicane",
+          "length_km": 0.0015300000000000001
+        },
+        {
+          "track_id": 508,
+          "config_name": "School",
+          "length_km": 0.0015300000000000001
+        }
+      ]
+    },
+    {
+      "track_id": 462,
+      "track_name": "Lincoln Speedway",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "lincolnspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/lincolnspeedway/lincolnspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 462,
+          "config_name": null,
+          "length_km": 0.000375
+        }
+      ]
+    },
+    {
+      "track_id": 179,
+      "track_name": "Long Beach Street Circuit",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "longbeachstreetcircuit",
+      "logo_url": "https://images-static.iracing.com/img/tracks/longbeachstreetcircuit/longbeachstreetcircuit-small.jpg",
+      "configs": [
+        {
+          "track_id": 179,
+          "config_name": null,
+          "length_km": 0.001968
+        }
+      ]
+    },
+    {
+      "track_id": 232,
+      "track_name": "Lucas Oil Indianapolis Raceway Park",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "lucasoilraceway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/lucasoilraceway/lucasoilraceway-small.jpg",
+      "configs": [
+        {
+          "track_id": 232,
+          "config_name": "Oval",
+          "length_km": 0.0006860000000000001
+        },
+        {
+          "track_id": 304,
+          "config_name": "Rallycross",
+          "length_km": 0.00079
+        }
+      ]
+    },
+    {
+      "track_id": 452,
+      "track_name": "Lucas Oil Speedway",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "lucasoilspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/lucasoilspeedway/lucasoilspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 452,
+          "config_name": null,
+          "length_km": 0.000375
+        }
+      ]
+    },
+    {
+      "track_id": 33,
+      "track_name": "Martinsville Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "martinsvillespeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/martinsvillespeedway/martinsvillespeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 33,
+          "config_name": null,
+          "length_km": 0.000526
+        }
+      ]
+    },
+    {
+      "track_id": 276,
+      "track_name": "Michigan International Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "michiganinternationalspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/michiganinternationalspeedway/michiganinternationalspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 276,
+          "config_name": null,
+          "length_km": 0.002
+        }
+      ]
+    },
+    {
+      "track_id": 153,
+      "track_name": "Mid-Ohio Sports Car Course",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "midohiosportscarcourse",
+      "logo_url": "https://images-static.iracing.com/img/tracks/midohiosportscarcourse/midohiosportscarcourse-small.jpg",
+      "configs": [
+        {
+          "track_id": 153,
+          "config_name": "Full Course",
+          "length_km": 0.00225
+        },
+        {
+          "track_id": 154,
+          "config_name": "Chicane",
+          "length_km": 0.0024
+        },
+        {
+          "track_id": 155,
+          "config_name": "Short",
+          "length_km": 0.002
+        },
+        {
+          "track_id": 156,
+          "config_name": "Oval",
+          "length_km": 0.0005
+        },
+        {
+          "track_id": 157,
+          "config_name": "Alt Oval",
+          "length_km": 0.0005
+        }
+      ]
+    },
+    {
+      "track_id": 513,
+      "track_name": "Millbridge Speedway",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "millbridge",
+      "logo_url": "https://images-static.iracing.com/img/tracks/millbridge/millbridge-small.jpg",
+      "configs": [
+        {
+          "track_id": 513,
+          "config_name": null,
+          "length_km": 0.00025
+        }
+      ]
+    },
+    {
+      "track_id": 501,
+      "track_name": "Misano World Circuit Marco Simoncelli",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "misano",
+      "logo_url": "https://images-static.iracing.com/img/tracks/misano/misano-small.jpg",
+      "configs": [
+        {
+          "track_id": 501,
+          "config_name": "Grand Prix",
+          "length_km": 0.00261
+        },
+        {
+          "track_id": 502,
+          "config_name": "Grand Prix - 2007",
+          "length_km": 0.002597
+        },
+        {
+          "track_id": 503,
+          "config_name": "Grand Prix - Historic Reverse",
+          "length_km": 0.002
+        },
+        {
+          "track_id": 504,
+          "config_name": "Club",
+          "length_km": 0.00062
+        },
+        {
+          "track_id": 505,
+          "config_name": "Truck",
+          "length_km": 0.0024980000000000002
+        }
+      ]
+    },
+    {
+      "track_id": 195,
+      "track_name": "Mobility Resort Motegi",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "motegi",
+      "logo_url": "https://images-static.iracing.com/img/tracks/motegi/motegi-small.jpg",
+      "configs": [
+        {
+          "track_id": 195,
+          "config_name": "Grand Prix",
+          "length_km": 0.002983
+        },
+        {
+          "track_id": 196,
+          "config_name": "East",
+          "length_km": 0.002112
+        },
+        {
+          "track_id": 197,
+          "config_name": "West",
+          "length_km": 0.000869
+        },
+        {
+          "track_id": 198,
+          "config_name": "Oval",
+          "length_km": 0.001549
+        }
+      ]
+    },
+    {
+      "track_id": 475,
+      "track_name": "MotorLand Aragón",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "motorlandaragon",
+      "logo_url": "https://images-static.iracing.com/img/tracks/motorlandaragon/motorlandaragon-small.jpg",
+      "configs": [
+        {
+          "track_id": 475,
+          "config_name": "Grand Prix",
+          "length_km": 0.003321
+        },
+        {
+          "track_id": 476,
+          "config_name": "National",
+          "length_km": 0.0016439999999999998
+        },
+        {
+          "track_id": 477,
+          "config_name": "West",
+          "length_km": 0.001706
+        },
+        {
+          "track_id": 478,
+          "config_name": "Motorcycle Grand Prix",
+          "length_km": 0.003155
+        },
+        {
+          "track_id": 479,
+          "config_name": "Motorcycle National",
+          "length_km": 0.001478
+        },
+        {
+          "track_id": 480,
+          "config_name": "Outer",
+          "length_km": 0.0031
+        },
+        {
+          "track_id": 482,
+          "config_name": "Touring Car",
+          "length_km": 0.003321
+        }
+      ]
+    },
+    {
+      "track_id": 449,
+      "track_name": "Motorsport Arena Oschersleben",
+      "category": "road",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "motorsportarenaoschersleben",
+      "logo_url": "https://images-static.iracing.com/img/tracks/motorsportarenaoschersleben/motorsportarenaoschersleben-small.jpg",
+      "configs": [
+        {
+          "track_id": 449,
+          "config_name": "Grand Prix",
+          "length_km": 0.002296
+        },
+        {
+          "track_id": 454,
+          "config_name": "Alternate",
+          "length_km": 0.0022789999999999998
+        },
+        {
+          "track_id": 455,
+          "config_name": "B Course",
+          "length_km": 0.001486
+        },
+        {
+          "track_id": 456,
+          "config_name": "C Course",
+          "length_km": 0.000665
+        }
+      ]
+    },
+    {
+      "track_id": 219,
+      "track_name": "Mount Panorama Circuit",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "mountpanoramacircuit",
+      "logo_url": "https://images-static.iracing.com/img/tracks/mountpanoramacircuit/mountpanoramacircuit-small.jpg",
+      "configs": [
+        {
+          "track_id": 219,
+          "config_name": null,
+          "length_km": 0.0038610000000000003
+        }
+      ]
+    },
+    {
+      "track_id": 398,
+      "track_name": "Mount Washington Hillclimb",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "mtwashingtonautoroad",
+      "logo_url": "https://images-static.iracing.com/img/tracks/mtwashingtonautoroad/mtwashingtonautoroad-small.jpg",
+      "configs": [
+        {
+          "track_id": 398,
+          "config_name": "Hillclimb",
+          "length_km": 0.0076
+        },
+        {
+          "track_id": 399,
+          "config_name": "Descent",
+          "length_km": 0.0074
+        }
+      ]
+    },
+    {
+      "track_id": 286,
+      "track_name": "Myrtle Beach Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "myrtlebeachspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/myrtlebeachspeedway/myrtlebeachspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 286,
+          "config_name": null,
+          "length_km": 0.0005380000000000001
+        }
+      ]
+    },
+    {
+      "track_id": 374,
+      "track_name": "Nashville Fairgrounds Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "nashvillefairgroundsspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/nashvillefairgroundsspeedway/nashvillefairgroundsspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 374,
+          "config_name": "Oval",
+          "length_km": 0.000596
+        },
+        {
+          "track_id": 380,
+          "config_name": "Mini",
+          "length_km": 0.00025
+        }
+      ]
+    },
+    {
+      "track_id": 400,
+      "track_name": "Nashville Superspeedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "nashvillesuperspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/nashvillesuperspeedway/nashvillesuperspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 400,
+          "config_name": null,
+          "length_km": 0.001333
+        }
+      ]
+    },
+    {
+      "track_id": 129,
+      "track_name": "New Hampshire Motor Speedway",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "newhampshiremotorspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/newhampshiremotorspeedway/newhampshiremotorspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 129,
+          "config_name": "Road Course",
+          "length_km": 0.0015300000000000001
+        },
+        {
+          "track_id": 130,
+          "config_name": "Road Course with North Oval",
+          "length_km": 0.00159
+        },
+        {
+          "track_id": 131,
+          "config_name": "Oval",
+          "length_km": 0.001
+        },
+        {
+          "track_id": 132,
+          "config_name": "Road Course with South Oval",
+          "length_km": 0.00155
+        },
+        {
+          "track_id": 222,
+          "config_name": "Legends",
+          "length_km": 0.00025
+        }
+      ]
+    },
+    {
+      "track_id": 220,
+      "track_name": "New Jersey Motorsports Park",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 5.25,
+      "sku": "newjerseymotorsportspark",
+      "logo_url": "https://images-static.iracing.com/img/tracks/newjerseymotorsportspark/newjerseymotorsportspark-small.jpg",
+      "configs": [
+        {
+          "track_id": 220,
+          "config_name": "Thunderbolt",
+          "length_km": 0.00225
+        },
+        {
+          "track_id": 221,
+          "config_name": "Thunderbolt w/both chicanes",
+          "length_km": 0.00225
+        },
+        {
+          "track_id": 223,
+          "config_name": "Thunderbolt w/first chicane",
+          "length_km": 0.00225
+        },
+        {
+          "track_id": 224,
+          "config_name": "Thunderbolt w/second chicane",
+          "length_km": 0.00225
+        }
+      ]
+    },
+    {
+      "track_id": 190,
+      "track_name": "New Smyrna Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "newsmyrnaspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/newsmyrnaspeedway/newsmyrnaspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 190,
+          "config_name": null,
+          "length_km": 0.00047999999999999996
+        }
+      ]
+    },
+    {
+      "track_id": 366,
+      "track_name": "North Wilkesboro Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "northwilkesborospeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/northwilkesborospeedway/northwilkesborospeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 366,
+          "config_name": "Oval - 1987",
+          "length_km": 0.000625
+        },
+        {
+          "track_id": 562,
+          "config_name": "Oval",
+          "length_km": 0.000625
+        }
+      ]
+    },
+    {
+      "track_id": 252,
+      "track_name": "Nürburgring Combined",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "nurburgring",
+      "logo_url": "https://images-static.iracing.com/img/tracks/nurburgring/nurburgring-small.jpg",
+      "configs": [
+        {
+          "track_id": 252,
+          "config_name": "Gesamtstrecke 24h",
+          "length_km": 0.016123000000000002
+        },
+        {
+          "track_id": 262,
+          "config_name": "Gesamtstrecke VLN",
+          "length_km": 0.015183
+        },
+        {
+          "track_id": 263,
+          "config_name": "Gesamtstrecke Short w/out Arena",
+          "length_km": 0.014829
+        },
+        {
+          "track_id": 264,
+          "config_name": "Gesamtstrecke Long",
+          "length_km": 0.016123000000000002
+        }
+      ]
+    },
+    {
+      "track_id": 250,
+      "track_name": "Nürburgring Grand-Prix-Strecke",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "nurburgring",
+      "logo_url": "https://images-static.iracing.com/img/tracks/nurburgring/nurburgring-small.jpg",
+      "configs": [
+        {
+          "track_id": 250,
+          "config_name": "Grand Prix",
+          "length_km": 0.003199
+        },
+        {
+          "track_id": 255,
+          "config_name": "BES/WEC",
+          "length_km": 0.00315
+        },
+        {
+          "track_id": 257,
+          "config_name": "Grand Prix w/out Arena",
+          "length_km": 0.0028450000000000003
+        },
+        {
+          "track_id": 259,
+          "config_name": "Sprintstrecke",
+          "length_km": 0.002254
+        },
+        {
+          "track_id": 260,
+          "config_name": "Kurzanbindung w/out Arena",
+          "length_km": 0.001895
+        },
+        {
+          "track_id": 261,
+          "config_name": "Müllenbachschleife",
+          "length_km": 0.0009320000000000001
+        }
+      ]
+    },
+    {
+      "track_id": 249,
+      "track_name": "Nürburgring Nordschleife",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "nurburgring",
+      "logo_url": "https://images-static.iracing.com/img/tracks/nurburgring/nurburgring-small.jpg",
+      "configs": [
+        {
+          "track_id": 249,
+          "config_name": "Industriefahrten",
+          "length_km": 0.014173
+        },
+        {
+          "track_id": 253,
+          "config_name": "Touristenfahrten",
+          "length_km": 0.014173
+        }
+      ]
+    },
+    {
+      "track_id": 166,
+      "track_name": "Okayama International Circuit",
+      "category": "road",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "okayamainternationalcircuit",
+      "logo_url": "https://images-static.iracing.com/img/tracks/okayamainternationalcircuit/okayamainternationalcircuit-small.jpg",
+      "configs": [
+        {
+          "track_id": 166,
+          "config_name": "Full Course",
+          "length_km": 0.002314
+        },
+        {
+          "track_id": 167,
+          "config_name": "Short",
+          "length_km": 0.0013
+        }
+      ]
+    },
+    {
+      "track_id": 202,
+      "track_name": "Oran Park Raceway",
+      "category": "road",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "oranparkraceway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/oranparkraceway/oranparkraceway-small.jpg",
+      "configs": [
+        {
+          "track_id": 202,
+          "config_name": "Grand Prix",
+          "length_km": 0.0016200000000000001
+        },
+        {
+          "track_id": 207,
+          "config_name": "North",
+          "length_km": 0.00066
+        },
+        {
+          "track_id": 208,
+          "config_name": "South",
+          "length_km": 0.001218
+        },
+        {
+          "track_id": 209,
+          "config_name": "North A",
+          "length_km": 0.00066
+        },
+        {
+          "track_id": 210,
+          "config_name": "North B",
+          "length_km": 0.00066
+        },
+        {
+          "track_id": 211,
+          "config_name": "Moto",
+          "length_km": 0.0016200000000000001
+        }
+      ]
+    },
+    {
+      "track_id": 518,
+      "track_name": "Oswego Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "oswego",
+      "logo_url": "https://images-static.iracing.com/img/tracks/oswego/oswego-small.jpg",
+      "configs": [
+        {
+          "track_id": 518,
+          "config_name": "Oval",
+          "length_km": 0.000625
+        },
+        {
+          "track_id": 519,
+          "config_name": "Mini Oval",
+          "length_km": 0.000375
+        },
+        {
+          "track_id": 520,
+          "config_name": "Dirt",
+          "length_km": 0.000625
+        }
+      ]
+    },
+    {
+      "track_id": 180,
+      "track_name": "Oulton Park Circuit",
+      "category": "road",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "oultonparkcircuit",
+      "logo_url": "https://images-static.iracing.com/img/tracks/oultonparkcircuit/oultonparkcircuit-small.jpg",
+      "configs": [
+        {
+          "track_id": 180,
+          "config_name": "International",
+          "length_km": 0.0026920000000000004
+        },
+        {
+          "track_id": 181,
+          "config_name": "Fosters",
+          "length_km": 0.00166
+        },
+        {
+          "track_id": 182,
+          "config_name": "Island",
+          "length_km": 0.00226
+        },
+        {
+          "track_id": 183,
+          "config_name": "Intl w/out Hislop",
+          "length_km": 0.0026920000000000004
+        },
+        {
+          "track_id": 184,
+          "config_name": "Intl w/out Brittens",
+          "length_km": 0.0026920000000000004
+        },
+        {
+          "track_id": 185,
+          "config_name": "Intl w/no Chicanes",
+          "length_km": 0.0026920000000000004
+        },
+        {
+          "track_id": 186,
+          "config_name": "Fosters w/Hislop",
+          "length_km": 0.00166
+        },
+        {
+          "track_id": 187,
+          "config_name": "Island Historic",
+          "length_km": 0.00226
+        }
+      ]
+    },
+    {
+      "track_id": 12,
+      "track_name": "Oxford Plains Speedway",
+      "category": "oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "oxfordplainsspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/oxfordplainsspeedway/oxfordplainsspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 12,
+          "config_name": null,
+          "length_km": 0.000375
+        }
+      ]
+    },
+    {
+      "track_id": 152,
+      "track_name": "Phillip Island Circuit",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "phillipislandcircuit",
+      "logo_url": "https://images-static.iracing.com/img/tracks/phillipislandcircuit/phillipislandcircuit-small.jpg",
+      "configs": [
+        {
+          "track_id": 152,
+          "config_name": null,
+          "length_km": 0.002762
+        }
+      ]
+    },
+    {
+      "track_id": 418,
+      "track_name": "Phoenix Raceway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "phoenixraceway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/phoenixraceway/phoenixraceway-small.jpg",
+      "configs": [
+        {
+          "track_id": 418,
+          "config_name": "Oval",
+          "length_km": 0.001
+        },
+        {
+          "track_id": 419,
+          "config_name": "Oval w/open dogleg",
+          "length_km": 0.001
+        }
+      ]
+    },
+    {
+      "track_id": 277,
+      "track_name": "Pocono Raceway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "poconoraceway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/poconoraceway/poconoraceway-small.jpg",
+      "configs": [
+        {
+          "track_id": 277,
+          "config_name": null,
+          "length_km": 0.0025
+        }
+      ]
+    },
+    {
+      "track_id": 446,
+      "track_name": "Port Royal Speedway",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "portroyalspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/portroyalspeedway/portroyalspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 446,
+          "config_name": null,
+          "length_km": 0.0005
+        }
+      ]
+    },
+    {
+      "track_id": 536,
+      "track_name": "Portland International Raceway",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "portland",
+      "logo_url": "https://images-static.iracing.com/img/tracks/portland/portland-small.jpg",
+      "configs": [
+        {
+          "track_id": 536,
+          "config_name": "Full Circuit",
+          "length_km": 0.001967
+        },
+        {
+          "track_id": 537,
+          "config_name": "No Chicane",
+          "length_km": 0.001934
+        }
+      ]
+    },
+    {
+      "track_id": 403,
+      "track_name": "Red Bull Ring",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "redbullring",
+      "logo_url": "https://images-static.iracing.com/img/tracks/redbullring/redbullring-small.jpg",
+      "configs": [
+        {
+          "track_id": 403,
+          "config_name": "Grand Prix",
+          "length_km": 0.0026829999999999996
+        },
+        {
+          "track_id": 404,
+          "config_name": "National",
+          "length_km": 0.001454
+        },
+        {
+          "track_id": 407,
+          "config_name": "North",
+          "length_km": 0.00114
+        }
+      ]
+    },
+    {
+      "track_id": 31,
+      "track_name": "Richmond Raceway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": true,
+      "price_usd": 15.95,
+      "sku": "richmondraceway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/richmondraceway/richmondraceway-small.jpg",
+      "configs": [
+        {
+          "track_id": 31,
+          "config_name": "[Retired] Richmond - 2007",
+          "length_km": 0.00075
+        },
+        {
+          "track_id": 561,
+          "config_name": null,
+          "length_km": 0.00075
+        }
+      ]
+    },
+    {
+      "track_id": 18,
+      "track_name": "Road America",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "roadamerica",
+      "logo_url": "https://images-static.iracing.com/img/tracks/roadamerica/roadamerica-small.jpg",
+      "configs": [
+        {
+          "track_id": 18,
+          "config_name": "Full Course",
+          "length_km": 0.004048
+        },
+        {
+          "track_id": 50,
+          "config_name": "Bend",
+          "length_km": 0.004048
+        }
+      ]
+    },
+    {
+      "track_id": 126,
+      "track_name": "Road Atlanta",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "roadatlanta",
+      "logo_url": "https://images-static.iracing.com/img/tracks/roadatlanta/roadatlanta-small.jpg",
+      "configs": [
+        {
+          "track_id": 126,
+          "config_name": "Club",
+          "length_km": 0.00181
+        },
+        {
+          "track_id": 127,
+          "config_name": "Full Course",
+          "length_km": 0.00254
+        },
+        {
+          "track_id": 128,
+          "config_name": "Short",
+          "length_km": 0.00176
+        }
+      ]
+    },
+    {
+      "track_id": 203,
+      "track_name": "Rockingham Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "rockinghamspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/rockinghamspeedway/rockinghamspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 203,
+          "config_name": "Oval",
+          "length_km": 0.001
+        },
+        {
+          "track_id": 204,
+          "config_name": "Road Course",
+          "length_km": 0.0015
+        },
+        {
+          "track_id": 205,
+          "config_name": "Infield Road Course",
+          "length_km": 0.0005
+        },
+        {
+          "track_id": 206,
+          "config_name": "Short Road Course",
+          "length_km": 0.00025
+        }
+      ]
+    },
+    {
+      "track_id": 451,
+      "track_name": "Rudskogen Motorsenter",
+      "category": "road",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "rudskogenmotorsenter",
+      "logo_url": "https://images-static.iracing.com/img/tracks/rudskogenmotorsenter/rudskogenmotorsenter-small.jpg",
+      "configs": [
+        {
+          "track_id": 451,
+          "config_name": null,
+          "length_km": 0.002022
+        }
+      ]
+    },
+    {
+      "track_id": 521,
+      "track_name": "Sachsenring",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "sachsenring",
+      "logo_url": "https://images-static.iracing.com/img/tracks/sachsenring/sachsenring-small.jpg",
+      "configs": [
+        {
+          "track_id": 521,
+          "config_name": null,
+          "length_km": 0.00226
+        }
+      ]
+    },
+    {
+      "track_id": 443,
+      "track_name": "Sandown International Motor Raceway",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "sandowninternationalmotorraceway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/sandowninternationalmotorraceway/sandowninternationalmotorraceway-small.jpg",
+      "configs": [
+        {
+          "track_id": 443,
+          "config_name": null,
+          "length_km": 0.001928
+        }
+      ]
+    },
+    {
+      "track_id": 95,
+      "track_name": "Sebring International Raceway",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "sebringinternationalraceway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/sebringinternationalraceway/sebringinternationalraceway-small.jpg",
+      "configs": [
+        {
+          "track_id": 95,
+          "config_name": "International",
+          "length_km": 0.0037400000000000003
+        },
+        {
+          "track_id": 96,
+          "config_name": "Modified",
+          "length_km": 0.00197
+        },
+        {
+          "track_id": 97,
+          "config_name": "Club",
+          "length_km": 0.00175
+        }
+      ]
+    },
+    {
+      "track_id": 540,
+      "track_name": "Shell V-Power Motorsport Park at The Bend",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "thebendmotorsportpark",
+      "logo_url": "https://images-static.iracing.com/img/tracks/thebendmotorsportpark/thebendmotorsportpark-small.jpg",
+      "configs": [
+        {
+          "track_id": 540,
+          "config_name": "GT Circuit",
+          "length_km": 0.004828000000000001
+        },
+        {
+          "track_id": 541,
+          "config_name": "International Circuit",
+          "length_km": 0.003076
+        },
+        {
+          "track_id": 542,
+          "config_name": "East Circuit",
+          "length_km": 0.002442
+        },
+        {
+          "track_id": 543,
+          "config_name": "West Circuit",
+          "length_km": 0.0021190000000000002
+        },
+        {
+          "track_id": 544,
+          "config_name": "West Plus Circuit",
+          "length_km": 0.00227
+        },
+        {
+          "track_id": 545,
+          "config_name": "Sprint Circuit",
+          "length_km": 0.00172
+        },
+        {
+          "track_id": 546,
+          "config_name": "South West Circuit",
+          "length_km": 0.00113
+        }
+      ]
+    },
+    {
+      "track_id": 341,
+      "track_name": "Silverstone Circuit",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "silverstone",
+      "logo_url": "https://images-static.iracing.com/img/tracks/silverstone/silverstone-small.jpg",
+      "configs": [
+        {
+          "track_id": 341,
+          "config_name": "Grand Prix",
+          "length_km": 0.003661
+        },
+        {
+          "track_id": 342,
+          "config_name": "International",
+          "length_km": 0.001851
+        },
+        {
+          "track_id": 343,
+          "config_name": "National",
+          "length_km": 0.00164
+        }
+      ]
+    },
+    {
+      "track_id": 500,
+      "track_name": "Slinger Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "slinger",
+      "logo_url": "https://images-static.iracing.com/img/tracks/slinger/slinger-small.jpg",
+      "configs": [
+        {
+          "track_id": 500,
+          "config_name": "Oval",
+          "length_km": 0.00025
+        },
+        {
+          "track_id": 506,
+          "config_name": "Figure 8",
+          "length_km": 0.00028000000000000003
+        }
+      ]
+    },
+    {
+      "track_id": 297,
+      "track_name": "Snetterton Circuit",
+      "category": "road",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "snettertonnationalspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/snettertonnationalspeedway/snettertonnationalspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 297,
+          "config_name": "300",
+          "length_km": 0.00298
+        },
+        {
+          "track_id": 298,
+          "config_name": "200",
+          "length_km": 0.002
+        },
+        {
+          "track_id": 299,
+          "config_name": "100",
+          "length_km": 0.00098
+        }
+      ]
+    },
+    {
+      "track_id": 48,
+      "track_name": "Sonoma Raceway",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": true,
+      "price_usd": 15.95,
+      "sku": "sonomaraceway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/sonomaraceway/sonomaraceway-small.jpg",
+      "configs": [
+        {
+          "track_id": 48,
+          "config_name": "[Retired] NASCAR Short",
+          "length_km": 0.00199
+        },
+        {
+          "track_id": 49,
+          "config_name": "[Retired] Open Wheel pre-2008",
+          "length_km": 0.00222
+        },
+        {
+          "track_id": 98,
+          "config_name": "[Retired] NASCAR Long",
+          "length_km": 0.0025299999999999997
+        },
+        {
+          "track_id": 102,
+          "config_name": "[Retired] Open Wheel 2008-2011",
+          "length_km": 0.00222
+        },
+        {
+          "track_id": 312,
+          "config_name": "Rallycross",
+          "length_km": 0.00093
+        },
+        {
+          "track_id": 397,
+          "config_name": "[Retired] Open Wheel 2012-2018",
+          "length_km": 0.00222
+        },
+        {
+          "track_id": 563,
+          "config_name": "Indycar 2005-2007",
+          "length_km": 0.00222
+        },
+        {
+          "track_id": 564,
+          "config_name": "Indycar 2008-2011",
+          "length_km": 0.0023
+        },
+        {
+          "track_id": 565,
+          "config_name": "Indycar 2012-2018",
+          "length_km": 0.002385
+        },
+        {
+          "track_id": 566,
+          "config_name": "Cup Long",
+          "length_km": 0.0025299999999999997
+        },
+        {
+          "track_id": 567,
+          "config_name": "Cup Short",
+          "length_km": 0.00199
+        },
+        {
+          "track_id": 568,
+          "config_name": "Oval",
+          "length_km": 0.00017999999999999998
+        },
+        {
+          "track_id": 569,
+          "config_name": "Short",
+          "length_km": 0.00219
+        },
+        {
+          "track_id": 570,
+          "config_name": "Sportscar",
+          "length_km": 0.0025299999999999997
+        },
+        {
+          "track_id": 571,
+          "config_name": "Sportscar Alt",
+          "length_km": 0.00252
+        }
+      ]
+    },
+    {
+      "track_id": 14,
+      "track_name": "South Boston Speedway",
+      "category": "oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "southbostonspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/southbostonspeedway/southbostonspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 14,
+          "config_name": null,
+          "length_km": 0.0004
+        }
+      ]
+    },
+    {
+      "track_id": 256,
+      "track_name": "Southern National Motorsports Park",
+      "category": "oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "southernnationalmotorsportspark",
+      "logo_url": "https://images-static.iracing.com/img/tracks/southernnationalmotorsportspark/southernnationalmotorsportspark-small.jpg",
+      "configs": [
+        {
+          "track_id": 256,
+          "config_name": null,
+          "length_km": 0.0004
+        }
+      ]
+    },
+    {
+      "track_id": 11,
+      "track_name": "Stafford Motor Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "staffordmotorspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/staffordmotorspeedway/staffordmotorspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 11,
+          "config_name": "Full Course",
+          "length_km": 0.0005
+        }
+      ]
+    },
+    {
+      "track_id": 8,
+      "track_name": "Summit Point Raceway",
+      "category": "road",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "summitpointraceway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/summitpointraceway/summitpointraceway-small.jpg",
+      "configs": [
+        {
+          "track_id": 8,
+          "config_name": "Jefferson Circuit",
+          "length_km": 0.00111
+        },
+        {
+          "track_id": 9,
+          "config_name": "Summit Point Raceway",
+          "length_km": 0.00198
+        },
+        {
+          "track_id": 24,
+          "config_name": "Short",
+          "length_km": 0.00146
+        },
+        {
+          "track_id": 142,
+          "config_name": "Jefferson Reverse",
+          "length_km": 0.00111
+        },
+        {
+          "track_id": 159,
+          "config_name": "School",
+          "length_km": 0.00198
+        }
+      ]
+    },
+    {
+      "track_id": 168,
+      "track_name": "Suzuka International Racing Course",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "suzukainternationalracingcourse",
+      "logo_url": "https://images-static.iracing.com/img/tracks/suzukainternationalracingcourse/suzukainternationalracingcourse-small.jpg",
+      "configs": [
+        {
+          "track_id": 168,
+          "config_name": "Grand Prix",
+          "length_km": 0.003609
+        },
+        {
+          "track_id": 173,
+          "config_name": "Moto",
+          "length_km": 0.003617
+        },
+        {
+          "track_id": 174,
+          "config_name": "East",
+          "length_km": 0.0013939999999999998
+        },
+        {
+          "track_id": 175,
+          "config_name": "West",
+          "length_km": 0.002154
+        },
+        {
+          "track_id": 176,
+          "config_name": "West w/chicane",
+          "length_km": 0.002154
+        }
+      ]
+    },
+    {
+      "track_id": 116,
+      "track_name": "Talladega Superspeedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "talladegasuperspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/talladegasuperspeedway/talladegasuperspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 116,
+          "config_name": null,
+          "length_km": 0.00266
+        }
+      ]
+    },
+    {
+      "track_id": 357,
+      "track_name": "Texas Motor Speedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "texasmotorspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/texasmotorspeedway/texasmotorspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 357,
+          "config_name": "Oval",
+          "length_km": 0.0015
+        },
+        {
+          "track_id": 364,
+          "config_name": "Legends Oval",
+          "length_km": 0.00023999999999999998
+        }
+      ]
+    },
+    {
+      "track_id": 271,
+      "track_name": "The Bullring",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "thebullring",
+      "logo_url": "https://images-static.iracing.com/img/tracks/thebullring/thebullring-small.jpg",
+      "configs": [
+        {
+          "track_id": 271,
+          "config_name": null,
+          "length_km": 0.000375
+        }
+      ]
+    },
+    {
+      "track_id": 314,
+      "track_name": "The Dirt Track at Charlotte",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "thedirttrackatcharlotte",
+      "logo_url": "https://images-static.iracing.com/img/tracks/thedirttrackatcharlotte/thedirttrackatcharlotte-small.jpg",
+      "configs": [
+        {
+          "track_id": 314,
+          "config_name": null,
+          "length_km": 0.0004
+        }
+      ]
+    },
+    {
+      "track_id": 94,
+      "track_name": "The Milwaukee Mile",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "themilwaukeemile",
+      "logo_url": "https://images-static.iracing.com/img/tracks/themilwaukeemile/themilwaukeemile-small.jpg",
+      "configs": [
+        {
+          "track_id": 94,
+          "config_name": null,
+          "length_km": 0.001
+        }
+      ]
+    },
+    {
+      "track_id": 161,
+      "track_name": "Thompson Speedway Motorsports Park",
+      "category": "oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "thompsonspeedwaymotorsportspark",
+      "logo_url": "https://images-static.iracing.com/img/tracks/thompsonspeedwaymotorsportspark/thompsonspeedwaymotorsportspark-small.jpg",
+      "configs": [
+        {
+          "track_id": 161,
+          "config_name": "Oval",
+          "length_km": 0.000625
+        }
+      ]
+    },
+    {
+      "track_id": 532,
+      "track_name": "Thruxton Circuit",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "thruxtoncircuit",
+      "logo_url": "https://images-static.iracing.com/img/tracks/thruxtoncircuit/thruxtoncircuit-small.jpg",
+      "configs": [
+        {
+          "track_id": 532,
+          "config_name": null,
+          "length_km": 0.002356
+        }
+      ]
+    },
+    {
+      "track_id": 324,
+      "track_name": "Tsukuba Circuit",
+      "category": "road",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "tsukuba",
+      "logo_url": "https://images-static.iracing.com/img/tracks/tsukuba/tsukuba-small.jpg",
+      "configs": [
+        {
+          "track_id": 324,
+          "config_name": "2000 Full",
+          "length_km": 0.001271
+        },
+        {
+          "track_id": 325,
+          "config_name": "2000 Moto",
+          "length_km": 0.001287
+        },
+        {
+          "track_id": 326,
+          "config_name": "2000 Short",
+          "length_km": 0.001
+        },
+        {
+          "track_id": 327,
+          "config_name": "1000 Full",
+          "length_km": 0.000621
+        },
+        {
+          "track_id": 328,
+          "config_name": "1000 Outer",
+          "length_km": 0.0005
+        },
+        {
+          "track_id": 329,
+          "config_name": "1000 Chicane",
+          "length_km": 0.000625
+        },
+        {
+          "track_id": 333,
+          "config_name": "1000 Full Reverse",
+          "length_km": 0.000621
+        }
+      ]
+    },
+    {
+      "track_id": 16,
+      "track_name": "USA International Speedway",
+      "category": "oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "usainternationalspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/usainternationalspeedway/usainternationalspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 16,
+          "config_name": "Asphalt",
+          "length_km": 0.00075
+        },
+        {
+          "track_id": 275,
+          "config_name": "Dirt",
+          "length_km": 0.00075
+        }
+      ]
+    },
+    {
+      "track_id": 465,
+      "track_name": "Virginia International Raceway",
+      "category": "road",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "virginiainternationalraceway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/virginiainternationalraceway/virginiainternationalraceway-small.jpg",
+      "configs": [
+        {
+          "track_id": 465,
+          "config_name": "Full Course",
+          "length_km": 0.00327
+        },
+        {
+          "track_id": 466,
+          "config_name": "Grand Course",
+          "length_km": 0.004070000000000001
+        },
+        {
+          "track_id": 467,
+          "config_name": "North Course",
+          "length_km": 0.00225
+        },
+        {
+          "track_id": 468,
+          "config_name": "South Course",
+          "length_km": 0.00165
+        },
+        {
+          "track_id": 469,
+          "config_name": "Patriot Course",
+          "length_km": 0.0011
+        }
+      ]
+    },
+    {
+      "track_id": 279,
+      "track_name": "Volusia Speedway Park",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "volusiaspeedwaypark",
+      "logo_url": "https://images-static.iracing.com/img/tracks/volusiaspeedwaypark/volusiaspeedwaypark-small.jpg",
+      "configs": [
+        {
+          "track_id": 279,
+          "config_name": null,
+          "length_km": 0.0005
+        }
+      ]
+    },
+    {
+      "track_id": 432,
+      "track_name": "Watkins Glen International",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "watkinsgleninternational",
+      "logo_url": "https://images-static.iracing.com/img/tracks/watkinsgleninternational/watkinsgleninternational-small.jpg",
+      "configs": [
+        {
+          "track_id": 432,
+          "config_name": "Classic",
+          "length_km": 0.00242
+        },
+        {
+          "track_id": 433,
+          "config_name": "Cup",
+          "length_km": 0.0024500000000000004
+        },
+        {
+          "track_id": 434,
+          "config_name": "Boot",
+          "length_km": 0.0034500000000000004
+        },
+        {
+          "track_id": 435,
+          "config_name": "Classic Boot",
+          "length_km": 0.003377
+        }
+      ]
+    },
+    {
+      "track_id": 47,
+      "track_name": "WeatherTech Raceway at Laguna Seca",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "mazdaracewaylagunaseca",
+      "logo_url": "https://images-static.iracing.com/img/tracks/mazdaracewaylagunaseca/mazdaracewaylagunaseca-small.jpg",
+      "configs": [
+        {
+          "track_id": 47,
+          "config_name": "Full Course",
+          "length_km": 0.002238
+        },
+        {
+          "track_id": 158,
+          "config_name": "School",
+          "length_km": 0.002238
+        }
+      ]
+    },
+    {
+      "track_id": 373,
+      "track_name": "Weedsport Speedway",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "weedsportspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/weedsportspeedway/weedsportspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 373,
+          "config_name": null,
+          "length_km": 0.000375
+        }
+      ]
+    },
+    {
+      "track_id": 332,
+      "track_name": "Wild West Motorsports Park",
+      "category": "dirt_road",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "wildwest",
+      "logo_url": "https://images-static.iracing.com/img/tracks/wildwest/wildwest-small.jpg",
+      "configs": [
+        {
+          "track_id": 332,
+          "config_name": null,
+          "length_km": 0.0015
+        }
+      ]
+    },
+    {
+      "track_id": 274,
+      "track_name": "Williams Grove Speedway",
+      "category": "dirt_oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 12.95,
+      "sku": "williamsgrovespeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/williamsgrovespeedway/williamsgrovespeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 274,
+          "config_name": null,
+          "length_km": 0.0005
+        }
+      ]
+    },
+    {
+      "track_id": 481,
+      "track_name": "Willow Springs International Raceway",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "willowspringsraceway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/willowspringsraceway/willowspringsraceway-small.jpg",
+      "configs": [
+        {
+          "track_id": 481,
+          "config_name": "Big Willow",
+          "length_km": 0.0025
+        }
+      ]
+    },
+    {
+      "track_id": 439,
+      "track_name": "Winton Motor Raceway",
+      "category": "road",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "wintonmotorraceway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/wintonmotorraceway/wintonmotorraceway-small.jpg",
+      "configs": [
+        {
+          "track_id": 439,
+          "config_name": "National Circuit",
+          "length_km": 0.00186
+        },
+        {
+          "track_id": 440,
+          "config_name": "Club Circuit",
+          "length_km": 0.00126
+        }
+      ]
+    },
+    {
+      "track_id": 237,
+      "track_name": "World Wide Technology Raceway (Gateway)",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": true,
+      "price_usd": 12.95,
+      "sku": "worldwidetechnologyraceway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/worldwidetechnologyraceway/worldwidetechnologyraceway-small.jpg",
+      "configs": [
+        {
+          "track_id": 237,
+          "config_name": "[Retired] Oval",
+          "length_km": 0.00125
+        },
+        {
+          "track_id": 238,
+          "config_name": "Road Course",
+          "length_km": 0.0016
+        },
+        {
+          "track_id": 560,
+          "config_name": "Oval",
+          "length_km": 0.00125
+        }
+      ]
+    },
+    {
+      "track_id": 37,
+      "track_name": "[Legacy] Charlotte Motor Speedway - 2008",
+      "category": "road",
+      "free_with_subscription": true,
+      "retired": true,
+      "price_usd": 0,
+      "sku": "charlottemotorspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/charlottemotorspeedway/charlottemotorspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 37,
+          "config_name": "[Retired] Road Course",
+          "length_km": 0.00225
+        },
+        {
+          "track_id": 38,
+          "config_name": "[Retired] Infield Road Course",
+          "length_km": 0.0007199999999999999
+        },
+        {
+          "track_id": 39,
+          "config_name": "[Retired] Legends Oval",
+          "length_km": 0.00025
+        },
+        {
+          "track_id": 40,
+          "config_name": "[Retired] Oval",
+          "length_km": 0.0015
+        }
+      ]
+    },
+    {
+      "track_id": 188,
+      "track_name": "[Legacy] Kentucky Speedway - 2011",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 5.25,
+      "sku": "kentuckyspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/kentuckyspeedway/kentuckyspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 188,
+          "config_name": "Oval",
+          "length_km": 0.0015
+        },
+        {
+          "track_id": 189,
+          "config_name": "Legends",
+          "length_km": 0.00025
+        }
+      ]
+    },
+    {
+      "track_id": 124,
+      "track_name": "[Legacy] Michigan International Speedway - 2009",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 5.25,
+      "sku": "michiganinternationalspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/michiganinternationalspeedway/michiganinternationalspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 124,
+          "config_name": null,
+          "length_km": 0.002
+        }
+      ]
+    },
+    {
+      "track_id": 104,
+      "track_name": "[Legacy] Phoenix Raceway - 2008",
+      "category": "oval",
+      "free_with_subscription": true,
+      "retired": false,
+      "price_usd": 0,
+      "sku": "phoenixinternationalraceway2008",
+      "logo_url": "https://images-static.iracing.com/img/tracks/phoenixinternationalraceway2008/phoenixinternationalraceway2008-small.jpg",
+      "configs": [
+        {
+          "track_id": 104,
+          "config_name": "Oval",
+          "length_km": 0.001
+        },
+        {
+          "track_id": 105,
+          "config_name": "Road Course",
+          "length_km": 0.00151
+        },
+        {
+          "track_id": 306,
+          "config_name": "Rallycross",
+          "length_km": 0.00076
+        },
+        {
+          "track_id": 472,
+          "config_name": "Dirt Road",
+          "length_km": 0.00076
+        }
+      ]
+    },
+    {
+      "track_id": 136,
+      "track_name": "[Legacy] Pocono Raceway - 2009",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 5.25,
+      "sku": "poconoraceway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/poconoraceway/poconoraceway-small.jpg",
+      "configs": [
+        {
+          "track_id": 136,
+          "config_name": "Oval",
+          "length_km": 0.0025
+        },
+        {
+          "track_id": 137,
+          "config_name": "East",
+          "length_km": 0.0014
+        },
+        {
+          "track_id": 138,
+          "config_name": "South",
+          "length_km": 0.001
+        },
+        {
+          "track_id": 139,
+          "config_name": "North",
+          "length_km": 0.0015
+        },
+        {
+          "track_id": 140,
+          "config_name": "International",
+          "length_km": 0.0025
+        }
+      ]
+    },
+    {
+      "track_id": 41,
+      "track_name": "[Legacy] Silverstone Circuit - 2008",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 5.25,
+      "sku": "silverstonecircuit",
+      "logo_url": "https://images-static.iracing.com/img/tracks/silverstonecircuit/silverstonecircuit-small.jpg",
+      "configs": [
+        {
+          "track_id": 41,
+          "config_name": "Grand Prix",
+          "length_km": 0.003194
+        },
+        {
+          "track_id": 42,
+          "config_name": "Historical Grand Prix",
+          "length_km": 0.003124
+        },
+        {
+          "track_id": 43,
+          "config_name": "International",
+          "length_km": 0.002249
+        },
+        {
+          "track_id": 44,
+          "config_name": "National",
+          "length_km": 0.001639
+        },
+        {
+          "track_id": 45,
+          "config_name": "Southern",
+          "length_km": 0.0019690000000000003
+        }
+      ]
+    },
+    {
+      "track_id": 117,
+      "track_name": "[Legacy] Texas Motor Speedway - 2009",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 5.25,
+      "sku": "texasmotorspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/texasmotorspeedway/texasmotorspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 117,
+          "config_name": "Road Course Long",
+          "length_km": 0.00087
+        },
+        {
+          "track_id": 118,
+          "config_name": "Road Course Short A",
+          "length_km": 0.00041
+        },
+        {
+          "track_id": 119,
+          "config_name": "Road Course Short B",
+          "length_km": 0.00047999999999999996
+        },
+        {
+          "track_id": 120,
+          "config_name": "Legends Oval",
+          "length_km": 0.00023999999999999998
+        },
+        {
+          "track_id": 121,
+          "config_name": "Oval",
+          "length_km": 0.0015
+        },
+        {
+          "track_id": 122,
+          "config_name": "Road Course Combined",
+          "length_km": 0.00228
+        }
+      ]
+    },
+    {
+      "track_id": 330,
+      "track_name": "[Retired] Charlotte Motor Speedway",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": true,
+      "price_usd": 0,
+      "sku": "charlottemotorspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/charlottemotorspeedway/charlottemotorspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 330,
+          "config_name": "[Retired] Roval - 2018",
+          "length_km": 0.00228
+        },
+        {
+          "track_id": 335,
+          "config_name": "[Retired] Legends Oval - 2018",
+          "length_km": 0.00025
+        },
+        {
+          "track_id": 336,
+          "config_name": "[Retired] Legends RC Long - 2018",
+          "length_km": 0.0015
+        },
+        {
+          "track_id": 337,
+          "config_name": "[Retired] Legends RC Medium - 2018",
+          "length_km": 0.00125
+        },
+        {
+          "track_id": 338,
+          "config_name": "[Retired] Legends RC Short - 2018",
+          "length_km": 0.0007199999999999999
+        },
+        {
+          "track_id": 339,
+          "config_name": "[Retired] Oval - 2018",
+          "length_km": 0.0015
+        },
+        {
+          "track_id": 340,
+          "config_name": "[Retired] Roval Long - 2018",
+          "length_km": 0.00242
+        },
+        {
+          "track_id": 350,
+          "config_name": "[Retired] Roval",
+          "length_km": 0.00228
+        },
+        {
+          "track_id": 385,
+          "config_name": "[Retired] Rallycross",
+          "length_km": 0.00083
+        }
+      ]
+    },
+    {
+      "track_id": 1,
+      "track_name": "[Retired] Lime Rock Park - 2008",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": true,
+      "price_usd": 0,
+      "sku": "limerockpark",
+      "logo_url": "https://images-static.iracing.com/img/tracks/limerockpark/limerockpark-small.jpg",
+      "configs": [
+        {
+          "track_id": 1,
+          "config_name": "[Retired] Full Course",
+          "length_km": 0.0015300000000000001
+        },
+        {
+          "track_id": 34,
+          "config_name": "[Retired] Chicane",
+          "length_km": 0.0015400000000000001
+        },
+        {
+          "track_id": 160,
+          "config_name": "[Retired] School",
+          "length_km": 0.0015300000000000001
+        }
+      ]
+    },
+    {
+      "track_id": 235,
+      "track_name": "[Retired] Phoenix Raceway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": true,
+      "price_usd": 0,
+      "sku": "phoenixinternationalraceway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/phoenixinternationalraceway/phoenixinternationalraceway-small.jpg",
+      "configs": [
+        {
+          "track_id": 235,
+          "config_name": "[Retired] Oval",
+          "length_km": 0.001
+        },
+        {
+          "track_id": 236,
+          "config_name": "[Retired] Oval w/open dogleg",
+          "length_km": 0.00151
+        }
+      ]
+    },
+    {
+      "track_id": 2,
+      "track_name": "[Retired] Virginia International Raceway",
+      "category": "road",
+      "free_with_subscription": true,
+      "retired": true,
+      "price_usd": 0,
+      "sku": "virginiainternationalraceway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/virginiainternationalraceway/virginiainternationalraceway-small.jpg",
+      "configs": [
+        {
+          "track_id": 2,
+          "config_name": "[Retired] Full Course",
+          "length_km": 0.00327
+        },
+        {
+          "track_id": 3,
+          "config_name": "[Retired] Patriot",
+          "length_km": 0.0011
+        },
+        {
+          "track_id": 4,
+          "config_name": "[Retired] North",
+          "length_km": 0.00225
+        },
+        {
+          "track_id": 5,
+          "config_name": "[Retired] Grand West",
+          "length_km": 0.004070000000000001
+        },
+        {
+          "track_id": 6,
+          "config_name": "[Retired] Grand East",
+          "length_km": 0.0039700000000000004
+        },
+        {
+          "track_id": 7,
+          "config_name": "[Retired] South",
+          "length_km": 0.00225
+        },
+        {
+          "track_id": 141,
+          "config_name": "[Retired] Patriot Reverse",
+          "length_km": 0.0011
+        }
+      ]
+    },
+    {
+      "track_id": 106,
+      "track_name": "[Retired] Watkins Glen International",
+      "category": "road",
+      "free_with_subscription": false,
+      "retired": true,
+      "price_usd": 15.95,
+      "sku": "watkinsgleninternational",
+      "logo_url": "https://images-static.iracing.com/img/tracks/watkinsgleninternational/watkinsgleninternational-small.jpg",
+      "configs": [
+        {
+          "track_id": 106,
+          "config_name": "[Retired] Cup",
+          "length_km": 0.0024500000000000004
+        },
+        {
+          "track_id": 107,
+          "config_name": "[Retired] Boot",
+          "length_km": 0.0034
+        },
+        {
+          "track_id": 108,
+          "config_name": "[Retired] Classic Boot",
+          "length_km": 0.0034
+        },
+        {
+          "track_id": 109,
+          "config_name": "[Retired] Classic",
+          "length_km": 0.0024500000000000004
+        }
+      ]
+    },
+    {
+      "track_id": 384,
+      "track_name": "iRacing Superspeedway",
+      "category": "oval",
+      "free_with_subscription": false,
+      "retired": false,
+      "price_usd": 15.95,
+      "sku": "iracingsuperspeedway",
+      "logo_url": "https://images-static.iracing.com/img/tracks/iracingsuperspeedway/iracingsuperspeedway-small.jpg",
+      "configs": [
+        {
+          "track_id": 384,
+          "config_name": null,
+          "length_km": 0.003
+        }
+      ]
+    }
+  ]
+}

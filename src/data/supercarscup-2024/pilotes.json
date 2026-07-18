@@ -1,0 +1,58 @@
+[
+  {
+    "cust_id": 2001,
+    "nom": "Scott McLaughlin",
+    "pays": "New Zealand",
+    "pays_code": "NZ",
+    "age": 28,
+    "licence_sports_car": {
+      "irating": 4250,
+      "safety_rating": 4.9,
+      "niveau": "A"
+    },
+    "avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=150&h=150&fit=crop&crop=face",
+    "derniere_mise_a_jour": "2025-08-22T05:32:48Z"
+  },
+  {
+    "cust_id": 2002,
+    "nom": "Shane van Gisbergen",
+    "pays": "New Zealand",
+    "pays_code": "NZ",
+    "age": 30,
+    "licence_sports_car": {
+      "irating": 4100,
+      "safety_rating": 4.7,
+      "niveau": "A"
+    },
+    "avatar": "https://images.unsplash.com/photo-1507591064344-4c6ce005b128?w=150&h=150&fit=crop&crop=face",
+    "derniere_mise_a_jour": "2025-08-22T05:32:48Z"
+  },
+  {
+    "cust_id": 2003,
+    "nom": "Jamie Whincup",
+    "pays": "Australia",
+    "pays_code": "AU",
+    "age": 35,
+    "licence_sports_car": {
+      "irating": 3950,
+      "safety_rating": 4.6,
+      "niveau": "A"
+    },
+    "avatar": "https://images.unsplash.com/photo-1558222218-b7b54eede3f3?w=150&h=150&fit=crop&crop=face",
+    "derniere_mise_a_jour": "2025-08-22T05:32:48Z"
+  },
+  {
+    "cust_id": 2004,
+    "nom": "Craig Lowndes",
+    "pays": "Australia",
+    "pays_code": "AU",
+    "age": 42,
+    "licence_sports_car": {
+      "irating": 3750,
+      "safety_rating": 4.8,
+      "niveau": "A"
+    },
+    "avatar": null,
+    "derniere_mise_a_jour": "2025-08-22T05:32:48Z"
+  }
+]

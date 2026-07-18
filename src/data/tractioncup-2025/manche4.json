@@ -1,0 +1,12 @@
+{
+  "id": "manche4",
+  "circuit": "Charlotte Road",
+  "image": "manche4",
+  "raceNumber": 4,
+  "date": "2025-09-19",
+  "time": "21:00",
+  "duration": 20,
+  "status": "ended",
+  "location": "Charlotte Motor Speedway",
+  "winner": "Lucas Hermann"
+}

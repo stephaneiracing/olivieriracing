@@ -1,0 +1,1035 @@
+{
+    "qualif": [
+        {
+            "position": "1",
+            "cust_id": 328176,
+            "pilote": "Lucas Hermann",
+            "car": "Honda Civic Type R TCR",
+            "interval": "0",
+            "best": "1:27.569"
+        }
+,
+        {
+            "position": "2",
+            "cust_id": 1123900,
+            "pilote": "Marius Gendre",
+            "car": "Hyundai Veloster N TCR",
+            "interval": "+0.133",
+            "best": "1:27.702"
+        }
+,
+        {
+            "position": "3",
+            "cust_id": 717775,
+            "pilote": "Benoît Baumel",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+0.756",
+            "best": "1:28.325"
+        }
+,
+        {
+            "position": "4",
+            "cust_id": 865533,
+            "pilote": "Allan Breteau",
+            "car": "Hyundai Veloster N TCR",
+            "interval": "+0.841",
+            "best": "1:28.409"
+        }
+,
+        {
+            "position": "5",
+            "cust_id": 929526,
+            "pilote": "Mickaël Le Sausse",
+            "car": "Hyundai Elantra N TCR",
+            "interval": "+0.844",
+            "best": "1:28.413"
+        }
+,
+        {
+            "position": "6",
+            "cust_id": 880025,
+            "pilote": "Frederic Bascoul",
+            "car": "Hyundai Elantra N TCR",
+            "interval": "+0.949",
+            "best": "1:28.518"
+        }
+,
+        {
+            "position": "7",
+            "cust_id": 746190,
+            "pilote": "Mathis Bruneau",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+0.998",
+            "best": "1:28.567"
+        }
+,
+        {
+            "position": "8",
+            "cust_id": 978310,
+            "pilote": "Alexandre Amort",
+            "car": "Hyundai Veloster N TCR",
+            "interval": "+1.014",
+            "best": "1:28.583"
+        }
+,
+        {
+            "position": "9",
+            "cust_id": 626834,
+            "pilote": "Loic Dubois",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+1.016",
+            "best": "1:28.585"
+        }
+,
+        {
+            "position": "10",
+            "cust_id": 1106243,
+            "pilote": "Roland Bernaux",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+1.058",
+            "best": "1:28.627"
+        }
+,
+        {
+            "position": "11",
+            "cust_id": 712218,
+            "pilote": "Frederic Reymond",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+1.122",
+            "best": "1:28.691"
+        }
+,
+        {
+            "position": "12",
+            "cust_id": 64722,
+            "pilote": "Anthony DIVERREZ",
+            "car": "Hyundai Veloster N TCR",
+            "interval": "+1.140",
+            "best": "1:28.709"
+        }
+,
+        {
+            "position": "13",
+            "cust_id": 299824,
+            "pilote": "Stéphane Reynaud",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+1.438",
+            "best": "1:29.007"
+        }
+,
+        {
+            "position": "14",
+            "cust_id": 1172417,
+            "pilote": "Julien Rhuin",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+1.574",
+            "best": "1:29.143"
+        }
+,
+        {
+            "position": "15",
+            "cust_id": 650803,
+            "pilote": "Julien Cez",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+1.598",
+            "best": "1:29.167"
+        }
+,
+        {
+            "position": "16",
+            "cust_id": 1099123,
+            "pilote": "Maxime Becker",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+1.704",
+            "best": "1:29.273"
+        }
+,
+        {
+            "position": "17",
+            "cust_id": 402398,
+            "pilote": "Guillaume Peton",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+1.772",
+            "best": "1:29.341"
+        }
+,
+        {
+            "position": "18",
+            "cust_id": 865906,
+            "pilote": "Anthony Bainville",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+1.844",
+            "best": "1:29.413"
+        }
+,
+        {
+            "position": "19",
+            "cust_id": 293434,
+            "pilote": "Michael M Meier",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+1.863",
+            "best": "1:29.432"
+        }
+,
+        {
+            "position": "20",
+            "cust_id": 935254,
+            "pilote": "Kevin Pesenti-Rossi",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+1.928",
+            "best": "1:29.497"
+        }
+,
+        {
+            "position": "21",
+            "cust_id": 1180305,
+            "pilote": "Jerome Zaracki",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+1.947",
+            "best": "1:29.516"
+        }
+,
+        {
+            "position": "22",
+            "cust_id": 504055,
+            "pilote": "Philippe RICHARD",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+1.952",
+            "best": "1:29.521"
+        }
+,
+        {
+            "position": "23",
+            "cust_id": 1006499,
+            "pilote": "Anthony Lammer",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+1.976",
+            "best": "1:29.545"
+        }
+,
+        {
+            "position": "24",
+            "cust_id": 1169533,
+            "pilote": "Stéphane Fleury",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+2.004",
+            "best": "1:29.573"
+        }
+,
+        {
+            "position": "25",
+            "cust_id": 1104677,
+            "pilote": "Joffrey Aires",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+2.191",
+            "best": "1:29.760"
+        }
+,
+        {
+            "position": "26",
+            "cust_id": 275431,
+            "pilote": "Olivier Vignone",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+2.293",
+            "best": "1:29.862"
+        }
+,
+        {
+            "position": "27",
+            "cust_id": 684496,
+            "pilote": "Loris Riollon",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+2.413",
+            "best": "1:29.982"
+        }
+,
+        {
+            "position": "28",
+            "cust_id": 1284570,
+            "pilote": "Quentin Robert4",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+2.421",
+            "best": "1:29.990"
+        }
+,
+        {
+            "position": "29",
+            "cust_id": 332784,
+            "pilote": "Marciano Rudy",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+2.492",
+            "best": "1:30.061"
+        }
+,
+        {
+            "position": "30",
+            "cust_id": 756708,
+            "pilote": "Cyril Bornand",
+            "car": "Hyundai Elantra N TCR",
+            "interval": "+2.563",
+            "best": "1:30.132"
+        }
+,
+        {
+            "position": "31",
+            "cust_id": 1150583,
+            "pilote": "Adrien Cortorreal",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+2.582",
+            "best": "1:30.151"
+        }
+,
+        {
+            "position": "32",
+            "cust_id": 1009184,
+            "pilote": "Benjamin Desbois",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+2.772",
+            "best": "1:30.341"
+        }
+,
+        {
+            "position": "33",
+            "cust_id": 602071,
+            "pilote": "Maxime Burtin4",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+3.134",
+            "best": "1:30.703"
+        }
+,
+        {
+            "position": "34",
+            "cust_id": 1075860,
+            "pilote": "Pierre Bourezg",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+3.428",
+            "best": "1:30.997"
+        }
+,
+        {
+            "position": "35",
+            "cust_id": 185825,
+            "pilote": "Stéphane Lesly",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+3.428",
+            "best": "1:30.997"
+        }
+,
+        {
+            "position": "36",
+            "cust_id": 915345,
+            "pilote": "Julien Ragueneau",
+            "car": "Hyundai Veloster N TCR",
+            "interval": "+3.569",
+            "best": "1:31.138"
+        }
+,
+        {
+            "position": "37",
+            "cust_id": 501700,
+            "pilote": "Vincent Tablet",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+3.702",
+            "best": "1:31.271"
+        }
+,
+        {
+            "position": "38",
+            "cust_id": 1146614,
+            "pilote": "Stephane Marchand2",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+3.743",
+            "best": "1:31.311"
+        }
+,
+        {
+            "position": "39",
+            "cust_id": 1175214,
+            "pilote": "Vincent Bouthinon",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+4.172",
+            "best": "1:31.741"
+        }
+,
+        {
+            "position": "40",
+            "cust_id": 34676,
+            "pilote": "Max Lesprillier",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+4.191",
+            "best": "1:31.760"
+        }
+,
+        {
+            "position": "41",
+            "cust_id": 657894,
+            "pilote": "Anthony Quaranta",
+            "car": "Hyundai Elantra N TCR",
+            "interval": "+4.301",
+            "best": "1:31.870"
+        }
+,
+        {
+            "position": "42",
+            "cust_id": 933853,
+            "pilote": "Ludovic Barbin",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+4.883",
+            "best": "1:32.452"
+        }
+,
+        {
+            "position": "43",
+            "cust_id": 916532,
+            "pilote": "Lucas Esposito2",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+4.932",
+            "best": "1:32.501"
+        }
+,
+        {
+            "position": "44",
+            "cust_id": 1244660,
+            "pilote": "Joël Duchêne",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+5.691",
+            "best": "1:33.260"
+        }
+,
+        {
+            "position": "45",
+            "cust_id": 271856,
+            "pilote": "Romain Bernard",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+6.219",
+            "best": "1:33.788"
+        }
+,
+        {
+            "position": "46",
+            "cust_id": 338871,
+            "pilote": "Sullivan Schlachter",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+7.075",
+            "best": "1:34.644"
+        }
+,
+        {
+            "position": "47",
+            "cust_id": 924903,
+            "pilote": "Alexis Charteur",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+8.488",
+            "best": "1:36.057"
+        }
+,
+        {
+            "position": "48",
+            "cust_id": 881639,
+            "pilote": "Romuald Banos",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+23.234",
+            "best": "1:50.803"
+        }
+,
+        {
+            "position": "49",
+            "cust_id": 683097,
+            "pilote": "Barbye Fuyutsuki",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+0.000",
+            "best": "0.000"
+        }
+
+    ],
+    "race": [
+        {
+            "position": "1",
+            "cust_id": 328176,
+            "pilote": "Lucas Hermann",
+            "car": "Honda Civic Type R TCR",
+            "interval": "0",
+            "average": "1:30.100",
+            "best": "1:28.717",
+            "inc": "0",
+            "pts": "50"
+        }
+,
+        {
+            "position": "2",
+            "cust_id": 1123900,
+            "pilote": "Marius Gendre",
+            "car": "Hyundai Veloster N TCR",
+            "interval": "+1.224",
+            "average": "1:30.188",
+            "best": "1:28.192",
+            "inc": "4",
+            "pts": "47"
+        }
+,
+        {
+            "position": "3",
+            "cust_id": 865533,
+            "pilote": "Allan Breteau",
+            "car": "Hyundai Veloster N TCR",
+            "interval": "+7.779",
+            "average": "1:30.656",
+            "best": "1:29.249",
+            "inc": "3",
+            "pts": "43"
+        }
+,
+        {
+            "position": "4",
+            "cust_id": 717775,
+            "pilote": "Benoît Baumel",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+7.984",
+            "average": "1:30.670",
+            "best": "1:28.988",
+            "inc": "3",
+            "pts": "41"
+        }
+,
+        {
+            "position": "5",
+            "cust_id": 626834,
+            "pilote": "Loic Dubois",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+11.575",
+            "average": "1:30.926",
+            "best": "1:28.982",
+            "inc": "3",
+            "pts": "39"
+        }
+,
+        {
+            "position": "6",
+            "cust_id": 746190,
+            "pilote": "Mathis Bruneau",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+12.399",
+            "average": "1:30.985",
+            "best": "1:28.941",
+            "inc": "2",
+            "pts": "37"
+        }
+,
+        {
+            "position": "7",
+            "cust_id": 929526,
+            "pilote": "Mickaël Le Sausse",
+            "car": "Hyundai Elantra N TCR",
+            "interval": "+14.150",
+            "average": "1:31.111",
+            "best": "1:29.097",
+            "inc": "0",
+            "pts": "35"
+        }
+,
+        {
+            "position": "8",
+            "cust_id": 650803,
+            "pilote": "Julien Cez",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+20.433",
+            "average": "1:31.559",
+            "best": "1:29.747",
+            "inc": "1",
+            "pts": "33"
+        }
+,
+        {
+            "position": "9",
+            "cust_id": 64722,
+            "pilote": "Anthony DIVERREZ",
+            "car": "Hyundai Veloster N TCR",
+            "interval": "+22.174",
+            "average": "1:31.683",
+            "best": "1:29.589",
+            "inc": "0",
+            "pts": "31"
+        }
+,
+        {
+            "position": "10",
+            "cust_id": 293434,
+            "pilote": "Michael M Meier",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+26.710",
+            "average": "1:32.007",
+            "best": "1:29.837",
+            "inc": "6",
+            "pts": "29"
+        }
+,
+        {
+            "position": "11",
+            "cust_id": 935254,
+            "pilote": "Kevin Pesenti-Rossi",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+27.194",
+            "average": "1:32.041",
+            "best": "1:29.551",
+            "inc": "2",
+            "pts": "27"
+        }
+,
+        {
+            "position": "12",
+            "cust_id": 1099123,
+            "pilote": "Maxime Becker",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+27.965",
+            "average": "1:32.097",
+            "best": "1:29.562",
+            "inc": "0",
+            "pts": "25"
+        }
+,
+        {
+            "position": "13",
+            "cust_id": 504055,
+            "pilote": "Philippe RICHARD",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+30.518",
+            "average": "1:32.279",
+            "best": "1:29.409",
+            "inc": "4",
+            "pts": "24"
+        }
+,
+        {
+            "position": "14",
+            "cust_id": 332784,
+            "pilote": "Marciano Rudy",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+31.445",
+            "average": "1:32.344",
+            "best": "1:29.197",
+            "inc": "4",
+            "pts": "23"
+        }
+,
+        {
+            "position": "15",
+            "cust_id": 684496,
+            "pilote": "Loris Riollon",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+34.820",
+            "average": "1:32.585",
+            "best": "1:29.801",
+            "inc": "15",
+            "pts": "21"
+        }
+,
+        {
+            "position": "16",
+            "cust_id": 1172417,
+            "pilote": "Julien Rhuin",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+35.620",
+            "average": "1:32.644",
+            "best": "1:29.644",
+            "inc": "5",
+            "pts": "20"
+        }
+,
+        {
+            "position": "17",
+            "cust_id": 865906,
+            "pilote": "Anthony Bainville",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+36.827",
+            "average": "1:32.730",
+            "best": "1:29.830",
+            "inc": "2",
+            "pts": "19"
+        }
+,
+        {
+            "position": "18",
+            "cust_id": 1169533,
+            "pilote": "Stéphane Fleury",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+39.394",
+            "average": "1:32.912",
+            "best": "1:29.838",
+            "inc": "0",
+            "pts": "18"
+        }
+,
+        {
+            "position": "19",
+            "cust_id": 602071,
+            "pilote": "Maxime Burtin4",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+55.383",
+            "average": "1:34.054",
+            "best": "1:30.316",
+            "inc": "8",
+            "pts": "17"
+        }
+,
+        {
+            "position": "20",
+            "cust_id": 756708,
+            "pilote": "Cyril Bornand",
+            "car": "Hyundai Elantra N TCR",
+            "interval": "+56.906",
+            "average": "1:34.163",
+            "best": "1:31.436",
+            "inc": "0",
+            "pts": "16"
+        }
+,
+        {
+            "position": "21",
+            "cust_id": 299824,
+            "pilote": "Stéphane Reynaud",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+58.150",
+            "average": "1:34.253",
+            "best": "1:30.489",
+            "inc": "0",
+            "pts": "15"
+        }
+,
+        {
+            "position": "22",
+            "cust_id": 933853,
+            "pilote": "Ludovic Barbin",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+58.187",
+            "average": "1:34.254",
+            "best": "1:30.664",
+            "inc": "0",
+            "pts": "14"
+        }
+,
+        {
+            "position": "23",
+            "cust_id": 1075860,
+            "pilote": "Pierre Bourezg",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+1:04.975",
+            "average": "1:34.739",
+            "best": "1:31.064",
+            "inc": "9",
+            "pts": "13"
+        }
+,
+        {
+            "position": "24",
+            "cust_id": 657894,
+            "pilote": "Anthony Quaranta",
+            "car": "Hyundai Elantra N TCR",
+            "interval": "+1:06.684",
+            "average": "1:34.861",
+            "best": "1:31.118",
+            "inc": "0",
+            "pts": "12"
+        }
+,
+        {
+            "position": "25",
+            "cust_id": 915345,
+            "pilote": "Julien Ragueneau",
+            "car": "Hyundai Veloster N TCR",
+            "interval": "+1:07.191",
+            "average": "1:34.897",
+            "best": "1:31.250",
+            "inc": "2",
+            "pts": "11"
+        }
+,
+        {
+            "position": "26",
+            "cust_id": 185825,
+            "pilote": "Stéphane Lesly",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+1:09.609",
+            "average": "1:35.070",
+            "best": "1:31.096",
+            "inc": "0",
+            "pts": "10"
+        }
+,
+        {
+            "position": "27",
+            "cust_id": 1009184,
+            "pilote": "Benjamin Desbois",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+1:10.699",
+            "average": "1:35.148",
+            "best": "1:30.811",
+            "inc": "7",
+            "pts": "9"
+        }
+,
+        {
+            "position": "28",
+            "cust_id": 34676,
+            "pilote": "Max Lesprillier",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+1:20.066",
+            "average": "1:35.817",
+            "best": "1:30.315",
+            "inc": "10",
+            "pts": "8"
+        }
+,
+        {
+            "position": "29",
+            "cust_id": 1284570,
+            "pilote": "Quentin Robert4",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+1:27.496",
+            "average": "1:36.348",
+            "best": "1:31.021",
+            "inc": "7",
+            "pts": "7"
+        }
+,
+        {
+            "position": "30",
+            "cust_id": 1146614,
+            "pilote": "Stephane Marchand2",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+1:28.283",
+            "average": "1:36.403",
+            "best": "1:31.364",
+            "inc": "4",
+            "pts": "6"
+        }
+,
+        {
+            "position": "31",
+            "cust_id": 402398,
+            "pilote": "Guillaume Peton",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+1:29.072",
+            "average": "1:36.461",
+            "best": "1:29.127",
+            "inc": "9",
+            "pts": "5"
+        }
+,
+        {
+            "position": "32",
+            "cust_id": 338871,
+            "pilote": "Sullivan Schlachter",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+1:32.881",
+            "average": "1:36.731",
+            "best": "1:31.056",
+            "inc": "1",
+            "pts": "4"
+        }
+,
+        {
+            "position": "33",
+            "cust_id": 501700,
+            "pilote": "Vincent Tablet",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+0.000",
+            "average": "1:37.517",
+            "best": "1:33.141",
+            "inc": "2",
+            "pts": "3"
+        }
+,
+        {
+            "position": "34",
+            "cust_id": 683097,
+            "pilote": "Barbye Fuyutsuki",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+0.000",
+            "average": "1:37.575",
+            "best": "1:31.072",
+            "inc": "4",
+            "pts": "2"
+        }
+,
+        {
+            "position": "35",
+            "cust_id": 1104677,
+            "pilote": "Joffrey Aires",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+0.000",
+            "average": "1:38.326",
+            "best": "1:30.355",
+            "inc": "9",
+            "pts": "1"
+        }
+,
+        {
+            "position": "36",
+            "cust_id": 1106243,
+            "pilote": "Roland Bernaux",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+0.000",
+            "average": "1:39.170",
+            "best": "1:29.935",
+            "inc": "5",
+            "pts": "0"
+        }
+,
+        {
+            "position": "37",
+            "cust_id": 1180305,
+            "pilote": "Jerome Zaracki",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+0.000",
+            "average": "1:40.499",
+            "best": "1:30.099",
+            "inc": "8",
+            "pts": "0"
+        }
+,
+        {
+            "position": "38",
+            "cust_id": 275431,
+            "pilote": "Olivier Vignone",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+0.000",
+            "average": "1:40.526",
+            "best": "1:30.820",
+            "inc": "11",
+            "pts": "0"
+        }
+,
+        {
+            "position": "39",
+            "cust_id": 880025,
+            "pilote": "Frederic Bascoul",
+            "car": "Hyundai Elantra N TCR",
+            "interval": "+0.000",
+            "average": "1:42.585",
+            "best": "1:29.129",
+            "inc": "2",
+            "pts": "0"
+        }
+,
+        {
+            "position": "40",
+            "cust_id": 712218,
+            "pilote": "Frederic Reymond",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+0.000",
+            "average": "1:31.287",
+            "best": "1:28.867",
+            "inc": "10",
+            "pts": "0"
+        }
+,
+        {
+            "position": "41",
+            "cust_id": 881639,
+            "pilote": "Romuald Banos",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+0.000",
+            "average": "1:45.592",
+            "best": "1:35.209",
+            "inc": "12",
+            "pts": "0"
+        }
+,
+        {
+            "position": "42",
+            "cust_id": 1175214,
+            "pilote": "Vincent Bouthinon",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+0.000",
+            "average": "1:46.637",
+            "best": "1:31.812",
+            "inc": "7",
+            "pts": "0"
+        }
+,
+        {
+            "position": "43",
+            "cust_id": 916532,
+            "pilote": "Lucas Esposito2",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+0.000",
+            "average": "1:49.650",
+            "best": "1:32.439",
+            "inc": "14",
+            "pts": "0"
+        }
+,
+        {
+            "position": "44",
+            "cust_id": 924903,
+            "pilote": "Alexis Charteur",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+0.000",
+            "average": "1:55.143",
+            "best": "1:34.642",
+            "inc": "12",
+            "pts": "0"
+        }
+,
+        {
+            "position": "45",
+            "cust_id": 1150583,
+            "pilote": "Adrien Cortorreal",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+0.000",
+            "average": "1:35.820",
+            "best": "1:30.841",
+            "inc": "8",
+            "pts": "0"
+        }
+,
+        {
+            "position": "46",
+            "cust_id": 1244660,
+            "pilote": "Joël Duchêne",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+0.000",
+            "average": "1:46.011",
+            "best": "1:32.874",
+            "inc": "12",
+            "pts": "0"
+        }
+,
+        {
+            "position": "47",
+            "cust_id": 978310,
+            "pilote": "Alexandre Amort",
+            "car": "Hyundai Veloster N TCR",
+            "interval": "+0.000",
+            "average": "1:36.223",
+            "best": "1:30.499",
+            "inc": "8",
+            "pts": "0"
+        }
+,
+        {
+            "position": "48",
+            "cust_id": 271856,
+            "pilote": "Romain Bernard",
+            "car": "Audi RS 3 LMS TCR",
+            "interval": "+0.000",
+            "average": "1:54.051",
+            "best": "1:31.971",
+            "inc": "4",
+            "pts": "0"
+        }
+,
+        {
+            "position": "49",
+            "cust_id": 1006499,
+            "pilote": "Anthony Lammer",
+            "car": "Honda Civic Type R TCR",
+            "interval": "+0.000",
+            "average": "1:50.333",
+            "best": "0.000",
+            "inc": "4",
+            "pts": "0"
+        }
+
+    ]
+}
